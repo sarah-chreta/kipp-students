@@ -1,0 +1,192 @@
+---
+title: "THE INTELLIGENCE PARADOX"
+subtitle: "When AI Makes Us More Productive but Less Independent"
+author: "Sarah Christine Rebecca Tambunan / 18225065"
+date: "PROBLEM AKADEMIK 2026"
+format:
+  revealjs:
+    theme: [default, theme.scss]
+    slide-number: true
+    transition: fade
+    width: 1920
+    height: 1080
+    center: false
+    title-slide-attributes:
+      data-background-color: "#111E39"
+include-in-header:
+  text: |
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&family=Inter:wght@400;500;600;700&display=swap">
+---
+
+## {background-color="#F8F5EC"}
+
+::: {.eyebrow}
+01 TARGET + ATTENTION
+:::
+
+### Kalau AI bisa menjawab dalam 30 detik, bisakah kita menjelaskannya? {.r-fit-text}
+
+::: {.grid-2}
+
+<div class="card gold">
+<div class="icon">◆</div>
+<div class="tag">Target Audience</div>
+<h3>Mahasiswa yang memakai AI untuk belajar dan mengerjakan tugas</h3>
+<p>Mereka ingin bekerja lebih cepat, memahami materi, dan tetap mampu menyelesaikan masalah secara mandiri.</p>
+</div>
+
+<div class="card coral">
+<div class="icon">▲</div>
+<div class="tag">The Paradox</div>
+<h3>Tugas selesai lebih cepat <span class="accent">≠</span> pemahaman lebih dalam</h3>
+<p>Output bukan satu-satunya ukuran belajar.</p>
+</div>
+
+:::
+
+## {background-color="#F8F5EC"}
+
+::: {.eyebrow}
+02 INTEREST
+:::
+
+### Riset menunjukkan hubungan yang tidak sesederhana "AI baik" atau "AI buruk"
+
+::: {.grid-2}
+
+<div class="stat-tile">
+<div class="stat-label">319 Knowledge Workers</div>
+<div class="stat-num">936 contoh pakai</div>
+<p>Kepercayaan lebih tinggi pada AI berkaitan dengan <b>lebih sedikit praktik berpikir kritis</b> yang dilaporkan.</p>
+<p class="source">Lee et al. (2025), survei pekerja pengetahuan, bukan eksperimen pada mahasiswa.</p>
+</div>
+
+<div class="card">
+<div class="tag">57 Studies : Meta-Analysis</div>
+<h3>Efek gabungan pada hasil belajar (g⁺)</h3>
+<div class="bar-row">
+<div class="bar" style="height:70%;">0.804</div>
+<div class="bar" style="height:55%;">0.633</div>
+<div class="bar" style="height:50%;opacity:.8;">0.580</div>
+<div class="bar" style="height:7%;background:#BD5B3C;">0.078</div>
+</div>
+<div class="bar-caption"><span>Hasil belajar</span><span>Capaian akademik</span><span>Higher-order thinking</span><span>Metakognisi (n.s.)</span></div>
+</div>
+
+:::
+
+## {background-color="#F8F5EC"}
+
+::: {.eyebrow}
+02 INTEREST
+:::
+
+### AI bisa menjadi *cognitive amplifier* — atau *cognitive substitute*
+
+::: {.grid-2}
+
+<div class="col good">
+<h3>AI as Amplifier</h3>
+<div class="sub">Memperkuat proses berpikir</div>
+<ul>
+<li>Memberi petunjuk bertahap</li>
+<li>Menantang asumsi dan memberi feedback</li>
+<li>Mendorong refleksi dan latihan mandiri</li>
+</ul>
+</div>
+
+<div class="col bad">
+<h3>AI as Substitute</h3>
+<div class="sub">Menggantikan proses berpikir</div>
+<ul>
+<li>Langsung meminta jawaban final</li>
+<li>Menyalin tanpa mengevaluasi</li>
+<li>Tidak mampu menjelaskan tanpa AI</li>
+</ul>
+</div>
+
+:::
+
+Kuncinya bukan seberapa sering AI dipakai, tetapi bagaimana interaksi belajar dirancang. {.fragment}
+
+## {background-color="#F8F5EC"}
+
+::: {.eyebrow}
+02 INTEREST
+:::
+
+### AI tutor yang dirancang dengan baik dapat meningkatkan pembelajaran
+
+<div class="card" style="margin-top:1em;">
+<div class="tag">Randomized Controlled Trial • Scientific Reports (2025)</div>
+<h3>Mahasiswa belajar lebih banyak dalam waktu lebih singkat dengan AI-powered tutor, dibanding kelas active learning, dalam studi tersebut.</h3>
+<p>Maknanya: AI tidak otomatis melemahkan belajar. Desain tutor, struktur tugas, dan keterlibatan aktif mahasiswa sangat menentukan. Hasil satu intervensi terstruktur tidak mewakili semua penggunaan chatbot bebas.</p>
+</div>
+
+::: {.source-tag}
+Sumber: Scientific Reports (2025), DOI: 10.1038/s41598-025-97652-6
+:::
+
+## {background-color="#111E39" .dark}
+
+::: {.eyebrow}
+03 DESIRE
+:::
+
+### Solusinya: THINK Loop — gunakan AI tanpa menyerahkan kendali berpikir
+
+<div class="step-row">
+<div class="step"><div class="letter">T</div><h4>Try First</h4><p>Coba sendiri sebelum membuka AI.</p></div>
+<div class="connector"></div>
+<div class="step"><div class="letter">H</div><h4>Hint, Not Answer</h4><p>Minta petunjuk bertahap, bukan jawaban final.</p></div>
+<div class="connector"></div>
+<div class="step"><div class="letter">I</div><h4>Interrogate</h4><p>Uji alasan, asumsi, dan kemungkinan salah.</p></div>
+<div class="connector"></div>
+<div class="step"><div class="letter">N</div><h4>Note &amp; Reflect</h4><p>Tulis ulang pemahaman dengan kata sendiri.</p></div>
+<div class="connector"></div>
+<div class="step"><div class="letter">K</div><h4>Keep Ownership</h4><p>Uji kemampuan tanpa bantuan AI.</p></div>
+</div>
+
+<div class="pill" style="margin-top:1.4em;">AI sebagai tutor, sparring partner, dan pemberi feedback — bukan pengganti mahasiswa.</div>
+
+## {background-color="#F8F5EC"}
+
+::: {.eyebrow}
+04 ACTION
+:::
+
+### Mulai dari satu kebiasaan pada tugas berikutnya
+
+::: {.grid-2}
+
+<div>
+<div class="tag">Contoh: Belajar Rekursi</div>
+<div class="timeline" style="margin-top:.5em;">
+<div class="tl-item"><div class="tl-num">1</div><p>Tulis percobaan awal dan bagian yang membingungkan.</p></div>
+<div class="tl-item"><div class="tl-num">2</div><p>Minta AI memberi petunjuk tentang base case.</p></div>
+<div class="tl-item"><div class="tl-num">3</div><p>Tanyakan alasan, asumsi, dan edge case.</p></div>
+<div class="tl-item"><div class="tl-num">4</div><p>Jelaskan kembali dengan kata-kata sendiri.</p></div>
+<div class="tl-item"><div class="tl-num">5</div><p>Selesaikan satu soal variasi tanpa AI.</p></div>
+</div>
+</div>
+
+<div class="stat-tile">
+<h3 style="color:#F8F5EC;">Measure the Learning</h3>
+<p>✓ Can I explain it?</p>
+<p>✓ Can I transfer it?</p>
+<p>✓ Can I spot AI errors?</p>
+<p class="source" style="margin-top:.6em;">Bukan hanya: tugas sudah selesai?</p>
+</div>
+
+:::
+
+## {background-color="#111E39" .dark}
+
+### THE TAKEAWAY {.r-fit-text}
+
+> Don't let AI do all the thinking for you.
+
+The goal is not to think less with AI.
+The goal is to think better *because of* AI. {.fragment}
+
+<div class="pill" style="margin-top:1em;">Coba THINK Loop pada tugas berikutnya dan uji pemahamanmu tanpa AI.</div>

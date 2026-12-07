@@ -12,6 +12,8 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 - [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
 - [Showcase dan Hasil](03-showcase.qmd)
 - [Refleksi Individual](04-refleksi-individual.qmd)
+- [Paper Akademik: The Intelligence Paradox](paper.qmd)
+- [Slide Deck: The Intelligence Paradox](deck.qmd)
 
 ## Pemeriksaan submisi
 
