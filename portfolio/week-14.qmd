@@ -1,8 +1,8 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "19"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
@@ -18,8 +18,113 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 - AI role, prompt/output, serta human revision.
 - Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** 2 November 2026, melalui pesan tertulis kepada pihak sponsor eksternal. Kasus ini berkaitan dengan pencarian sponsor untuk INFEST 2026 (KSEP ITB), pada tahap melengkapi MoU kerja sama sponsor.
+
+**Persons dan relationship:** Saya sebagai anggota divisi Funds and Sponsorship INFEST 2026 berkomunikasi dengan PYC, calon sponsor dari pihak eksternal. Relasinya adalah relasi profesional dan baru: PYC belum menjadi mitra tetap, dan kepercayaan masih dibangun melalui kualitas komunikasi. PYC memegang keputusan apakah dan dengan paket apa mereka mendukung acara.
+
+**Objective dan initial state:** Objective saya adalah membuat PYC melihat ketertarikan, kepercayaan, dan keseriusan INFEST, sekaligus menunjukkan bahwa kami siap memenuhi kontraprestasi yang mereka harapkan. Secara praktis, tujuannya adalah melengkapi MoU agar proses kerja sama berlanjut lancar. Kondisi awal: MoU belum lengkap, dan saya perlu meminta kelengkapan sekaligus menanyakan hal lain secara sopan. Pesan semacam ini sulit karena nada yang terlalu menuntut dapat merusak kepercayaan, sedangkan nada yang terlalu longgar membuat proses tertunda.
+
+## Persons, characters, objective, dan state
+
+| Person | Peran | Objective | Authority | State |
+| :--- | :--- | :--- | :--- | :--- |
+| **Saya** | Anggota Funds and Sponsorship INFEST 2026 | Melengkapi MoU dan menjaga kepercayaan sponsor | Mengelola komunikasi dan kelengkapan dokumen dari sisi panitia | Ingin pesan terkesan sopan, serius, dan jelas |
+| **PYC (pihak eksternal)** | Calon dan kemudian sponsor INFEST | Mendapat kontraprestasi yang sesuai paket sponsor | Memutuskan dukungan, isi paket, dan data yang diberikan (termasuk data rekening mereka) | Sedang dalam proses administrasi kerja sama; respons mereka menentukan kelancaran MoU |
+
+Catatan: deskripsi karakter dan state PYC di atas adalah pembacaan saya dari interaksi yang ada, dan bukan klaim tentang kepribadian mereka.
+
+## AI role
+
+**Peran AI: Copilot.** AI membantu saya, sebagai manusia yang bertindak, menyusun struktur pesan agar lebih sopan, rapi, dan jelas. AI tidak mengirim pesan, tidak berkomunikasi dengan PYC, dan tidak mengambil keputusan atas nama panitia. Karena itu perannya bukan Delegate. Peran itu dipilih karena relasi dengan sponsor berisiko tinggi dan kepercayaannya harus tetap dimiliki manusia.
+
+## Prompt, output, dan revisi manusia
+
+::: {.evidence-block}
+**Prompt yang saya kirim ke AI:**
+
+> "Saya ingin reach out untuk melengkapi MoU agar proses kerja sama bisa berlanjut lancar dan sesuai serta dapat memberi kepercayaan, tolong buatkan respons saya."
+
+![Prompt dan output AI untuk menyusun pesan ke PYC](images/W14-prompt-output-ai.png)
+
+![Pesan akhir yang saya kirim ke PYC setelah revisi](images/W14-pesan-terkirim.png)
+
+**Ringkasan output AI:** AI menyusun pesan balasan kepada Mba Annisa (PYC) yang berisi: ucapan terima kasih; permintaan dua kelengkapan MoU, yaitu alamat resmi PYC serta nama dan jabatan penanda tangan MoU; klarifikasi bahwa jumlah likes di MoU dihitung pada 20 postingan terakhir di masing-masing akun, dengan ajakan memberi kabar jika perlu disesuaikan; informasi bahwa materi IG Story boleh menyusul setelah siap; dan penutup yang sopan.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+**Revisi manusia:**
+
+| Bagian output AI | Keputusan | Alasan |
+| :--- | :--- | :--- |
+| Struktur pesan yang bercampur antara permintaan kelengkapan MoU dan hal lain | **Diubah:** saya pisahkan menjadi dua bagian, yaitu (1) permintaan kelengkapan MoU dan (2) pertanyaan follow-up mengenai hal lain | Agar PYC tidak bingung mana yang harus segera dijawab dan mana yang bersifat tambahan |
+| Nada dan kesantunan kalimat | **Dipakai** | Sudah sopan dan sesuai dengan hubungan dengan PYC |
+
+## Batas wewenang
+
+Hal yang **tidak** saya serahkan kepada AI:
+1. **Nomor rekening PYC.** Data ini sensitif dan milik PYC, sehingga saya tidak memasukkannya ke AI.
+2. **Pembuatan MoU.** Dokumen MoU saya buat sendiri.
+3. **Pesan pertama kepada PYC.** Pesan pembuka dan cara menunjukkan keseriusan INFEST saya tulis sendiri.
+4. **Keputusan mengirim.** Saya yang membaca ulang, memutuskan, dan mengirim pesan.
+
+## Privacy, authority, dan risk review
+
+**Data yang dimasukkan ke AI:** kontraprestasi berupa video dari PYC dan jenis-jenis paket sponsor yang ditawarkan. Data ini bersifat informasi kerja sama dan relatif umum untuk keperluan menyusun pesan. Nomor rekening dan data pribadi anggota panitia atau PYC tidak dimasukkan.
+
+**Risiko dan penanganannya:**
+1. **Privasi dan kerahasiaan:** Isi kontraprestasi dan paket sponsor adalah informasi kerja sama dengan pihak eksternal. Saya membatasi apa yang dimasukkan ke AI hanya pada hal yang diperlukan untuk menyusun pesan. 
+2. **Authority error:** Risiko AI membuat janji yang tidak sesuai wewenang panitia. Karena itu saya memeriksa bahwa pesan akhir hanya memuat hal yang memang dapat dipenuhi INFEST, termasuk kontraprestasi video yang dimaksud.
+3. **Nada yang tidak pas:** Pesan yang terdengar generik dapat mengurangi kepercayaan. Saya menyesuaikan kalimat dengan situasi nyata dan hubungan dengan PYC.
+4. **Ketergantungan pada AI:** Bagian terpenting dari relasi (MoU, pesan pertama, penunjukan keseriusan) tetap saya kerjakan sendiri.
+
+## Alasan tidak memakai AI lebih banyak
+
+Pesan pertama kepada PYC, pembuatan MoU, dan cara menunjukkan keseriusan INFEST saya kerjakan sendiri. Alasannya, bagian itu adalah inti kepercayaan: PYC menilai niat dan kesungguhan panitia dari cara kami menulis dan bertindak. Jika AI mengerjakan semuanya, pesan berisiko terdengar umum dan relasinya bukan lagi milik saya. Nomor rekening juga tidak dimasukkan karena data itu milik PYC dan tidak perlu diproses AI.
+
+## Hasil
+
+MoU berhasil dilengkapi dan kerja sama sponsor dari PYC tercapai. Keterkaitan dengan evidence sebelumnya: penandatanganan MoU dengan PYC didokumentasikan pada portofolio Minggu 10. Saya tidak mengklaim bahwa AI adalah satu-satunya penyebab keberhasilan, karena kerja sama dipengaruhi banyak faktor, termasuk pesan pertama, MoU, dan komunikasi sebelumnya yang saya lakukan sendiri.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+| :--- | :--- |
+| Person & character | PYC adalah pihak eksternal dengan otoritas atas dukungan sponsor, sehingga nada pesan harus menghormati posisi mereka. |
+| Objective & state | Objective jelas: melengkapi MoU dan menumbuhkan kepercayaan. State: proses administrasi masih berjalan dan relasi masih baru. |
+| Repertoire & language | AI membantu merapikan struktur dan kesantunan. Saya memisahkan permintaan MoU dari pertanyaan lain agar pesan mudah dijawab. |
+| Response & adaptation | Pesan direvisi manusia sebelum dikirim, dan hasil akhirnya adalah MoU yang lengkap. |
+| Agreement/action | MoU lengkap dan kerja sama sponsor tercapai. |
+| Relationship outcome | Relasi dengan PYC terjaga dan berlanjut sebagai mitra sponsor. |
+
+## Penggunaan AI
+
+Dalam kasus ini AI berperan sebagai pembantu menysuun isi ini. Prompt di atas adalah prompt yang saya kirim. Output AI tidak dipakai mentah-mentah: saya memisahkan isi pesan menjadi dua bagian dan memeriksa bahwa isinya sesuai wewenang panitia. Saya tidak memasukkan nomor rekening PYC ke AI. 
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** PYC merespons pesan dan melengkapi data yang diminta, sehingga MoU dinyatakan lengkap dan kerja sama sponsor berlanjut.
+**Adaptation/replay:** Pada pesan sponsor berikutnya, saya akan menyimpan prompt dan versi sebelum dan sesudah revisi sejak awal, supaya perubahan manusia terdokumentasi lebih jelas.
+
+**Next practice:** Menambahkan pengecekan eksplisit sebelum memasukkan data kerja sama ke AI: apakah data itu perlu, dan apakah bisa disamarkan.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+| :--- | :---: | :--- |
+| Person & Character | 4 | Sponsor eksternal dan perannya jelas; karakter PYC dibaca dari interaksi |
+| Objective & State | 4 | Objective jelas dan terkait MoU yang nyata |
+| Repertoire, Language & AI | 4 | Peran Copilot dipilih dan dibatasi dengan alasan |
+| Response & Adaptation | 3 | Output AI direvisi (pesan dipisah), bagian lain |
+| Agreement, Action & Relationship | 4 | MoU lengkap dan kerja sama sponsor tercapai |
+
+**Total:** 19 / 20. Skor ini usulan awal. Naikkan atau turunkan setelah tangkapan layar prompt, output, dan pesan akhir terlampir.
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

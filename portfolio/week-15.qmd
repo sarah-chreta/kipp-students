@@ -1,8 +1,8 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "20"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
@@ -20,8 +20,121 @@ Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay.
 - Rekaman/transcript, observer feedback, serta decisive adaptation.
 - Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** Oktober sampai November 2026. Performance ini adalah rangkaian pekerjaan menyusun *Annual Partner Proposal* ShARE ITB Batch 9, mencakup banyak rapat koordinasi dan *weekly meeting*. Salah satu rapat kuncinya pada 15 November 2026, saat saya melaporkan progres proposal.
+
+**Persons dan relationship:** Saya sebagai PIC sponsorship *Annual Partner* ShARE ITB Batch 9. Pihak yang terlibat: Director dan Vice Director Partnership ShARE ITB Batch 9 (atasan langsung yang memberi arahan dan keputusan), serta President ShARE ITB (pemberi saran akhir dan penanda tangan proposal). Selain itu terlibat anggota divisi partnership lain yang membantu menyediakan dokumentasi foto dari pengalaman ShARE sebelumnya.
+
+**Objective dan initial state:** Objective saya adalah menyelesaikan proposal secepat mungkin agar tim dapat segera mulai mendekati perusahaan eksternal. Kondisi awal: ShARE ITB belum pernah memiliki program mencari partner yang mendanai seluruh acara dan program kerja selama setahun. Proposal harus dibuat dari awal, dengan BCC *partner proposal* sebagai satu-satunya rujukan.
+
+## Person, character, dan state map
+
+| Person | Peran | Objective | Authority | State |
+| :--- | :--- | :--- | :--- | :--- |
+| **Saya** | PIC sponsorship *Annual Partner* | Menyelesaikan proposal cepat dan siap dipakai approach | Menyusun isi paket dan kontraprestasi, mengusulkan harga | Membangun format baru dari nol dengan waktu terbatas |
+| **Director dan Vice Director Partnership** | Atasan langsung | Proposal selesai cepat dan paketnya laku dijual | Menyetujui isi, harga, dan arah proposal | Khawatir paket terlalu mahal sehingga tidak ada sponsor yang mengambil |
+| **President ShARE ITB** | Pemimpin tertinggi | Proposal mewakili ShARE ITB dengan layak | Memberi saran dan menandatangani proposal final | Memberi saran melalui Director dan Vice Director |
+
+## Performance plan
+
+Yang saya siapkan sebelum dan selama penyusunan:
+1. Template proposal yang mengacu pada BCC *partner proposal*.
+2. Poin-poin paket sponsor untuk empat tingkatan: *Official Partner*, *Gold*, *Silver*, dan *Bronze*.
+3. Kontraprestasi yang didapat di setiap paket.
+4. Penjelasan *Joint Program* yang khusus untuk *Official Partner*.
+5. Daftar kebutuhan foto dari pengalaman ShARE sebelumnya untuk dicantumkan di proposal.
+
+## Evidence
+
+::: {.evidence-block}
+![Halaman Partnership Packages pada proposal di Canva, menampilkan empat paket sponsor dan kontraprestasi](images/W15-proposal-paket-sponsor.png)
+
+![Grup koordinasi partnership: permintaan dan pengumpulan foto dokumentasi untuk dicantumkan di proposal (nomor telepon sudah disamarkan)](images/W15-wa-partnership-foto.png)
+
+![Halaman Preface proposal final, bertanggal 29 November 2026 dan ditandatangani President ShARE ITB Batch 9](images/W15-preface-ttd-president.png)
+
+![Pengiriman proposal final (Annual Partner Proposal ShARE ITB 2026/2027, 19 halaman) kepada PYC melalui WhatsApp](images/W15-wa-pengiriman-proposal-pyc.png)
+**Kontribusi saya:** Menyusun struktur dan isi paket sponsor, menyusun kontraprestasi, menjelaskan *Joint Program*, mengoordinasikan permintaan foto dan masukan President, serta merevisi paket setelah arahan Director dan Vice Director.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Feedback dari observer
+
+Feedback datang dari Director, Vice Director, dan President:
+1. Proposal diminta selesai secepatnya agar approach bisa segera dimulai.
+2. Saya diminta membuat daftar foto yang dibutuhkan untuk dicantumkan di proposal.
+3. Masukan dari President akan ditindaklanjuti setelah disampaikan.
+4. Paket yang ditawarkan diapresiasi karena bagus dan lengkap, dan saya dinilai sudah bisa mengeluarkan proposal sendiri dengan lengkap.
+
+## Decisive adaptation
+
+Pada tahap awal, Director dan Vice Director menyampaikan bahwa harga paket terlalu mahal. Saya menanggapi bahwa kontraprestasi yang diterima sponsor sangat banyak. Mereka tetap khawatir tidak ada sponsor yang mau mengambil paket tersebut.
+
+Saya mengubah pendekatan: dari mempertahankan harga dan kontraprestasi, menjadi **menurunkan harga paket sekaligus mengurangi kontraprestasi** sehingga seluruh isi paket sebanding dengan harganya. Dengan begitu kekhawatiran atasan tentang daya jual terjawab tanpa membuat paket tampak murah tapi berisi terlalu banyak.
+
+Setelah penyesuaian ini, proposal dapat difinalkan dan disetujui.
+
+## Agreement dan action
+
+**Agreement:** Paket disesuaikan antara harga dan kontraprestasi, dan proposal final disetujui, termasuk tanda tangan President ShARE ITB.
+
+**Action:** Proposal final bertanggal 29 November 2026 dan ditandatangani President. Setelah itu saya mulai mendekati perusahaan eksternal, dimulai dengan mengirim proposal beserta pesan pengantar kepada PYC melalui WhatsApp.
+
+## Relationship outcome
+
+Hubungan dengan Director, Vice Director, dan President terjaga baik. Perbedaan pendapat soal harga tidak berubah menjadi konflik, karena saya menyampaikan alasan saya dan menyesuaikan rencana setelah memahami kekhawatiran mereka. Saya juga mendapat apresiasi atas kelengkapan paket dan kemampuan menyelesaikan proposal secara mandiri.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+| :--- | :--- |
+| Person & character | Tiga pihak dengan otoritas berbeda dipetakan. Atasan langsung fokus pada daya jual, President pada kualitas dan nama baik ShARE ITB. |
+| Objective & state | Objective jelas: proposal cepat selesai agar approach segera dimulai. Kondisi awal (tanpa program sebelumnya) membuat waktu dan referensi terbatas. |
+| Repertoire & language | Saya memakai kerangka paket bertingkat, kontraprestasi yang konkret, dan penjelasan *Joint Program* untuk menjelaskan nilai paket kepada atasan. |
+| Response & adaptation | Keberatan soal harga direspons dengan argumen nilai, lalu disesuaikan menjadi paket yang lebih terjangkau dengan kontraprestasi yang selaras. |
+| Agreement/action | Proposal final ditandatangani President dan sudah dapat dipakai approach. |
+| Relationship outcome | Hubungan kerja dengan pimpinan terjaga dan saya mendapat apresiasi. |
+
+## AI critique
+
+Saya **tidak menggunakan AI** untuk menyusun proposal sponsor, termasuk paket, harga, kontraprestasi, dan isi *Joint Program*. AI hanya saya pakai untuk menyusun struktur tulisan portofolio ini dari cerita yang saya berikan.
+
+Alasan tidak memakai AI untuk proposal:
+1. Isi paket, harga, dan kontraprestasi adalah keputusan bisnis dan komitmen ShARE ITB kepada pihak luar, sehingga hanya manusia yang berwenang menetapkannya.
+2. Proposal mewakili nama organisasi dan hubungan dengan calon mitra. Saya perlu memahami dan bertanggung jawab atas setiap janji yang tercantum.
+3. Negosiasi dengan Director dan Vice Director membutuhkan pembacaan situasi langsung, yang tidak dapat saya serahkan kepada AI.
+
+Dalam penulisan portofolio ini, Claude membantu menyusun struktur dari cerita dan bukti yang saya berikan. Saya memeriksa bahwa isinya sesuai dengan yang saya alami, dan AI tidak mengarang kejadian maupun angka.
+
+## Refleksi pribadi
+
+Proses ini menarik bagi saya dan saya belajar banyak, terutama bagaimana membuat proposal sponsor dari nol sampai benar-benar selesai dan bisa dipakai untuk mulai mendekati perusahaan sendiri. Saya belajar menyusun paket yang jelas dan lengkap, menerima keberatan dari atasan tanpa kehilangan arah, dan menyesuaikan rencana ketika ada kekhawatiran yang masuk akal. Yang berhasil saya lakukan dengan baik adalah menyelesaikan proposal sebelum Desember sehingga tim bisa langsung bergerak.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Lihat bagian *Feedback dari observer* di atas.
+
+**Adaptation/replay:** Penyesuaian harga dan kontraprestasi paket setelah masukan Director dan Vice Director.
+
+**Next practice:** Sebelum pertemuan atau pesan pertama dengan calon sponsor, saya akan menyiapkan jawaban tertulis untuk keberatan yang paling mungkin muncul, terutama soal harga paket, lengkap dengan data pendukung (misalnya perbandingan nilai kontraprestasi per paket). Dengan begitu keberatan bisa dijawab dengan angka dan tidak perlu baru diubah setelah ditolak.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+| :--- | :---: | :--- |
+| Person & Character | 4 | Director, Vice Director, dan President dipetakan dengan otoritas dan kekhawatirannya |
+| Objective & State | 4 | Objective dan kondisi awal (tanpa program sebelumnya) jelas |
+| Repertoire, Language & AI | 4 | Kerangka paket bertingkat dan argumen nilai; batas AI dinyatakan jelas |
+| Response & Adaptation | 4 | Keberatan soal harga direspons dengan penyesuaian paket |
+| Agreement, Action & Relationship | 4 | Proposal final ditandatangani President dan approach dimulai; relasi terjaga |
+
+**Total:** 20 / 20. Skor ini usulan awal berdasarkan bukti yang ada. Naikkan atau turunkan setelah bukti rapat 15 November dan tanda tangan terlampir.
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

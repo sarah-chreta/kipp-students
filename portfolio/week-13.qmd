@@ -1,8 +1,8 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
@@ -18,8 +18,99 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 - Public artifact serta sumber evidence.
 - Context-collapse/reputation check, response, dan correction bila diperlukan.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** 30 Oktober 2026, diunggah di Instagram. Artifact berupa materi poster NUSATANI untuk babak final GEMASTIK XIX divisi Desain Pengalaman Pengguna (UX).
+
+**Persons dan relationship:** Saya sebagai anggota tim NUSATANI menyampaikan pesan ini kepada publik di Instagram, yaitu mahasiswa dan masyarakat umum. Sebagian besar dari mereka tidak mengenal tim secara pribadi, sehingga relasinya adalah relasi publik: audiens terdiri dari orang-orang nyata, tetapi tidak dapat dikenali satu per satu.
+
+**Objective dan initial state:** Mengenalkan NUSATANI (aplikasi panduan pertanian berbasis AI/IoT untuk petani Indonesia) sebagai inovasi tim untuk final GEMASTIK tahun ini, sekaligus membuat publik tahu dan peduli pada masalah pertanian saat ini. Kondisi awal: menurut pengamatan saya, sebagian besar orang tidak tahu bahwa gagal panen cukup sering terjadi di pertanian dan bahwa regenerasi petani perlu diperhatikan.
+
+## Public character, target, dan objective
+
+**Target publik:** Mahasiswa dari berbagai jurusan dan masyarakat umum.
+
+**Character publik (pengamatan saya):** Mereka umumnya tidak berkecimpung di bidang pertanian. Mereka lebih mengenal teknologi dan media sosial daripada isu pertanian, dan umumnya belum tahu soal masalah gagal panen serta regenerasi petani.
+
+**Objective:**
+1. Publik mengenal NUSATANI sebagai inovasi tim untuk final GEMASTIK XIX.
+2. Publik mengetahui bahwa gagal panen dan kurangnya regenerasi petani adalah masalah nyata yang perlu diperhatikan.
+3. Publik tergerak untuk peduli dan mendukung.
+
+**Core meaning:** Pertanian Indonesia menghadapi gagal panen dan persoalan regenerasi petani, dan NUSATANI adalah inovasi tim untuk membantu menjawab masalah itu.
+
+**Primary action:** Tergerak dan mengetahui mengenai masalah pertanian sekarang ini dan memahami inovasi yang kami beri kepada pertanian yang berbentuk aplikasi serta dapat tergerak untuk bekerja bersama dan berkolaborasi untuk membantu masalah pertanian.
+
+## Public artifact
+
+::: {.evidence-block}
+![Poster NUSATANI yang diunggah di Instagram pada 30 Oktober 2026, untuk final GEMASTIK XIX divisi UX](images/W13-poster-nusatani.png)
+
+**Tautan postingan:** https://www.instagram.com/p/DfH2sb7koT_/?fqnt=MTdnNWZvbndrM3oyYQ==
 :::
 
-{{< include ../includes/evidence-template.md >}}
+**Sumber evidence yang dipakai pada materi:**
+
+1. Badan Pangan Nasional. (2024). *Indeks ketahanan pangan kabupaten/kota 2024*. Pusat Data dan Sistem Informasi Pangan.
+2. Badan Pusat Statistik. (2023, December 4). *Hasil pencacahan lengkap Sensus Pertanian 2023: Tahap I*. Badan Pusat Statistik.
+
+Catatan kontribusi: Saya sebagai team leader dan membuat poster ini mulai dari isi, design, dan finalisasi. Anggota kelompok saya membantu melengkapi isi poster dan berkontribusi untuk merapikan poster.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+| :--- | :--- |
+| Person & character | Publik yang dituju beragam dan umumnya tidak akrab dengan isu pertanian, sehingga pesan perlu mudah dipahami tanpa pengetahuan awal. |
+| Objective & state | Objective dua lapis: mengenalkan inovasi dan membangun kepedulian pada masalah pertanian. Kondisi awal publik dinilai belum tahu tentang gagal panen dan regenerasi petani. |
+| Repertoire & language | Medium visual (poster di Instagram) cocok untuk publik luas. Sumber data resmi (Badan Pangan Nasional dan BPS) dipakai agar klaim dapat ditelusuri. |
+| Response & adaptation | Respons yang diterima berupa dukungan dan komentar positif. Tidak ada kritik atau pertanyaan yang memerlukan penyesuaian pesan. |
+| Agreement/action | Tidak ada tindakan terukur selain apresiasi (like dan komentar). Dampak pada perilaku atau pemahaman publik tidak dapat saya klaim karena tidak diukur. |
+| Relationship outcome | Publik merespons positif, tidak ada keluhan atau kesalahpahaman yang saya temukan. |
+
+## Context-collapse dan reputation check
+
+**Catatan kejujuran:** Saya tidak melakukan pengecekan formal sebelum unggahan. Analisis berikut saya susun setelah kejadian.
+
+1. **Screenshot test:** Poster dapat dipotong atau di-screenshot per bagian. Risiko utamanya adalah data atau klaim tentang gagal panen terlepas dari konteks sumber dan tahun datanya. Karena itu, nama dan tahun sumber (Badan Pangan Nasional 2024; BPS 2023) perlu tercantum di poster. Pada poster saya, nama dan tahun sumber ini belum tercantum di semua bagian, sehingga hal ini menjadi keterbatasan.
+2. **Simplification tanpa distortion:** Pesan inti disederhanakan menjadi masalah pertanian dan inovasi NUSATANI. Risiko distorsi muncul jika inovasi dianggap menyelesaikan seluruh masalah pertanian, padahal NUSATANI adalah panduan bagi petani.
+3. **Reputasi:** Unggahan membawa nama tim dan ajang GEMASTIK. Karena memuat klaim berbasis data, akurasi angka pada poster perlu sesuai sumbernya.
+
+## Respons publik
+Total **45 likes**. Komentar bernada menyemangati dan memuji (misalnya menyebut inovasinya keren). Reach dan impact berbeda: 45 likes menunjukkan perhatian, tetapi tidak membuktikan bahwa publik jadi memahami masalah gagal panen dan regenerasi petani. 
+
+## Koreksi
+
+Tidak ada koreksi atau ralat yang dilakukan setelah unggahan.
+
+## Penggunaan AI
+
+Claude digunakan untuk membantu menyusun struktur portofolio ini dari cerita dan data yang saya berikan. Rumusan objective dan core meaning dikembangkan dari penjelasan saya, dan saya memeriksa bahwa isinya sesuai dengan tujuan unggahan. C
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Dukungan dan komentar positif dari pengikut Instagram. Tidak ada kritik atau pertanyaan yang tercatat.
+
+**Adaptation/replay:** Pada unggahan berikutnya saya akan mencantumkan ajakan tindakan yang eksplisit dan memeriksa data jangkauan dan interaksi, supaya dampak dapat dibedakan dari sekadar *exposure*.
+
+**Next practice:** Menyiapkan satu pengecekan *screenshot test* sebelum mengunggah materi berbasis data.
+
+## Self-assessment 
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+| :--- | :---: | :--- |
+| Person & Character | 4 | Publik mahasiswa dan umum diidentifikasi beserta pengetahuan awalnya |
+| Objective & State | 4 | Objective dan kondisi awal jelas, tetapi kondisi awal publik berdasarkan pengamatan, bukan data |
+| Repertoire, Language & AI | 3 | Poster visual dengan sumber resmi; batas AI dinyatakan jujur |
+| Response & Adaptation | 4 | Respons hanya likes dan komentar positif; tidak ada penyesuaian pesan |
+| Agreement, Action & Relationship | 3 | Tidak ada tindakan atau dampak terukur selain apresiasi |
+
+**Total:** 18 / 20. Skor ini usulan awal berdasarkan bukti yang ada. Sesuaikan jika kamu punya bukti tambahan.
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

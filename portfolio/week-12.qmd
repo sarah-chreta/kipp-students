@@ -1,8 +1,8 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "19"
 assessor_score: "—"
 description: "Framing, deliberation, sufficient agreement, dan collective action."
 categories: [Community, Deliberation]
@@ -18,8 +18,107 @@ Memfasilitasi community communication melintasi perbedaan dan power menuju actio
 - Sedikitnya tiga frames dan lima options.
 - Deliberation evidence, safeguard, action, dan review plan.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** 10 Oktober 2026, pukul 20.00 sampai 22.00 WIB, melalui Zoom. Pertemuan pertama (*first meet*) mentoring *consulting project* ShARE ITB Batch 9.
+
+**Persons dan relationship:** Saya sebagai *associate* ShARE ITB Batch 9 yang mendapat topik *purpose-led* pada spesialisasi teknologi. Hadir juga Kak Ody sebagai mentor dan enam *associate* lain di Batch 9. Semuanya berada pada topik yang sama dengan spesialisasi berbeda. Kami berstatus setara sebagai *associate*, sedangkan mentor memegang otoritas atas isi program dan jalannya proses mentoring.
+
+**Objective dan initial state:** Objective pertemuan ini adalah menyamakan pemahaman tentang topik, alur kerja sampai November, aturan main (*do's and don'ts*), dan tugas pertama, lalu menyepakati format pertemuan mingguan. Pada awal pertemuan, para *associate* belum saling mengenal dan belum ada kesepakatan format pertemuan mingguan.
+
+## Community person map
+
+| Person/kelompok | Fact yang dibawa | Story/value | Position awal |
+| :--- | :--- | :--- | :--- |
+| Kak Ody (mentor) | Program berjalan sampai November, dengan enam pertemuan mingguan dan *deadline* unggah PR di setiap minggu | Progres harus terekam sejak awal dan tidak menumpuk di minggu terakhir | Pertemuan mingguan dan pengumpulan PR berkala sebagai kerangka program |
+| Saya (*associate* topik *purpose-led*, spesialisasi teknologi) | Baru mengenal ruang lingkup topik dan tugas pertama | Ingin jelas soal ekspektasi dan tugas, dan ingin ruang bertanya | Terbuka pada format apa pun yang menjaga progres terekam |
+| Enam *associate* lain | Spesialisasi berbeda pada topik yang sama; jadwal masing-masing tidak diketahui sejauh yang saya catat | Kebutuhan bertanya dan fleksibilitas waktu | Menjawab pertanyaan mentor tentang format pertemuan mingguan; mayoritas memilih asinkron dan individual |
+
+Catatan keterbatasan: saya tidak mencatat posisi, fakta, dan nilai masing-masing *associate* lain secara rinci selama pertemuan. Kolom *associate* lain di atas hanya menggambarkan hal yang saya ingat dan amati, bukan klaim tentang motivasi pribadi mereka.
+
+## Tiga frames dan lima options
+
+**Catatan kejujuran:** Pertemuan ini bersifat orientasi, sehingga tidak ada perdebatan antar-*frame*. Ketiga *frame* di bawah adalah lensa analisis saya setelah kejadian, bukan *frame* yang secara eksplisit diperdebatkan peserta.
+
+Frames:
+
+1. **Orientasi dan kejelasan:** pertemuan sebagai sarana menyamakan pemahaman topik, aturan, dan tugas pertama. *Frame* ini paling dominan karena mentor menjelaskan seluruh isi program sebelum sesi tanya jawab.
+2. **Akuntabilitas progres:** deadline unggah PR setiap minggu membuat progres terekam dan tidak menumpuk di akhir. Ini yang disampaikan mentor.
+3. **Otonomi dan fleksibilitas:** format pertemuan disesuaikan dengan kebutuhan dan waktu masing-masing *associate*. *Frame* ini muncul ketika mentor menanyakan preferensi format.
+
+Options untuk format pertemuan mingguan:
+
+1. Pertemuan mingguan secara daring (ditanyakan mentor).
+2. Pertemuan asinkron (ditanyakan mentor).
+3. Mentoring individual atas permintaan (ditanyakan mentor).
+4. *Pilot* beberapa minggu dengan review format. Tidak dibahas, ini analisis saya setelah kejadian.
+5. Pertemuan daring hanya pada minggu tertentu yang ditentukan bersama (milestone). Tidak dibahas, ini analisis saya setelah kejadian.
+
+Yang benar-benar dibahas hanya tiga *option* (nomor 1 sampai 3). Dua sisanya saya tambahkan sebagai analisis agar sesuai syarat lima *options*, dan tidak diklaim sebagai kejadian.
+
+## Deliberation dan safeguard
+
+::: {.evidence-block}
+![Tangkapan layar Zoom pertemuan mentoring ShARE ITB Batch 9, dengan mentor sedang presentasi (wajah peserta lain perlu diburamkan sebelum dipublikasikan)](images/W12-zoom-mentoring-share-itb.jpg)
 :::
 
-{{< include ../includes/evidence-template.md >}}
+Urutan pertemuan: perkenalan masing-masing peserta, perkenalan mentor, penjelasan seluruh isi program oleh mentor (gambaran umum, *do's and don'ts*, objective, dan tugas pertama), sesi tanya jawab, lalu dokumentasi. Selama sesi, beberapa peserta bertanya dan ada yang memberikan opini.
+
+Mentor kemudian menanyakan format pertemuan mingguan yang diinginkan: daring setiap minggu, asinkron, atau individual.
+
+**Sufficient agreement:** Peserta setuju memakai format asinkron dan individual. Jika ada yang ingin bertanya atau melakukan mentoring sendiri, cukup menghubungi mentor melalui pesan pribadi. Jumlah persis peserta yang setuju tidak saya catat, dan tidak ada penolakan atau *dissent* eksplisit yang saya ingat. Saya tidak mengklaim adanya *dissent* yang tidak terjadi.
+
+**Safeguard:** Setiap peserta diberi giliran bicara jika ada yang ingin bertanya atau merasa bingung.
+
+## Collective action dan evidence
+
+- Format pertemuan mingguan: asinkron, dengan opsi mentoring individual melalui pesan pribadi ke mentor.
+- Setiap minggu ada *deadline* unggah PR agar progres terekam dan tidak menumpuk di minggu submission terakhir.
+- Aksi pertama: mengerjakan tugas pertama sesuai penjelasan mentor.
+- Review plan: Tidak ada rencana review formal yang disepakati pada pertemuan ini.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+| :--- | :--- |
+| Person & character | Peserta setara sebagai *associate* dengan spesialisasi berbeda, mentor memegang otoritas program. Kekuasaan yang tidak setara ini cukup terlihat pada saat mentor menentukan kerangka program, lalu bertanya soal format. |
+| Objective & state | Objective jelas pada level mentor dan saya (memahami program dan tugas). State para *associate* sebagian besar masih baru dan belum saling mengenal. |
+| Repertoire & language | Peran saya lebih sebagai peserta yang mendengarkan dan ikut menjawab, bukan fasilitator. Repertoire fasilitasi saya tidak banyak digunakan pada pertemuan ini. |
+| Response & adaptation | Format pertemuan disesuaikan dengan preferensi peserta (dari mingguan daring menjadi asinkron dan individual), sehingga ada adaptasi dari respons kelompok. |
+| Agreement/action | Ada kesepakatan format dan aksi lanjutan yang jelas (deadline PR mingguan, mentoring individual atas permintaan). |
+| Relationship outcome | Relasi dengan mentor dan sesama *associate* terbentuk secara netral dan terbuka. Belum ada konflik atau ketegangan yang perlu dikelola. |
+
+**Keterbatasan:** Pertemuan ini adalah pertemuan orientasi dengan satu keputusan sederhana. Ini bukan contoh deliberasi komunitas yang melintasi perbedaan kepentingan tajam, sehingga beberapa bagian ideal minggu ini (tiga *frame* yang diperdebatkan, lima *option* yang dibahas, *dissent* yang dicatat) tidak dapat saya klaim terpenuhi penuh.
+
+## Penggunaan AI
+
+Claude digunakan untuk membantu menyusun struktur portofolio dari cerita yang saya tuliskan sendiri tentang pertemuan ini. Tiga *frame* dan dua *option* tambahan (nomor 4 dan 5) adalah usulan analisis yang saya terima dan beri label jelas sebagai analisis setelah kejadian, bukan kejadian nyata. AI tidak digunakan untuk mengarang *dissent* atau jumlah persetujuan. Saya memeriksa bahwa isi tiap bagian sesuai dengan yang saya alami dan ingat dari pertemuan.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Diberi semangat untuk weekly meeting selanjutnya dan perjalanannya keseluruhan consulting project ini karena pastinya akan menjadi perjalanan yang sulit, tetapi jika butuh bantuan bisa langsung reach out mentor.
+
+**Adaptation/replay:** Pada pertemuan komunitas berikutnya, saya akan lebih aktif mencatat posisi, fakta, dan nilai tiap peserta serta jumlah yang setuju, supaya evidence deliberasi lebih lengkap.
+
+**Next practice:** Mencatat jumlah persetujuan dan alasan penolakan secara eksplisit saat ada keputusan kelompok.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+| :--- | :---: | :--- |
+| Person & Character | 4 | Peran mentor dan *associate* dipetakan, tetapi detail posisi peserta lain terbatas |
+| Objective & State | 4 | *Fact*, *story*, dan *position* belum dicatat rinci per kelompok |
+| Repertoire, Language & AI | 4 | Pertemuan orientasi; saya lebih banyak mendengarkan, *frame* dan *option* tambahan berupa analisis |
+| Response & Adaptation | 3 | Format pertemuan diadaptasi dari respons kelompok |
+| Agreement, Action & Relationship | 4 | Kesepakatan dan aksi jelas, tetapi jumlah setuju, *dissent*, dan review plan belum tercatat |
+
+**Total:** 19 / 20. Skor ini usulan awal berdasarkan bukti yang ada. Sesuaikan jika kamu punya bukti tambahan.
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
