@@ -18,7 +18,7 @@ include-in-header:
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&family=Inter:wght@400;500;600;700&display=swap">
 ---
 
-## {background-color="#F8F5EC"}
+## {#attention background-color="#F8F5EC"}
 
 ::: {.eyebrow}
 01 TARGET + ATTENTION
@@ -44,7 +44,7 @@ include-in-header:
 
 :::
 
-## {background-color="#F8F5EC"}
+## {#evidence background-color="#F8F5EC"}
 
 ::: {.eyebrow}
 02 INTEREST
@@ -75,7 +75,7 @@ include-in-header:
 
 :::
 
-## {background-color="#F8F5EC"}
+## {#amplifier background-color="#F8F5EC"}
 
 ::: {.eyebrow}
 02 INTEREST
@@ -109,7 +109,7 @@ include-in-header:
 
 Kuncinya bukan seberapa sering AI dipakai, tetapi bagaimana interaksi belajar dirancang. {.fragment}
 
-## {background-color="#F8F5EC"}
+## {#rct background-color="#F8F5EC"}
 
 ::: {.eyebrow}
 02 INTEREST
@@ -127,7 +127,7 @@ Kuncinya bukan seberapa sering AI dipakai, tetapi bagaimana interaksi belajar di
 Sumber: Scientific Reports (2025), DOI: 10.1038/s41598-025-97652-6
 :::
 
-## {background-color="#111E39" .dark}
+## {#thinkloop background-color="#111E39" .dark}
 
 ::: {.eyebrow}
 03 DESIRE
@@ -149,7 +149,7 @@ Sumber: Scientific Reports (2025), DOI: 10.1038/s41598-025-97652-6
 
 <div class="pill" style="margin-top:1.4em;">AI sebagai tutor, sparring partner, dan pemberi feedback — bukan pengganti mahasiswa.</div>
 
-## {background-color="#F8F5EC"}
+## {#action background-color="#F8F5EC"}
 
 ::: {.eyebrow}
 04 ACTION
@@ -180,7 +180,7 @@ Sumber: Scientific Reports (2025), DOI: 10.1038/s41598-025-97652-6
 
 :::
 
-## {background-color="#111E39" .dark}
+## {#takeaway background-color="#111E39" .dark}
 
 ### THE TAKEAWAY {.r-fit-text}
 
