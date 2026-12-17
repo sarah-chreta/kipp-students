@@ -62,7 +62,7 @@ Brief Kasus 1: "Pilih satu kemampuan yang ingin Anda kembangkan agar lebih bergu
 | Attention | Sadar akan masalah penumpukan tugas. | K: Menyadari dampak buruk overcommitment. | Evaluasi pengalaman masa lalu. | Pengakuan bahwa jadwal sering bentrok. |
 | Interest | Tertarik memperbaiki pola pengambilan keputusan. | A: Membangun nilai tanggung jawab realistis. | Merumuskan teknik pause statement. | Keinginan mencoba pola komunikasi baru. |
 | Desire | Ingin tetap terbuka pada peluang tanpa burnout. | S: Mengintegrasikan jeda dalam komunikasi. | Latihan penyusunan pesan. | Draf pesan yang sopan dan lugas. |
-| Action | Menerapkan pause statement pada situasi nyata/uji ulang. | S: Konsistensi eksekusi di lapangan. | Simulasi merespons tawaran mendadak. | Keputusan yang diambil berdasarkan evaluasi kapasitas secara penuh. |
+| Action | Menerapkan pause statement pada situasi nyata/uji ulang, siap berganti repertoar dan merevisi dugaan jika situasi berubah. | S: Konsistensi eksekusi di lapangan. | Simulasi merespons tawaran mendadak, termasuk saat ditekan balik dan saat solusi pertama gagal. | Keputusan yang diambil berdasarkan evaluasi kapasitas secara penuh, dengan dua tujuan yang tarik-menarik dikelola secara eksplisit. |
 
 # C) Skrip Percakapan
 
@@ -128,7 +128,8 @@ Minta mahasiswa memberikan evaluasi sementara mengenai revisi diagnosis ASK, rev
 ### U006 - Mahasiswa - Evaluasi Sementara (ASK, SWOT, Poin Kunci)
 
 1. Revisi Diagnosis ASK Diri:
-Berdasarkan simulasi dan refleksi yang saya lakukan, menurut saya faktor yang paling dominan adalah Attitude, kemudian diikuti oleh Skill. Saya sebenarnya sudah menyadari bahwa saya memiliki tanggung jawab akademik dan organisasi yang perlu dipertimbangkan sebelum menerima komitmen baru. Jadi, masalahnya bukan sepenuhnya karena saya tidak mengetahui apa yang seharusnya dilakukan. Hambatan utamanya adalah saya terlalu antusias ketika mendapat kesempatan baru dan merasa sayang jika harus melewatkannya. Saya juga terkadang khawatir dianggap kurang antusias atau mengecewakan orang lain jika tidak langsung menyetujui ajakan mereka. Di sisi lain, saya belum terbiasa menggunakan langkah konkret seperti mengecek jadwal dan menunda jawaban sampai saya yakin dengan kapasitas diri.
+Jujur, di titik ini saya sempat belum yakin faktor mana yang paling dominan. Awalnya saya menduga ini murni soal assertiveness, karena saya merasa susah menolak kalau ada orang yang mengajak dengan antusias. Tapi setelah saya lihat lagi pola di U002 dan U003, saya mulai mikir, jangan-jangan ini juga soal manajemen waktu, karena saya memang belum punya cara yang sistematis untuk mengecek jadwal sebelum menjawab. Saya belum langsung yakin dua dugaan itu benar, karena saat saya coba bayangkan situasi di mana saya "dipaksa" menolak secara langsung (bukan sekadar menunda jawaban), saya tidak merasa sesulit itu—keraguan saya justru paling kuat muncul saat ada tawaran yang kelihatannya seru dan saya takut kehilangan kesempatan.
+Dari situ saya baru lebih yakin bahwa penyebab utamanya adalah FOMO dan antusiasme berlebih (Attitude), bukan ketidakmampuan menolak. Bukti paling jelas ada di U002: saya langsung bilang "boleh banget" bukan karena merasa tidak enak menolak, tapi karena saya memang senang dan tertarik duluan sebelum sempat mempertimbangkan kapasitas. Faktor kedua yang ikut berperan adalah Skill, karena saya belum terbiasa menggunakan langkah konkret seperti mengecek jadwal dan menunda jawaban secara sadar sebelum menerima komitmen baru.
 
 2. Revisi SWOT Diri:
 - Strengths: Antusiasme belajar, terbuka pada peluang, mulai mampu mengenali kebiasaan yang perlu diperbaiki.
@@ -137,7 +138,7 @@ Berdasarkan simulasi dan refleksi yang saya lakukan, menurut saya faktor yang pa
 - Threats: Tekanan dari banyaknya kesempatan menarik, rasa takut ketinggalan (FOMO), dan rasa tidak enak menolak.
 
 3. Poin Evaluasi Kunci:
-Kebiasaan impulsif muncul dari dorongan emosional antusiasme dan apresiasi atas kepercayaan orang lain, yang mengaburkan pertimbangan konsekuensi jangka panjang. Penggunaan pause statement memberikan solusi konkret tanpa mengorbankan rasa hormat kepada pengajak.
+Kebiasaan impulsif muncul dari dorongan emosional antusiasme dan apresiasi atas kepercayaan orang lain, yang mengaburkan pertimbangan konsekuensi jangka panjang, bukan dari ketidakmampuan menolak seperti dugaan awal saya. Penggunaan pause statement memberikan solusi konkret tanpa mengorbankan rasa hormat kepada pengajak, meskipun saya belum tahu apakah pause statement ini akan cukup pada situasi yang lebih mendesak.
 
 ### AI006 - Fasilitator - Uji Ulang (Skenario Darurat)
 
@@ -158,11 +159,54 @@ Indikator Evaluasi:
 4. Tetap menjaga komunikasi dengan memberikan kepastian waktu konfirmasi balik.
 5. Menilai kualitas keputusan agar tidak memicu krisis di tugas yang sudah ada.
 
-### AI007 - Fasilitator - Tahap Konfirmasi Akhir
+### AI008 - Ketua Divisi - Tekanan Balik
+
+"Sarah, aku ngerti kamu mau cek jadwal dulu, tapi jujur aku nggak punya waktu buat nunggu kamu mikir panjang. Ini udah H-2, kalau kamu nggak langsung pastiin sekarang, aku harus buru-buru cari orang lain dadakan, dan itu bisa bikin persiapan acara kacau atau bahkan gagal total. Aku butuh kepastian sekarang, Sar, bukan nanti setelah kamu cek-cek jadwal dulu."
+
+### U008 - Mahasiswa - Solusi Parsial & Delegasi, Menimbang Dua Tujuan yang Tarik-Menarik
+
+Di titik ini saya sadar ada dua tujuan yang benar-benar tarik-menarik buat saya: di satu sisi saya ingin tetap loyal dan bisa diandalkan organisasi yang sudah memercayai saya, tapi di sisi lain saya juga punya tanggung jawab akademik yang kalau saya abaikan bisa berantakan. Saya tidak mau otomatis memilih salah satu tanpa mikir, jadi saya coba cari jalan tengah yang mengakomodasi dua-duanya, bukan sekadar menolak atau menyanggupi penuh.
+
+Saya juga sempat kepikiran, jangan-jangan ini cuma cara ketua divisi menguji seberapa saya bisa diandalkan kalau ditekan, bukan beneran separah itu. Tapi daripada saya berasumsi sendiri, saya putuskan langsung menawarkan solusi konkret dulu sambil tetap terbuka kalau ternyata situasinya memang semendesak itu.
+
+Pesan ke ketua divisi:
+"Aku denger kekhawatiran kamu, dan aku nggak mau kamu kelabakan nyari orang dadakan. Jadi gini, aku belum bisa pegang penuh dua hari ke depan karena ada deadline akademik yang nggak bisa aku tinggalkan total, tapi aku bisa langsung pegang hari pertama penuh sebagai korlap sekarang juga, sementara untuk hari kedua aku bantu hubungi dan briefing [nama rekan] yang aku rasa sanggup nerusin, supaya kamu tetap ada korlap di lapangan. Aku juga tetap pegang komunikasi penting selama dua hari itu meski nggak full di lapangan hari kedua. Gimana, ini cukup bantu buat sekarang?"
+
+### AI009 - Ketua Divisi - Informasi Baru: Bukan Sekadar Tekanan
+
+"Oke, itu lumayan banget bantu, Sar. Jujur, tadinya aku juga agak maksa karena pengen liat seberapa jauh kamu bisa diandalkan kalau situasinya darurat. Tapi aku mau jujur juga, ini beneran bukan cuma ngetes doang—sebelum aku hubungi kamu, aku udah coba dua orang lain duluan, dan dua-duanya nolak karena alasan masing-masing. Jadi aku emang udah kehabisan opsi beneran, bukan cuma nyoba-nyoba nekan kamu doang."
+
+### U009 - Mahasiswa - Mengoreksi Dugaan Awal & Menguatkan Solusi
+
+Dari informasi ini saya sadar dugaan awal saya keliru—saya sempat mengira ini cuma semacam ujian loyalitas atau cara ketua divisi melihat seberapa jauh saya bisa ditekan, padahal ternyata dia memang betul-betul kehabisan opsi karena dua orang lain sudah menolak duluan. Ini mengubah cara saya melihat situasinya: bukan lagi soal "apakah saya lolos ujian loyalitas", tapi soal bagaimana saya bisa benar-benar membantu secara realistis tanpa mengorbankan tanggung jawab saya yang lain.
+
+"Makasih udah jujur, itu bikin aku lebih paham gimana mendesaknya situasi ini. Kalau gitu aku akan pastikan hari pertama ini aku benar-benar full fokus jadi korlap, dan aku langsung hubungi [nama rekan] sekarang juga buat briefing hari kedua, supaya nggak ada waktu yang kebuang. Aku kabarin kamu begitu dia konfirmasi ya."
+
+### AI010 - Ketua Divisi - Delegasi Gagal
+
+"Sar, ini aku baru dapet kabar, [nama rekan] yang mau kamu delegasikan ternyata juga nggak bisa, dia ada ujian praktikum pas hari kedua acara kita. Waktu kita makin mepet nih, gimana ini?"
+
+### U010 - Mahasiswa - Revisi Rencana Ronde 2
+
+Dari percobaan pertama saya belajar bahwa mengandalkan satu orang pengganti saja berisiko kalau ternyata dia juga tidak bisa, jadi saya tidak mau mengulang cara yang sama (mencari satu pengganti lagi lalu berharap dia bisa). Kali ini saya tambahkan elemen baru: menyiapkan lebih dari satu opsi sekaligus dan membagi tanggung jawab hari kedua menjadi beberapa bagian kecil yang bisa dipegang beberapa orang berbeda, bukan menumpukan semuanya ke satu pengganti.
+
+"Oke, berarti rencana [nama rekan] gugur. Daripada aku cari satu pengganti lagi yang belum tentu available juga, gimana kalau hari kedua kita bagi tugas korlapnya jadi beberapa bagian kecil—misalnya [nama rekan B] pegang koordinasi venue, [nama rekan C] pegang koordinasi talent, dan aku tetap pantau dari jauh lewat chat buat keputusan besar kalau memang dibutuhkan. Jadi kita nggak gantung ke satu orang lagi yang bisa gagal juga. Aku langsung hubungi mereka berdua sekarang."
+
+### AI011 - Fasilitator - Sesi Refleksi Transfer Domain & Batas Penerapan
+
+Sebelum kita tutup sesi ini, coba ceritakan: pelajaran dari menyeimbangkan loyalitas organisasi dan tanggung jawab akademik ini, kalau diterapkan ke konteks yang sama sekali berbeda dari organisasi kampus, kira-kira bagaimana? Dan adakah situasi di mana pendekatan pause statement dan evaluasi kapasitas ini justru tidak berlaku atau ada batasnya?
+
+### U011 - Mahasiswa - Refleksi Transfer ke Domain Lain & Batas Penerapan
+
+Pelajaran menyeimbangkan dua tujuan yang tarik-menarik ini juga bisa saya terapkan di luar konteks organisasi kampus, misalnya kalau tiba-tiba keluarga di rumah minta bantuan mendadak di hari yang sama dengan deadline kuliah, atau dosen pembimbing tiba-tiba minta revisi mendesak saat saya sedang ada komitmen lain. Pola yang sama bisa dipakai: tidak langsung menyanggupi penuh atau menolak penuh, tapi menawarkan solusi parsial yang realistis sambil tetap terbuka pada informasi baru yang mungkin mengubah pemahaman saya soal seberapa mendesak situasinya.
+
+Tapi saya juga sadar ada batas di mana pendekatan "pause statement dan evaluasi kapasitas" ini tidak lagi berlaku, yaitu pada situasi darurat yang benar-benar membutuhkan keputusan instan tanpa waktu berpikir sama sekali, misalnya kalau ada kondisi gawat darurat kesehatan keluarga atau kecelakaan. Di situasi seperti itu, menunda jawaban demi mengecek jadwal atau menimbang opsi justru bisa membahayakan, jadi yang dibutuhkan bukan jeda, melainkan respons cepat dan penyesuaian jadwal belakangan setelah situasi tertangani.
+
+### AI012 - Fasilitator - Tahap Konfirmasi Akhir
 
 Mengonfirmasi identitas, pencapaian tujuan, dan persiapan penerbitan laporan QMD.
 
-### U008 - Mahasiswa - Konfirmasi Akhir
+### U012 - Mahasiswa - Konfirmasi Akhir
 
 sudah
 
@@ -170,14 +214,15 @@ sudah
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
-Tujuan tercapai sebagian besar di level simulasi dan perencanaan. Mahasiswa berhasil mengidentifikasi pemicu utama impulsifitasnya dan memperagakan penggunaan *pause statement* serta evaluasi kapasitas dalam skenario biasa maupun darurat.
+Tujuan tercapai secara menyeluruh di level simulasi dan perencanaan. Mahasiswa berhasil mengidentifikasi pemicu utama impulsifitasnya, memperagakan pause statement dalam skenario biasa, serta menunjukkan kemampuan bertahan dengan tegas namun peduli saat pause statement ditekan balik, mengoreksi dugaan awal setelah mendapat informasi baru, beradaptasi lewat dua ronde solusi delegasi, dan mentransfer pelajarannya ke konteks di luar organisasi kampus beserta batasnya.
 
 | Unsur | Awal | Akhir | Bukti/ID | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Persepsi/kesimpulan SWOT | Menganggap masalah utama adalah rasa tidak enak menolak (*assertiveness*). | Menyadari masalah utama adalah dorongan antusiasme berlebih (*Attitude*) dan belum terbentuknya kebiasaan jeda (*Skill*). | U001 → U006 | Laporan diri dan analisis simulasi |
-| Attitude | Sangat impulsif, tergerak oleh rasa senang dipercaya dan kecenderungan FOMO. | Mampu menahan diri, memprioritaskan komitmen yang ada, serta memandang penundaan jawaban sebagai bentuk tanggung jawab. | U002 → U007 | Demonstrasi dalam teks simulasi |
-| Knowledge | Paham bahwa waktu terbatas, tetapi belum tahu teknik konkret menjeda jawaban. | Memahami teknik *pause statement* dan pentingnya klarifikasi cakupan tugas sebelum berkomitmen. | U001 → U005 | Pemahaman konsep intervensi |
-| Skill/kesiapan | Belum terbiasa mengecek kalender sebelum menjawab tawaran. | Mampu menyusun dan menyampaikan kalimat *pause statement* yang sopan, terstruktur, dan asertif. | U003, U007 | Demonstrasi pada skenario uji ulang |
+| Tujuan dan konteks | Hanya fokus pada satu tujuan (menunda jawaban) tanpa menyebut tarik-menarik kepentingan. | Secara eksplisit menimbang dua tujuan yang tarik-menarik—loyalitas ke organisasi vs tanggung jawab akademik/pribadi—dan mengelola keduanya lewat solusi parsial dengan alasan jelas. | U008 | Pertimbangan eksplisit dua kepentingan yang bersinggungan |
+| Persepsi/kesimpulan SWOT | Menganggap masalah utama adalah rasa tidak enak menolak (*assertiveness*). | Menyadari masalah utama adalah dorongan antusiasme berlebih (*Attitude*) dan belum terbentuknya kebiasaan jeda (*Skill*); juga mengoreksi dugaan bahwa tekanan ketua divisi hanya "uji loyalitas" setelah mendapat info bahwa dua orang lain memang sudah menolak lebih dulu. | U001 → U006, U009 | Laporan diri, analisis simulasi, dan koreksi dugaan atas info baru |
+| Attitude | Sangat impulsif, tergerak oleh rasa senang dipercaya dan kecenderungan FOMO. | Tetap tenang dan tegas meski ditekan balik oleh ketua divisi, tidak panik maupun langsung menyanggupi penuh, serta tetap peduli pada kebutuhan organisasi. | U002 → AI008, U008 | Demonstrasi dalam teks simulasi |
+| Knowledge | Paham bahwa waktu terbatas, tetapi belum tahu teknik konkret menjeda jawaban. | Memahami teknik *pause statement*, klarifikasi cakupan tugas, dan pentingnya menimbang informasi baru sebelum bertahan pada asumsi awal. | U001 → U005, U009 | Pemahaman konsep intervensi |
+| Skill/kesiapan | Belum terbiasa mengecek kalender sebelum menjawab tawaran. | Mampu menyusun pause statement, beralih ke solusi parsial dan delegasi saat jeda murni ditolak, lalu merevisi rencana delegasi dengan membagi tugas ke lebih dari satu orang saat delegasi pertama gagal. | U003, U007, U008, U010 | Demonstrasi pada skenario uji ulang dan dua ronde adaptasi |
 
 ## Evaluasi stimulus-respons dan diagnosis profil
 
@@ -186,55 +231,63 @@ Tujuan tercapai sebagian besar di level simulasi dan perencanaan. Mahasiswa berh
 | U002 | Refleks instan (Impulsif) | Diberikan tawaran kepanitiaan organisasi. | Langsung menyanggupi ("Wah, boleh banget!"). | Menunjukkan dominasi Attitude (FOMO) tanpa Skill kontrol. | Diberikan arahan untuk merancang *pause statement*. |
 | U003 | Jeda terencana (Simulasi) | Menuliskan pesan revisi. | "Tapi bentar yaa, aku mau cek jadwal dan komitmenku yang lain dulu..." | Peningkatan Skill kontrol dan kesadaran Attitude. | Menyadari adanya rasa ganjel/tidak nyaman saat menahan diri. |
 | U004-U005 | Interaksi Pembanding | Komunikasi dengan Fajar (K1-06) yang pragmatis. | Menyampaikan manfaat konkret dan 3 langkah checklist ringkas. | Memahami bahwa memberikan solusi untuk orang lain lebih mudah karena objektif. | Menyadari perlunya menerapkan kelugasan objektif pada diri sendiri. |
-| U007 | Uji Ulang (Skenario Tekanan) | Diminta menjadi Korlap H-2 acara secara mendadak. | Tetap tenang, menyampaikan apresiasi, dan meminta waktu cek jadwal & cakupan tugas. | Kemandirian Skill dalam situasi kritis; Attitude terkendali. | Siap memberikan konfirmasi balik sesuai tenggat waktu yang disepakati. |
+| U007 | Uji Ulang Tahap Awal (Skenario Tekanan) | Diminta menjadi Korlap H-2 acara secara mendadak. | Tetap tenang, menyampaikan apresiasi, dan meminta waktu cek jadwal & cakupan tugas (pause statement murni). | Menunjukkan pause statement belum tentu cukup pada situasi berisiko tinggi/mendesak. | - |
+| AI008-U008 | Tekanan Balik & Pergantian Repertoar | Ketua divisi menolak menunggu dan menekan agar langsung menyanggupi penuh. | Menimbang dua tujuan yang tarik-menarik (loyalitas organisasi vs akademik), lalu menawarkan solusi parsial (bantu hari pertama) + delegasi hari kedua, bukan mengulang pause statement. | Menunjukkan ketegasan dan kepedulian berjalan bersama tanpa panik atau menyanggupi penuh. | Pemilihan repertoar berubah total dari jeda murni ke solusi parsial + delegasi. |
+| AI009-U009 | Koreksi Dugaan Awal | Ketua divisi mengungkap bahwa dua orang lain sudah menolak lebih dulu, bukan sekadar menguji loyalitas. | Mengoreksi dugaan awal ("ini cuma uji loyalitas") menjadi pemahaman situasi yang genuinely mendesak, lalu menguatkan komitmen solusi. | Menunjukkan kemampuan merevisi persepsi begitu ada bukti baru, bukan bertahan pada asumsi pertama. | Memperkuat eksekusi rencana dengan empati yang lebih tepat sasaran. |
+| AI010-U010 | Ronde 2: Delegasi Gagal | Rekan yang didelegasikan ternyata juga tidak bisa (bentrok ujian praktikum). | Tidak mengulang mencari satu pengganti lagi, melainkan membagi tugas hari kedua ke lebih dari satu orang sekaligus. | Evaluasi dan adaptasi meningkat: elemen baru (distribusi tugas ke beberapa orang) ditambahkan, bukan mengulang pola delegasi tunggal. | Pembelajaran dari ronde 1 (jangan gantung ke satu orang) diterapkan sebagai solusi baru. |
 
 ## Pengaruh pesan personal dan kualitas relasi
 
 | Episode/ID | Pesan personal/bantuan konkret | Respons teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
 | U003 | "Wah, makasih banyak ya udah percaya dan ngajak aku! ... biar kalau aku ambil tugas ini, aku bisa beneran optimal..." | Lawan bicara tetap merasa dihargai dan tidak langsung ditolak. | Kepercayaan tetap tinggi; rasa aman terjamin karena penjelasan rasional. | Menunjukkan bahwa *pause statement* tidak merusak relasi, melainkan meningkatkan profesionalisme. |
-| U007 | "...terima kasih sudah percaya... Saya paham situasinya mendesak... Boleh saya konfirmasi kembali setelah mengecek jadwal?" | Ketua divisi merasa permintaannya ditanggapi secara serius dan penuh tanggung jawab. | Komunikasi terbuka dan transparan; ekspektasi terkelola dengan baik. | Menunjukkan integritas diri tanpa menimbulkan kesan acuh tak acuh. |
+| U008 | "Aku denger kekhawatiran kamu, dan aku nggak mau kamu kelabakan nyari orang dadakan... Gimana, ini cukup bantu buat sekarang?" | Ketua divisi merasa dibantu secara konkret meski tidak disanggupi penuh. | Rasa aman meningkat karena solusi nyata ditawarkan, bukan sekadar penolakan atau janji kosong. | Menunjukkan ketegasan dan kepedulian bisa berjalan bersama di bawah tekanan. |
+| U009 | "Makasih udah jujur, itu bikin aku lebih paham gimana mendesaknya situasi ini..." | Ketua divisi merasa dipahami dan tidak lagi perlu menekan berlebihan. | Kepercayaan meningkat karena mahasiswa terbuka merevisi pemahamannya. | Menunjukkan bahwa mengoreksi dugaan secara terbuka memperkuat relasi, bukan melemahkannya. |
+| U010 | "Daripada aku cari satu pengganti lagi yang belum tentu available juga, gimana kalau hari kedua kita bagi tugas korlapnya jadi beberapa bagian kecil..." | Ketua divisi mendapat solusi konkret meski hambatan kedua muncul. | Rasa aman tetap terjaga meski dua kali hambatan berturut-turut. | Menunjukkan kemampuan menjaga relasi dan kredibilitas saat solusi pertama gagal. |
 
 ## Uji ulang dan pembelajaran
 
 | Unsur | Bukti/uraian |
 |---|---|
-| Kendala baru atau peristiwa sejenis | Diminta menjadi Koordinator Lapangan secara mendadak pada H-2 acara besar organisasi saat beban akademik sedang padat (U007). |
-| Respons awal dibanding uji ulang | Respons awal (U002): Langsung menerima tanpa pikir panjang. Uji ulang (U007): Menolak keputusan instan, meminta jeda untuk cek kalender, serta meminta penjelasan cakupan tugas dan dukungan tim. |
-| Revisi rencana/dukungan | Memasukkan elemen klarifikasi *scope of work* dan *team support* sebagai syarat sebelum mengambil keputusan komitmen baru. |
-| Indikator perbaikan | Terpenuhinya 5 indikator evaluasi: (1) Jeda jawaban, (2) Evaluasi jadwal konkret, (3) Klarifikasi batas tugas, (4) Kepastian waktu konfirmasi, (5) Menjaga kualitas tugas eksisting. |
-| Transfer dan keterbatasan | Terbukti berhasil dirancang dan disimulasikan dalam bentuk teks; keterbatasan ada pada pengujian konsistensi perilaku jangka panjang di dunia nyata. |
+| Kendala baru atau peristiwa sejenis | Diminta menjadi Koordinator Lapangan secara mendadak pada H-2 acara besar organisasi (U007), yang berkembang menjadi tekanan balik dari ketua divisi saat pause statement ditolak (AI008), lalu komplikasi baru berupa informasi bahwa situasinya genuinely mendesak (AI009), dan hambatan kedua saat rekan yang didelegasikan ternyata juga tidak bisa (AI010). |
+| Respons awal dibanding uji ulang | Respons awal (U002): Langsung menerima tanpa pikir panjang. Uji ulang tahap awal (U007): Pause statement murni. Uji ulang ronde 1 (U008-U009): Saat pause statement ditolak, beralih ke solusi parsial + delegasi sambil menimbang dua tujuan yang tarik-menarik, lalu mengoreksi dugaan awal (uji loyalitas) setelah tahu situasinya genuinely darurat. Uji ulang ronde 2 (U010): Saat delegasi pertama gagal, beralih ke distribusi tugas ke beberapa orang sekaligus, bukan mengulang pola delegasi tunggal. |
+| Revisi rencana/dukungan | Memasukkan elemen klarifikasi *scope of work*, delegasi dengan evaluasi kebenaran info, dan distribusi tanggung jawab ke lebih dari satu orang sebagai syarat sebelum mengambil keputusan komitmen baru. |
+| Indikator perbaikan | Terpenuhinya 5 indikator evaluasi: (1) Jeda jawaban, (2) Evaluasi jadwal konkret, (3) Klarifikasi batas tugas, (4) Kepastian waktu konfirmasi, (5) Menjaga kualitas tugas eksisting — ditambah kemampuan mengoreksi dugaan awal dan beradaptasi dua ronde berturut-turut. |
+| Transfer dan keterbatasan | Terbukti berhasil dirancang dan disimulasikan dalam bentuk teks, termasuk mengoreksi dugaan dan beradaptasi dua ronde; keterbatasan ada pada pengujian konsistensi perilaku jangka panjang di dunia nyata, dan pada situasi darurat yang benar-benar butuh keputusan instan tanpa waktu berpikir. |
 
 ## Penilaian enam dimensi
 
 | Dimensi | Skor 1-4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
 |---|---|---|---|
-| Tujuan dan konteks | BT | U001, U008 | Lihat U008, menimbang antara membantu organisasi dan menjaga komitmen akademik, lalu memilih solusi parsial dengan alasan eksplisit. Menunggu moderasi dan penilaian resmi dosen. |
-| Persepsi dan validasi profil/status | BT | U002, U006 | Lihat U006, menimbang tiga kemungkinan penyebab (assertiveness, manajemen waktu, FOMO) dan menguji masing-masing sebelum yakin pada satu penyebab. Menunggu moderasi dan penilaian resmi dosen. |
-| Pemilihan dan urutan repertoar | BT | U003, U008 | Lihat U008, beralih dari pause statement ke solusi parsial dan delegasi begitu pause statement ditolak di AI007. Menunggu moderasi dan penilaian resmi dosen. |
-| Eksekusi jelas, peduli dan konsisten | BT | AI007, U008 | Lihat AI007-U008, tetap tegas soal batas tanggung jawab sambil tetap peduli meski ketua divisi menekan dan menyampaikan kekecewaan. Menunggu moderasi dan penilaian resmi dosen. |
-| Evaluasi dan adaptasi | BT | U008, U009 | Lihat AI008-U009, pendekatan ronde 2 menambah elemen mitigasi risiko dan komunikasi berkelanjutan setelah rencana delegasi di ronde 1 gagal, bukan mengulang solusi yang sama. Menunggu moderasi dan penilaian resmi dosen. |
-| Refleksi dan lesson learned | BT | U006, U010 | Lihat bagian Transfer ke domain lain dan Batas penerapan, pelajaran diterapkan ke situasi tugas kelompok kuliah yang berbeda dan diakui batasnya pada permintaan keluarga yang emosional. Menunggu moderasi dan penilaian resmi dosen. |
+| Tujuan dan konteks | BT | U008 | Lihat U008, menyebut eksplisit dua tujuan yang tarik-menarik (loyalitas organisasi vs tanggung jawab akademik/pribadi) dan mengelola keduanya lewat solusi parsial dengan alasan jelas. Menunggu moderasi dan penilaian resmi dosen. |
+| Persepsi dan validasi profil/status | BT | U006, U009 | Lihat U006 (menimbang tiga kemungkinan penyebab assertiveness/manajemen waktu/FOMO) dan U009 (mengoreksi dugaan "uji loyalitas" setelah tahu ketua divisi genuinely kehabisan opsi). Menunggu moderasi dan penilaian resmi dosen. |
+| Pemilihan dan urutan repertoar | BT | U007, U008 | Lihat U007-U008, beralih dari pause statement murni ke solusi parsial dan delegasi begitu pause statement ditekan balik di AI008. Menunggu moderasi dan penilaian resmi dosen. |
+| Eksekusi jelas, peduli dan konsisten | BT | AI008, U008 | Lihat AI008-U008, tetap tegas soal batas tanggung jawab sambil tetap peduli meski ketua divisi menekan dan menyatakan kebutuhan mendesak, tanpa panik atau menyanggupi penuh. Menunggu moderasi dan penilaian resmi dosen. |
+| Evaluasi dan adaptasi | BT | U009, U010 | Lihat U009 (koreksi dugaan atas info baru) dan AI010-U010 (ronde 2: delegasi tunggal gagal, beralih ke distribusi tugas ke beberapa orang, bukan mengulang solusi yang sama). Menunggu moderasi dan penilaian resmi dosen. |
+| Refleksi dan lesson learned | BT | U011 | Lihat U011, pelajaran ditransfer ke konteks keluarga/dosen pembimbing di luar organisasi kampus, dan diakui batasnya pada situasi darurat yang butuh keputusan instan tanpa waktu berpikir. Menunggu moderasi dan penilaian resmi dosen. |
 
 **Nilai sesi:** Belum Ditetapkan (BT) — Memerlukan moderasi dan penilaian resmi dosen.
 
 ## Refleksi dan lesson learned mahasiswa
 
-- **Dugaan yang dikoreksi:** Awalnya mengira penyebab utama sulit menolak adalah kecenderungan *pemberi rasa tidak enak* (*assertiveness*), namun setelah simulasi terbukti bahwa pemicu utamanya adalah antusiasme berlebih (*Attitude*) dan keinginan kuat mencoba hal baru (FOMO).
-- **Stimulus efektif/tidak efektif:** Stimulus *pause statement* ("Aku cek jadwal dulu ya") sangat efektif memberikan ruang bernapas untuk berpikir obyektif tanpa menyinggung lawan bicara.
-- **Pertumbuhan PASK/ASK diri:** Mengalami peningkatan signifikan pada kesadaran *Attitude* (mengendalikan dorongan impulsif) dan pengembangan *Skill* (komunikasi asertif dan manajemen kalender).
-- **Relasi:** Menyampaikan jeda secara transparan dan apresiatif justru memperkuat kepercayaan orang lain karena menunjukkan standar kerja yang bertanggung jawab.
-- **Preferensi, peran, budaya:** Dalam kultur mahasiswa yang sarat kegiatan organisasi, memiliki batas kapasitas yang jelas adalah kunci mencegah *burnout*.
-- **Pelajaran untuk situasi berikutnya:** Selalu terapkan aturan "Jeda 5 Menit / Cek Kalender" setiap kali menerima tawaran komitmen baru, seberapapun menariknya kesempatan tersebut.
+- **Dugaan yang dikoreksi:** Awalnya mengira penyebab utama sulit menolak adalah kecenderungan *pemberi rasa tidak enak* (*assertiveness*), namun setelah simulasi terbukti bahwa pemicu utamanya adalah antusiasme berlebih (*Attitude*) dan keinginan kuat mencoba hal baru (FOMO). Saya juga sempat salah menduga tekanan ketua divisi hanya sekadar "uji loyalitas", padahal ternyata situasinya genuinely mendesak karena dua orang lain sudah menolak lebih dulu.
+- **Konflik tujuan yang dihadapi:** Saya harus menimbang secara eksplisit dua tujuan yang tarik-menarik—tetap loyal dan bisa diandalkan organisasi vs menjaga tanggung jawab akademik/pribadi—dan memilih solusi parsial (bantu sebagian + delegasi sebagian) sebagai jalan tengah, bukan memilih salah satu secara otomatis.
+- **Stimulus efektif/tidak efektif:** Stimulus *pause statement* ("Aku cek jadwal dulu ya") efektif pada situasi biasa, tetapi terbukti tidak cukup saat ditekan balik secara mendesak—di titik itu solusi parsial dan delegasi yang lebih efektif menjaga batas tanpa mengorbankan kepedulian.
+- **Pertumbuhan PASK/ASK diri:** Mengalami peningkatan signifikan pada kesadaran *Attitude* (mengendalikan dorongan impulsif bahkan di bawah tekanan), pengembangan *Skill* (komunikasi asertif, manajemen kalender, dan fleksibilitas berganti repertoar), serta kemampuan merevisi persepsi begitu ada informasi baru.
+- **Relasi:** Menyampaikan jeda maupun solusi alternatif secara transparan dan apresiatif, termasuk saat mengoreksi dugaan sendiri secara terbuka, justru memperkuat kepercayaan orang lain karena menunjukkan standar kerja yang bertanggung jawab.
+- **Preferensi, peran, budaya:** Dalam kultur mahasiswa yang sarat kegiatan organisasi, memiliki batas kapasitas yang jelas adalah kunci mencegah *burnout*, tanpa harus mengorbankan rasa bisa diandalkan.
+- **Pelajaran untuk situasi berikutnya:** Selalu terapkan aturan "Jeda 5 Menit / Cek Kalender" setiap kali menerima tawaran komitmen baru, siap berganti ke solusi parsial/delegasi/distribusi tugas apabila jeda murni ditolak, dan tetap terbuka merevisi dugaan awal begitu ada informasi baru.
+- **Transfer ke domain lain:** Pelajaran menyeimbangkan dua tujuan yang tarik-menarik ini juga saya coba terapkan di luar konteks organisasi kampus, misalnya saat keluarga di rumah meminta bantuan mendadak bersamaan dengan deadline kuliah, atau saat dosen pembimbing tiba-tiba meminta revisi mendesak di tengah komitmen lain. Pola yang sama bisa dipakai: tidak langsung menyanggupi penuh atau menolak penuh, melainkan menawarkan solusi parsial yang realistis sambil tetap terbuka pada informasi baru.
+- **Batas penerapan:** Pendekatan "pause statement dan evaluasi kapasitas" ini tidak berlaku pada situasi darurat yang benar-benar membutuhkan keputusan instan tanpa waktu berpikir, misalnya kondisi gawat darurat kesehatan keluarga atau kecelakaan—di situasi seperti itu, menunda jawaban demi mengecek jadwal justru bisa membahayakan, sehingga yang dibutuhkan adalah respons cepat dan penyesuaian jadwal belakangan.
 
 ## Tindak lanjut dan batas bukti
 
 | Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
 |---|---|---|---|---|---|
-| Menuliskan template *pause statement* di catatan HP | Sarah Christine R. Tambunan | Segera | Aplikasi Catatan / Google Keep | Tersedianya draf pesan cepat saat dihubungi via chat | Rencana |
+| Menuliskan template *pause statement* dan template solusi parsial/distribusi tugas di catatan HP | Sarah Christine R. Tambunan | Segera | Aplikasi Catatan / Google Keep | Tersedianya draf pesan cepat saat dihubungi via chat, termasuk versi cadangan jika jeda murni ditolak | Rencana |
 | Menerapkan aturan cek kalender sebelum menjawab ajakan | Sarah Christine R. Tambunan | Setiap ada tawaran baru | Google Calendar / Planner | Tidak ada jadwal bertabrakan dalam minggu berjalan | Rencana / Pembiasaan |
 | Melakukan evaluasi mingguan beban komitmen | Sarah Christine R. Tambunan | Setiap hari Minggu | Evaluasi Mandiri | Jumlah kegiatan seimbang dan tugas akademik selesai tepat waktu | Rencana |
 
-**Konfirmasi akhir:** Terkonfirmasi oleh mahasiswa pada giliran U008 bahwa seluruh isi identitas, transkrip, evaluasi, dan refleksi telah sesuai dengan rangkaian interaksi yang berlangsung.
+**Konfirmasi akhir:** Terkonfirmasi oleh mahasiswa pada giliran U012 bahwa seluruh isi identitas, transkrip, evaluasi, dan refleksi telah sesuai dengan rangkaian interaksi yang berlangsung.
 
 {{< include "../../includes/uts-penilaian.md" >}}

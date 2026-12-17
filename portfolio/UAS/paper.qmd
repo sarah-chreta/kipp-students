@@ -106,15 +106,15 @@ Keberhasilan THINK Loop tidak diukur dari kecepatan penyelesaian tugas, melainka
 
 TAIDA digunakan sebagai alur komunikasi untuk menggerakkan audiens dari pengenalan masalah menuju tindakan. Tahapan ini tidak harus dipahami sebagai urutan kaku; penyaji dapat kembali ke tahap sebelumnya ketika audiens memiliki pertanyaan atau keberatan.
 
-**Target:** Mahasiswa S1 yang menggunakan GenAI untuk memahami materi dan menyelesaikan tugas, terutama mereka yang ingin bekerja lebih cepat tetapi tetap ingin benar-benar menguasai materi.
+**Target:** Mahasiswa S1 yang sudah terbiasa menggunakan GenAI setiap minggu untuk tugas kuliah, seperti merangkum bacaan, menyusun draf esai, atau menyelesaikan soal pemrograman, dan mulai bergantung pada jawaban instan AI tanpa menyadari bahwa kemampuan mereka menjelaskan atau menerapkan konsep yang sama secara mandiri, misalnya saat ujian atau diskusi tanpa akses AI, belum tentu ikut meningkat.
 
 **Attention:** Mulai dengan pertanyaan: "Kalau AI bisa menyelesaikan tugasmu dalam 30 detik, apakah kamu juga bisa menjelaskan jawabannya tanpa AI?" Tampilkan paradoks: tugas selesai lebih cepat belum tentu berarti kemampuan meningkat.
 
 **Interest:** Tunjukkan bukti yang seimbang: riset tentang critical thinking memperlihatkan risiko berkurangnya upaya berpikir ketika kepercayaan terhadap AI tinggi; meta-analisis dan eksperimen AI tutor juga menunjukkan manfaat pembelajaran dalam kondisi tertentu.
 
-**Desire:** Perkenalkan THINK Loop sebagai cara realistis untuk tetap memperoleh efisiensi AI tanpa menyerahkan proses belajar. Mahasiswa tetap dapat menggunakan AI, tetapi dengan peran sebagai tutor, penguji ide, dan pemberi umpan balik.
+**Desire:** Perkenalkan THINK Loop sebagai cara realistis untuk tetap memperoleh efisiensi AI tanpa menyerahkan proses belajar. Bagi mahasiswa yang merasa "kan lebih cepat langsung minta jawaban AI daripada mencoba sendiri dulu", THINK Loop tidak menuntut usaha besar: mencoba dan mencatat dugaan awal hanya butuh beberapa menit, sementara menginterogasi jawaban AI justru mempercepat pemahaman dibanding membaca ulang penjelasan panjang berkali-kali. Mahasiswa tetap dapat menggunakan AI, tetapi dengan peran sebagai tutor, penguji ide, dan pemberi umpan balik, bukan pengganti proses berpikir.
 
-**Action:** Ajak audiens mencoba satu kebiasaan pada tugas berikutnya: tulis percobaan awal sebelum membuka AI, minta petunjuk alih-alih jawaban final, lalu uji pemahaman dengan satu soal tanpa AI.
+**Action:** Ajak audiens mencoba satu kebiasaan ini mulai dari tugas besar atau PR minggu ini: tulis percobaan awal sebelum membuka AI, minta petunjuk alih-alih jawaban final, lalu uji pemahaman dengan menyelesaikan satu soal tanpa AI sebelum mengumpulkan tugas tersebut.
 
 ## Rekomendasi Implementasi
 
