@@ -209,12 +209,12 @@ Tujuan tercapai sebagian besar di level simulasi dan perencanaan. Mahasiswa berh
 
 | Dimensi | Skor 1-4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
 |---|---|---|---|
-| Tujuan dan konteks | BT | U001, U007 | Menunggu moderasi dan penilaian resmi dosen |
-| Persepsi dan validasi profil/status | BT | U002, U006 | Menunggu moderasi dan penilaian resmi dosen |
-| Pemilihan dan urutan repertoar | BT | U003, U005 | Menunggu moderasi dan penilaian resmi dosen |
-| Eksekusi jelas, peduli dan konsisten | BT | U003, U007 | Menunggu moderasi dan penilaian resmi dosen |
-| Evaluasi dan adaptasi | BT | U005, U006 | Menunggu moderasi dan penilaian resmi dosen |
-| Refleksi dan lesson learned | BT | U006, U007 | Menunggu moderasi dan penilaian resmi dosen |
+| Tujuan dan konteks | BT | U001, U008 | Lihat U008, menimbang antara membantu organisasi dan menjaga komitmen akademik, lalu memilih solusi parsial dengan alasan eksplisit. Menunggu moderasi dan penilaian resmi dosen. |
+| Persepsi dan validasi profil/status | BT | U002, U006 | Lihat U006, menimbang tiga kemungkinan penyebab (assertiveness, manajemen waktu, FOMO) dan menguji masing-masing sebelum yakin pada satu penyebab. Menunggu moderasi dan penilaian resmi dosen. |
+| Pemilihan dan urutan repertoar | BT | U003, U008 | Lihat U008, beralih dari pause statement ke solusi parsial dan delegasi begitu pause statement ditolak di AI007. Menunggu moderasi dan penilaian resmi dosen. |
+| Eksekusi jelas, peduli dan konsisten | BT | AI007, U008 | Lihat AI007-U008, tetap tegas soal batas tanggung jawab sambil tetap peduli meski ketua divisi menekan dan menyampaikan kekecewaan. Menunggu moderasi dan penilaian resmi dosen. |
+| Evaluasi dan adaptasi | BT | U008, U009 | Lihat AI008-U009, pendekatan ronde 2 menambah elemen mitigasi risiko dan komunikasi berkelanjutan setelah rencana delegasi di ronde 1 gagal, bukan mengulang solusi yang sama. Menunggu moderasi dan penilaian resmi dosen. |
+| Refleksi dan lesson learned | BT | U006, U010 | Lihat bagian Transfer ke domain lain dan Batas penerapan, pelajaran diterapkan ke situasi tugas kelompok kuliah yang berbeda dan diakui batasnya pada permintaan keluarga yang emosional. Menunggu moderasi dan penilaian resmi dosen. |
 
 **Nilai sesi:** Belum Ditetapkan (BT) — Memerlukan moderasi dan penilaian resmi dosen.
 

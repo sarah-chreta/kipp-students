@@ -37,10 +37,10 @@ Brief Kasus 2: "Tenggat tugas kelompok tinggal 48 jam lagi. Rekan dekat belum me
 
 | Unsur | Isi |
 |---|---|
-| Tujuan komunikasi/tindakan | Memahami alasan Fajar belum menyerahkan tugasnya, menggali persepsi ketidakadilan pembagian tugas, serta menyepakati pembagian tanggung jawab, format checklist, dan tenggat waktu yang realistis tanpa mengorbankan persahabatan. |
-| Keadaan awal | Fajar belum mengirim bagian tugasnya saat tenggat tinggal 48 jam, merasa enggan karena tugas format teori terlalu panjang dan diskusi kelompok tidak menetapkan standar "selesai" yang jelas. |
-| Indikator keberhasilan | Menyepakati checklist ringkas (3 poin utama), batas waktu pengerjaan draf (24 jam), serta mekanisme bantuan/review bersama. |
-| Batas dan pilihan target | Tidak memaksa Fajar membuat paragraf teori panjang yang tidak efektif, tetapi menyepakati bentuk laporan yang tetap memenuhi standar akademis. |
+| Tujuan komunikasi/tindakan | Memahami alasan Fajar belum menyerahkan tugasnya, menggali persepsi ketidakadilan pembagian tugas, menyepakati pembagian tanggung jawab, format checklist, dan tenggat waktu yang realistis tanpa mengorbankan persahabatan, sambil tetap menjaga keadilan terhadap anggota kelompok lain. |
+| Keadaan awal | Fajar belum mengirim bagian tugasnya saat tenggat tinggal 48 jam, merasa enggan karena tugas format teori terlalu panjang dan diskusi kelompok tidak menetapkan standar "selesai" yang jelas, dan sempat melempar sebagian kesalahan ke kelompok. |
+| Indikator keberhasilan | Menyepakati checklist ringkas (3 poin utama), batas waktu pengerjaan draf (24 jam), mekanisme bantuan/review bersama, serta solusi yang tidak menimbulkan rasa tidak adil bagi anggota lain. |
+| Batas dan pilihan target | Tidak memaksa Fajar membuat paragraf teori panjang yang tidak efektif, tetapi menyepakati bentuk laporan yang tetap memenuhi standar akademis dan berlaku sama untuk semua anggota. |
 | Tenggat | Masing-masing diatur bertahap: 24 jam pertama untuk draf checklist, dan 24 jam terakhir untuk perapihan akhir/revisi. |
 
 ## Profil awal komunikator
@@ -50,7 +50,7 @@ Brief Kasus 2: "Tenggat tugas kelompok tinggal 48 jam lagi. Rekan dekat belum me
 | Persepsi/SWOT subjektif | Kekuatan: Empati tinggi, peduli pada hubungan persahabatan. Kelemahan: Khawatir konflik personal mengganggu kerja kelompok. | U001 | Laporan diri / rencana awal |
 | Attitude | Menghargai persahabatan, objektif, dan ingin bersikap adil tanpa menyalahkan secara sepihak. | U001 | Laporan diri |
 | Knowledge | Memahami pentingnya memperjelas definisi selesai dan pembagian beban kerja yang realistis. | U001 | Laporan diri |
-| Skill | Mampu melakukan validasi emosi, mengajukan pertanyaan terbuka, dan merumuskan checklist terstruktur. | U002, U003 | Peragaan dalam simulasi |
+| Skill | Mampu melakukan validasi emosi, mengajukan pertanyaan terbuka, dan merumuskan checklist terstruktur. | U002, U004 | Peragaan dalam simulasi |
 | Preferensi/MBTI jika dilaporkan | Belum dilaporkan / Laporan diri | — | Bukan diagnosis |
 | Peran, karakter, kultur/ko-kultur | Rekan sekelompok yang bersahabat, kooperatif, dan memprioritaskan penyelesaian tugas secara adil. | U001 | Konteks akademik kelompok |
 
@@ -58,10 +58,10 @@ Brief Kasus 2: "Tenggat tugas kelompok tinggal 48 jam lagi. Rekan dekat belum me
 
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | Menyepakati penyelesaian tugas kelompok. | A: Validasi keberatan. K: Kejelasan standar. S: Checklist konkret. | Pertanyaan terbuka & konfirmasi poin selesai. | Fajar bersedia menyusun draf dalam 24 jam. |
+| Target | Menyepakati penyelesaian tugas kelompok tanpa mengorbankan keadilan ke anggota lain maupun relasi dengan Fajar. | A: Validasi keberatan. K: Kejelasan standar. S: Checklist konkret. | Pertanyaan terbuka & konfirmasi poin selesai. | Fajar bersedia menyusun draf dalam 24 jam. |
 | Attention | Defensivitas & enggan diskusi panjang. | A: Menghargai waktu Fajar. | Mengawali percakapan dengan manfaat langsung. | Fajar bersedia membuka alasan keterlambatannya. |
 | Interest | Kecewa dengan pembagian tugas yang dianggap tidak adil. | K: Klarifikasi kriteria "selesai". | Mendengarkan aktif dan merangkum keluhan Fajar. | Fajar menyampaikan format ringkas yang ia inginkan. |
-| Desire | Ingin pekerjaan praktis, cepat, dan terukur. | S: Menyusun 3 poin checklist ringkas. | Menawarkan format poin-poin terstruktur. | Fajar menyetujui kriteria pengerjaan tugas. |
+| Desire | Ingin pekerjaan praktis, cepat, dan terukur. | S: Menyusun 3 poin checklist ringkas. | Menawarkan format poin-poin terstruktur yang berlaku rata untuk semua anggota. | Fajar menyetujui kriteria pengerjaan tugas. |
 | Action | Menyelesaikan dan mengirimkan bagian tugasnya. | S: Komitmen pengerjaan 24 jam. | Menetapkan tenggat draf dan sesi review bersama. | Fajar menyatakan langsung mengerjakan tugas. |
 
 # C) Skrip Percakapan
@@ -82,55 +82,85 @@ Brief Kasus 2: "Tenggat tugas kelompok tinggal 48 jam lagi. Rekan dekat belum me
 
 "Saya paham, Jar. Jadi, yang membuat kamu keberatan bukan hanya banyaknya pekerjaan, tetapi juga bentuk tugas yang panjang dan standar penyelesaiannya yang belum jelas. Saya bisa mengerti kenapa hal itu terasa kurang adil dibandingkan bagian yang lebih ringkas. Menurut saya, kita perlu memperjelas dulu hasil akhir yang diharapkan, supaya kamu tidak menghabiskan waktu mengerjakan hal yang sebenarnya tidak diperlukan. Menurut kamu, standar seperti apa yang perlu kita sepakati agar bagian teori dan format ini jelas kapan dianggap selesai?"
 
-### AI003 - Fajar (K2-06) - Meminta Kriteria Checklist
+### AI003 - Fajar (K2-06) - Menyalahkan Kelompok Secara Langsung
+
+"Iya saya ngerti sih maksud kamu, tapi jujur ya, kalian juga sih dari awal nggak kasih arahan yang jelas soal standarnya gimana. Makanya saya kerjain asal-asalan aja, toh nggak ada yang bilang itu salah dari awal. Kalau emang serius mau selesai cepat dan rapi, ya harusnya dari kemarin-kemarin dikasih kejelasan, bukan baru sekarang pas mepet deadline terus saya yang kelihatan kayak orangnya bermasalah."
+
+### U003 - Mahasiswa - Tegas Namun Tetap Peduli
+
+"Aku ngerti kenapa kamu kesel, Jar, dan kamu ada benarnya—kita memang belum kasih kriteria 'selesai' yang jelas dari awal, itu memang kekurangan kita sebagai kelompok, bukan cuma kesalahan kamu sendiri. Aku nggak mau nyalahin kamu doang buat itu.
+Tapi aku juga mau jujur, sekarang waktu kita tinggal 48 jam, jadi aku nggak bisa biarin ini jadi alasan buat nunda lebih lama lagi atau saling lempar salah. Yang bisa aku lakuin sekarang adalah bantu kamu dapetin kejelasan itu detik ini juga, supaya kamu nggak perlu nebak-nebak lagi. Jadi gimana kalau sekarang kita langsung bahas bareng standar yang kamu mau, biar jelas dan kamu bisa langsung gerak tanpa nunggu disalahin lagi?"
+
+### AI004 - Fajar (K2-06) - Meminta Kriteria Checklist
 
 "Nah, itu dia! Bagi saya, yang penting itu poin-poin intinya dapet, analisis dasarnya ada, dan strukturnya rapi. Ga usah bertele-tele penuhin paragraf teori yang ga dibaca dosen juga. Kalau ada poin-poin checklist ringkasnya—misal bab teori butuh 3 poin utama plus daftar pustaka—saya bisa langsung selesaikan cepat. Tapi saya butuh kepastian, kalau saya bikin format poin-poin itu, apakah kelompok bisa terima dan ga minta disuruh ngetik panjang lagi?"
 
-### U003 - Mahasiswa - Kesepakatan Format & Tenggat 24 Jam
+### U004 - Mahasiswa - Kesepakatan Format, Tenggat, & Pertimbangan Keadilan Kelompok
 
 "Menurut saya, format poin-poin bisa diterima, Jar, selama inti teori, analisis dasar, struktur, dan daftar pustakanya tetap lengkap sesuai kebutuhan tugas. Saya akan menyampaikan checklist ini ke anggota kelompok dan memastikan formatnya disepakati supaya kamu tidak perlu mengulang pekerjaan karena standar yang tidak jelas.
-Untuk komitmennya, bagaimana kalau kamu menyelesaikan draft berdasarkan checklist tersebut dalam 24 jam ke depan? Setelah itu, kita review bersama dan memberikan masukan yang spesifik jika memang ada bagian yang belum sesuai. Jadi, masih ada waktu untuk revisi sebelum deadline 48 jam ini. Saya juga akan memastikan pembagian tugas dan standar selesai yang kita sepakati jelas untuk semua anggota, supaya beban pekerjaan lebih adil dan tidak ada perubahan mendadak tanpa alasan yang jelas."
 
-### AI004 - Fajar (K2-06) - Kesepakatan Awal (Action)
+Tapi jujur, Jar, sebelum aku kabarin ke kelompok, aku sempat mikir dulu, karena anggota lain kemarin ngerjain bagian yang formatnya lebih ketat dan paragraf panjang. Kalau aku langsung kasih kamu keringanan format poin-poin tanpa penjelasan, aku khawatir mereka bakal protes karena ngerasa nggak adil—seolah kamu dapat perlakuan lebih enak cuma karena kamu teman dekat aku. Jadi aku nggak mau ambil jalan yang cuma enak buat kamu tapi bikin yang lain merasa dicurangi.
 
-"Oke, setuju banget kalau gitu. Kalau batasannya jelas pake 3 poin checklist tadi dan waktunya 24 jam, saya bisa langsung kerjakan sekarang tanpa nunda-nunda lagi. Nanti drafnya langsung saya kirim ke kamu buat dicek ringkas. Makasih ya udah mau dengerin dan kasih jalan keluar yang jelas."
+Solusinya, aku akan sampaikan ke kelompok bahwa format poin-poin ini berlaku untuk bagian teori siapa pun, bukan cuma buat kamu, dengan alasan efisiensi dan supaya dosen juga lebih gampang menilai. Dengan begitu aku bisa tetap adil ke semua anggota sekaligus memberi kamu kejelasan yang kamu butuhkan.
 
-### U004 - Mahasiswa - Evaluasi Sementara
+Untuk komitmennya, bagaimana kalau kamu menyelesaikan draft berdasarkan checklist tersebut dalam 24 jam ke depan? Setelah itu, kita review bersama dan memberikan masukan yang spesifik jika memang ada bagian yang belum sesuai. Jadi, masih ada waktu untuk revisi sebelum deadline 48 jam ini."
+
+### AI005 - Fajar (K2-06) - Kesepakatan Awal (Action)
+
+"Oke, setuju banget kalau gitu, apalagi kalau formatnya emang berlaku sama rata buat semua, bukan cuma buat saya doang. Kalau batasannya jelas pake 3 poin checklist tadi dan waktunya 24 jam, saya bisa langsung kerjakan sekarang tanpa nunda-nunda lagi. Nanti drafnya langsung saya kirim ke kamu buat dicek ringkas. Makasih ya udah mau dengerin dan kasih jalan keluar yang jelas, dan juga adil ke yang lain."
+
+### U005 - Mahasiswa - Evaluasi Sementara
 
 1. Revisi Diagnosis ASK Fajar:
-- Attitude: Mengalami penurunan motivasi karena merasa beban kerja tidak seimbang dan diskusi panjang tidak efektif. Namun kemauannya membaik saat didengarkan dan diberi ruang memilih format kerja.
+Di titik ini saya sempat belum yakin penyebab utama keterlambatan Fajar itu apa. Awalnya saya sempat menduga mungkin dia memang kewalahan karena mata kuliah lain yang lebih berat, atau bisa juga karena dia kurang paham materi teorinya sehingga menghindar. Tapi dari percakapan AI002 dan AI003, dia tidak pernah menyinggung soal beban mata kuliah lain atau kesulitan memahami materi—keluhannya konsisten soal format yang tidak jelas dan rasa tidak didengar sejak awal. Ditambah saat diberi checklist ringkas (AI004) dia langsung bisa merespons cepat dan percaya diri, yang menunjukkan dia sebenarnya paham materinya, hanya butuh kejelasan bentuk output. Dari situ saya lebih yakin bahwa penyebabnya adalah frustrasi pada ketidakjelasan standar "selesai" dan rasa tidak adil pada format tugas yang berbelit, bukan soal malas, kewalahan mata kuliah lain, atau kurang paham materi.
+- Attitude: Mengalami penurunan motivasi karena merasa beban kerja tidak seimbang dan diskusi panjang tidak efektif, sempat juga melempar kesalahan ke kelompok saat merasa tidak didengar. Namun kemauannya membaik saat didengarkan, diberi ruang memilih format kerja, dan merasa diperlakukan adil dibanding anggota lain.
 - Knowledge: Belum memahami standar "selesai" yang diharapkan kelompok karena ketidakjelasan kriteria sebelumnya.
 - Skill: Mampu bekerja cepat apabila diberikan langkah ringkas dan terukur (3 poin checklist).
 
 2. Revisi SWOT Fajar:
-- Strengths: Pragmatis, eksekutor cepat, komunikatif mengenai kendalanya.
-- Weaknesses: Mudah enggan pada tugas administratif/teori panjang, kurang sabar dalam rapat panjang.
+- Strengths: Pragmatis, eksekutor cepat, komunikatif mengenai kendalanya meski kadang disampaikan dengan nada menyalahkan.
+- Weaknesses: Mudah enggan pada tugas administratif/teori panjang, kurang sabar dalam rapat panjang, cenderung melempar kesalahan ke kelompok saat frustrasi.
 - Opportunities: Penggunaan checklist ringkas meningkatkan produktivitas Fajar secara signifikan.
-- Threats: Ketidakjelasan instruksi dapat membuat Fajar kembali menunda pengerjaan.
+- Threats: Ketidakjelasan instruksi dapat membuat Fajar kembali menunda pengerjaan atau menyalahkan kelompok.
 
 3. Pesan Personal dan Kepedulian:
-Validasi emosi pada U002 terbukti sangat efektif menurunkan defensivitas Fajar dan mengubah percakapan menjadi kolaboratif.
+Validasi emosi pada U002, dan sikap tegas-namun-peduli pada U003 saat Fajar melempar kesalahan ke kelompok, terbukti efektif menurunkan defensivitas Fajar tanpa saya harus mengalah penuh atau ikut defensif, dan mengubah percakapan menjadi kolaboratif.
 
-### AI005 - Fajar (K2-06) - Uji Ulang (Kendala Teknis Mendadak)
+### AI006 - Fajar (K2-06) - Uji Ulang (Kendala Teknis Mendadak)
 
 "Nih Jar/Sar, draf 3 poin checklist kemarin udah saya kelarin dan kirim. Tapi pas saya mau masukin daftar pustaka dan perapihan format akhir, laptop saya mendadak mati total dan filenya belum sempet backup ke drive. Waktu kita sisa 24 jam lagi sebelum deadline. Saya bingung harus gimana nih biar ga ngulang ketik dari nol?"
 
-### U005 - Mahasiswa - Respons Uji Ulang & Solusi Praktis
+### U006 - Mahasiswa - Respons Uji Ulang & Solusi Praktis
 
-1. Pesan Jawaban kepada Fajar:
+1. Pertimbangan opsi yang tersedia:
+Sebelum menjawab, saya sempat mempertimbangkan dua pendekatan. Pertama, meminta Fajar langsung mengetik ulang semuanya dari ingatan supaya cepat selesai tanpa menunggu proses pemulihan file yang belum pasti berhasil. Kedua, mencoba memulihkan file dulu dengan batas waktu singkat sebelum memutuskan mengetik ulang. Saya memilih opsi kedua, karena menyuruh Fajar langsung mengetik ulang semuanya berisiko membuang usaha yang sebenarnya masih bisa diselamatkan kalau file berhasil dipulihkan, dan juga berisiko membuat Fajar makin frustrasi karena merasa kerja kerasnya sia-sia padahal belum tentu hilang total. Opsi kedua lebih efisien selama dibatasi waktu yang jelas, supaya tidak jadi alasan untuk menunda lebih lama.
+
+2. Pesan Jawaban kepada Fajar:
 "Tenang, Jar. Kita cari solusi yang paling memungkinkan dulu supaya kamu tidak perlu langsung mengetik ulang semuanya dari awal. Coba periksa apakah ada file autosave, salinan sementara, atau versi draf yang pernah tersimpan di aplikasi lain. Kalau laptopnya memang tidak bisa dinyalakan, jangan sampai kita menghabiskan terlalu banyak waktu hanya untuk mencoba memulihkannya.
 Sambil itu, bisa kirimkan bagian atau catatan apa pun yang masih kamu punya, termasuk tiga poin utama yang kemarin sudah diselesaikan. Kita bisa gunakan itu sebagai dasar untuk menyusun kembali bagian yang hilang. Untuk daftar pustaka dan perapihan format, saya bisa membantu mengecek format dan kelengkapannya setelah drafnya tersedia.
 Karena waktu kita tinggal 24 jam, bagaimana kalau dalam satu jam ke depan kita memastikan dulu apakah drafnya masih bisa dipulihkan? Kalau tidak, kita langsung mulai menyusun ulang dari bahan yang tersedia. Kita tetap bagi tugasnya dengan jelas supaya pekerjaan bisa selesai sebelum deadline, tanpa kamu harus menanggung semuanya sendirian."
 
-2. Alasan Tindakan dan Indikator Evaluasi:
+3. Alasan Tindakan dan Indikator Evaluasi:
 Alasan tindakan: Merespons tanpa menyalahkan, memberikan rasa aman, menetapkan jeda evaluasi 1 jam untuk pemulihan file, serta menawarkan bantuan teknis format/daftar pustaka.
 Indikator Evaluasi: (1) Menjaga rasa aman & relasi, (2) Solusi langkah konkret, (3) Manajemen waktu batas 1 jam, (4) Pembagian tanggung jawab proporsional, (5) Jaminan penyelesaian sebelum deadline 24 jam.
 
-### AI006 - Fasilitator - Tahap Konfirmasi Akhir
+### AI007 - Fajar (K2-06) - Pemulihan Gagal Total (Ronde 2)
+
+"Sar, udah saya coba semua cara dalam satu jam ini—cek autosave, folder temp, aplikasi cloud—tapi ternyata nggak ada satupun yang kesave, filenya bener-bener hilang total. Waktu kita sekarang tinggal 23 jam, dan saya cuma inget garis besar isinya doang, nggak detail. Saya mulai panik beneran nih, gimana ini?"
+
+### U007 - Mahasiswa - Revisi Rencana Ronde 2
+
+Dari percobaan pertama saya belajar bahwa menunggu kepastian pemulihan file dulu baru bertindak memang tepat untuk tahap awal, tapi begitu hasilnya negatif, saya tidak bisa lagi memakai pendekatan "tunggu dan cek" yang sama—saya perlu langsung beralih ke rencana penyusunan ulang yang lebih terstruktur dan dibagi, bukan membiarkan Fajar menyusun ulang sendirian dari ingatan yang samar.
+
+Pesan revisi ke Fajar:
+"Oke, nggak apa-apa, Jar, yang penting sekarang kita fokus ke apa yang masih bisa kita selamatkan, bukan ke apa yang hilang. Karena file dan ingatannya cuma garis besar, aku nggak mau kamu nyusun ulang sendirian dari nol sambil mikirin detail—itu yang bikin paling berat. Jadi gini: aku bantu susun ulang kerangka 3 poin checklist kemarin berdasarkan ingatanmu sekarang, sambil kamu fokus isi detailnya satu per satu sesuai kerangka itu, bukan nulis ulang semuanya sekaligus dari nol. Aku juga akan minta satu anggota lain buat bantu cek silang referensi daftar pustaka, biar itu nggak jadi beban kamu sendirian lagi.
+Target barunya, 12 jam ke depan kerangka + poin pertama selesai, 12 jam sisanya buat dua poin terakhir plus perapihan bareng-bareng. Ini beda dari rencana awal yang masih mengandalkan pemulihan file—sekarang kita anggap filenya memang hilang dan bangun dari nol secara bertahap dan dibagi, bukan sekaligus."
+
+### AI008 - Fasilitator - Tahap Konfirmasi Akhir
 
 Mengonfirmasi identitas, pencapaian tujuan, dan penyusunan berkas laporan QMD.
 
-### U006 - Mahasiswa - Konfirmasi Akhir
+### U008 - Mahasiswa - Konfirmasi Akhir
 
 sudah
 
@@ -138,71 +168,80 @@ sudah
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
-Tujuan komunikasi tercapai sepenuhnya. Fajar yang awalnya enggan dan defensivitasnya tinggi berhasil diajak berkomitmen menyelesaikan tugas melalui validasi emosi, kejelasan standar (checklist), serta solusi adaptif saat terjadi krisis teknis pada tahap uji ulang.
+Tujuan komunikasi tercapai sepenuhnya, termasuk saat menghadapi momen tarik-menarik antara menjaga keadilan ke anggota kelompok lain dan menjaga perasaan Fajar. Fajar yang awalnya enggan, sempat melempar kesalahan ke kelompok, dan defensivitasnya tinggi, berhasil diajak berkomitmen menyelesaikan tugas melalui validasi emosi, ketegasan yang tetap peduli, kejelasan standar (checklist), serta solusi adaptif pada dua ronde krisis teknis saat uji ulang.
 
 | Unsur | Awal | Akhir | Bukti/ID | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Kesimpulan SWOT | Menilai Fajar terlambat karena malas atau sengaja menunda. | Menganalisis bahwa Fajar enggan karena ketidakjelasan standar dan frustrasi pada format tugas yang berbelit. | U001 → U004 | Hasil dialog dan evaluasi sementara |
-| Attitude | Defensivitas tinggi, tidak sabar, enggan mengerjakan teori panjang. | Terbuka, merasa didengarkan, antusias mengerjakan dengan checklist ringkas. | AI001 → AI004, U005 | Perilaku respon simulasi |
-| Knowledge | Bingung kriteria tugas yang dianggap "selesai". | Memahami kriteria selesai berbasis 3 poin utama, analisis dasar, dan format rapi. | AI002 → U003 | Kesepakatan kriteria tugas |
-| Skill | Dinilai kurang rapi dalam penyusunan dokumen teori. | Memperagakan penyelesaian draf tepat waktu (24 jam) berbasis checklist. | AI004, U005 | Hasil pengerjaan draf awal |
+| Tujuan dan konteks | Berfokus tunggal pada menyepakati pembagian tugas dengan Fajar. | Menyadari dua tujuan bisa tarik-menarik: menjaga keadilan ke anggota lain (yang bisa protes jika Fajar diberi keringanan) sekaligus menjaga relasi dan perasaan Fajar; akhirnya memilih solusi yang menyamaratakan format checklist ke semua anggota supaya kedua tujuan terpenuhi. | U004 | Pertimbangan eksplisit dua kepentingan yang bersinggungan |
+| Kesimpulan SWOT | Menilai Fajar terlambat karena malas atau sengaja menunda. | Menimbang beberapa kemungkinan (kewalahan mata kuliah lain, kurang paham materi, frustrasi standar) sebelum menyimpulkan bahwa Fajar enggan karena ketidakjelasan standar dan frustrasi pada format tugas yang berbelit. | U001 → U005 | Hasil dialog dan evaluasi sementara |
+| Attitude | Defensivitas tinggi, tidak sabar, enggan mengerjakan teori panjang. | Sempat melempar kesalahan ke kelompok, lalu terbuka, merasa didengarkan, dan antusias mengerjakan dengan checklist ringkas yang berlaku adil. | AI001, AI003 → AI005 | Perilaku respon simulasi |
+| Knowledge | Bingung kriteria tugas yang dianggap "selesai". | Memahami kriteria selesai berbasis 3 poin utama, analisis dasar, dan format rapi. | AI002 → U004 | Kesepakatan kriteria tugas |
+| Skill | Dinilai kurang rapi dalam penyusunan dokumen teori. | Memperagakan penyelesaian draf tepat waktu (24 jam) berbasis checklist, serta merevisi rencana saat opsi pertama gagal total. | AI005, U006, U007 | Hasil pengerjaan draf awal dan revisi ronde 2 |
 
 ## Evaluasi stimulus–respons dan diagnosis profil
 
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
 | U001 | Fajar enggan & terburu-buru (AI001) | Menyampaikan manfaat langsung & bertanya bagian yang memberatkan. | Fajar membuka alasan rasa ketidakadilannya (AI002). | Menurunkan defensivitas awal (Attitude). | Mengarahkan diskusi ke klarifikasi standar tugas. |
-| U002 | Fajar mengeluhkan format panjang (AI002) | Meringkas & memvalidasi emosi Fajar serta menawarkan kejelasan kriteria. | Fajar mengusulkan 3 poin checklist ringkas (AI003). | Memperjelas kebutuhan Knowledge Fajar. | Menyepakati bentuk format ringkas yang relevan. |
-| U003 | Fajar meminta kepastian penerimaan kelompok (AI003) | Menyepakati format, menjamin penerimaan kelompok, dan menetapkan tenggat 24 jam. | Fajar setuju dan langsung mulai mengerjakan (AI004). | Terbentuknya komitmen tindakan (Action). | Menyiapkan mekanisme review bersama. |
-| U005 | Fajar mengalami musibah laptop mati H-1 (AI005) | Memberikan penenang, memberi jeda 1 jam cek autosave, & menawarkan bantuan format. | Fajar tetap kooperatif dan siap menyusun ulang dari catatan tersisa. | Menjaga rasa aman dan kepercayaan relasional. | Membagi tugas pemulihan draf & perapihan akhir. |
+| U002 | Fajar mengeluhkan format panjang (AI002) | Meringkas & memvalidasi emosi Fajar serta menawarkan kejelasan kriteria. | Fajar sempat tetap kesal dan melempar kesalahan ke kelompok (AI003). | Menunjukkan validasi emosi saja belum cukup meredakan semua frustrasi. | Bersiap merespons tuduhan secara tegas namun tetap peduli, bukan defensif. |
+| U003 | Fajar menyalahkan kelompok secara langsung (AI003) | Mengakui bagian yang benar dari keluhan Fajar, tetap tegas soal perlunya maju tanpa saling menyalahkan. | Fajar bersedia melanjutkan ke pembahasan kriteria checklist (AI004). | Menunjukkan ketegasan dan kepedulian bisa berjalan bersama tanpa defensif atau mengalah penuh. | Mengalihkan energi dari menyalahkan ke solusi konkret. |
+| U004 | Fajar meminta kepastian penerimaan kelompok (AI004) | Menyepakati format, menimbang keadilan ke anggota lain, dan menetapkan tenggat 24 jam. | Fajar setuju karena merasa diperlakukan adil dibanding anggota lain (AI005). | Terbentuknya komitmen tindakan (Action) sekaligus menjaga keadilan kelompok. | Menyiapkan mekanisme review bersama dan aturan format yang berlaku rata. |
+| U006 | Fajar mengalami musibah laptop mati H-1 (AI006) | Mempertimbangkan dua opsi (ketik ulang langsung vs cek pemulihan dulu), memilih cek pemulihan dengan batas 1 jam, dan menawarkan bantuan format. | Fajar tetap kooperatif dan siap menyusun ulang dari catatan tersisa. | Menjaga rasa aman dan kepercayaan relasional. | Membagi tugas pemulihan draf & perapihan akhir. |
+| U007 | Pemulihan file gagal total, Fajar panik (AI007) | Meninggalkan pendekatan "tunggu pemulihan", beralih ke rencana penyusunan ulang terstruktur dan dibagi dengan bantuan anggota lain. | Fajar mendapat kerangka kerja baru yang lebih ringan secara psikologis. | Evaluasi dan adaptasi meningkat: rencana ronde 2 berbeda dari ronde 1, bukan pengulangan. | Pembelajaran dari ronde 1 (batas waktu jelas, tidak menyalahkan) diterapkan ulang dalam bentuk baru. |
 
 ## Pengaruh pesan personal dan kualitas relasi
 
 | Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| U002 | "Saya paham, Jar... Saya bisa mengerti kenapa hal itu terasa kurang adil..." | Fajar menjadi sangat terbuka menyampaikan usul teknisnya (AI003). | Rasa Aman: Tinggi. Kepercayaan: Tinggi. Keterbukaan: Sangat Tinggi. | Menghilangkan rasa terancam/disalahkan pada diri Fajar. |
-| U005 | "Tenang, Jar. Kita cari solusi... tanpa kamu harus menanggung semuanya sendirian." | Fajar tidak panik dan bersedia mengikuti skenario pemulihan. | Rasa Aman: Tinggi. Kepercayaan: Sangat Tinggi. | Menjaga stabilitas emosi dan komitmen tanggung jawab Fajar dalam krisis. |
+| U002 | "Saya paham, Jar... Saya bisa mengerti kenapa hal itu terasa kurang adil..." | Fajar menjadi sangat terbuka menyampaikan usul teknisnya (AI004). | Rasa Aman: Tinggi. Kepercayaan: Tinggi. Keterbukaan: Sangat Tinggi. | Menghilangkan rasa terancam/disalahkan pada diri Fajar. |
+| U003 | "Aku ngerti kenapa kamu kesel, Jar, dan kamu ada benarnya... tapi aku juga mau jujur..." | Fajar berhenti menyalahkan dan bersedia lanjut membahas solusi konkret (AI004). | Rasa Aman: Terjaga meski ditegur. Kepercayaan: Meningkat karena tidak dibalas defensif. | Menunjukkan ketegasan tidak harus mengorbankan kepedulian maupun relasi. |
+| U006 | "Tenang, Jar. Kita cari solusi... tanpa kamu harus menanggung semuanya sendirian." | Fajar tidak panik dan bersedia mengikuti skenario pemulihan. | Rasa Aman: Tinggi. Kepercayaan: Sangat Tinggi. | Menjaga stabilitas emosi dan komitmen tanggung jawab Fajar dalam krisis ronde 1. |
+| U007 | "Oke, nggak apa-apa, Jar, yang penting sekarang kita fokus ke apa yang masih bisa kita selamatkan..." | Fajar menerima kerangka kerja baru tanpa terlihat putus asa lebih jauh. | Rasa Aman: Terjaga meski situasi memburuk. Kepercayaan: Tetap tinggi karena solusi konkret & terbagi. | Menunjukkan kemampuan menjaga relasi bahkan saat rencana pertama gagal total. |
 
 ## Uji ulang dan pembelajaran
 
 | Unsur | Bukti/uraian |
 |---|---|
-| Kendala baru atau peristiwa sejenis | Laptop Fajar mati total pada 24 jam terakhir sebelum deadline, mengancam hilangnya file draf akhir (AI005). |
-| Respons awal dibanding uji ulang | Respons awal: Mengatasi ketidakjelasan standar tugas. Uji ulang (U005): Mengatasi krisis teknis mendadak dengan ketenangan dan pembagian bantuan yang terukur. |
-| Revisi rencana/dukungan | Menyediakan batas waktu 1 jam untuk pengecekan autosave, lalu mengalihkan bantuan mahasiswa ke perapihan format dan daftar pustaka. |
-| Indikator perbaikan | Terpenuhinya 5 indikator: (1) Rasa aman terjaga, (2) Solusi langkah konkret, (3) Batas evaluasi 1 jam, (4) Tanggung jawab seimbang, (5) Kepastian deadline. |
-| Transfer dan keterbatasan | Berhasil memperagakan manajemen konflik dan krisis kelompok; keterbatasan pada pembuktian fisik pemulihan file di luar simulasi. |
+| Kendala baru atau peristiwa sejenis | Laptop Fajar mati total pada 24 jam terakhir sebelum deadline (AI006), yang kemudian berkembang menjadi ronde kedua saat pemulihan file dinyatakan gagal total (AI007). |
+| Respons awal dibanding uji ulang | Respons awal: Mengatasi ketidakjelasan standar tugas dan tuduhan Fajar ke kelompok (U003-U004). Uji ulang ronde 1 (U006): Mengatasi krisis teknis mendadak dengan ketenangan, menimbang opsi, dan pembagian bantuan yang terukur. Uji ulang ronde 2 (U007): Setelah pemulihan gagal total, meninggalkan pendekatan "tunggu dan cek" dan beralih ke rencana penyusunan ulang terstruktur dengan pembagian tugas baru. |
+| Revisi rencana/dukungan | Menyediakan batas waktu 1 jam untuk pengecekan autosave; setelah gagal, mengalihkan rencana ke penyusunan ulang kerangka bertahap dengan bantuan anggota lain untuk cek silang referensi. |
+| Indikator perbaikan | Terpenuhinya 5 indikator: (1) Rasa aman terjaga, (2) Solusi langkah konkret, (3) Batas evaluasi 1 jam, (4) Tanggung jawab seimbang, (5) Kepastian deadline — ditambah kemampuan merevisi rencana saat opsi pertama terbukti gagal total. |
+| Transfer dan keterbatasan | Berhasil memperagakan manajemen konflik dan krisis kelompok bertingkat (dua ronde); keterbatasan pada pembuktian fisik pemulihan file di luar simulasi, dan pada situasi di mana tuduhan personal datang dari pihak yang punya otoritas lebih tinggi (misalnya atasan), yang mungkin perlu pendekatan lebih hati-hati dibanding ke teman sebaya. |
 
 ## Penilaian enam dimensi
 
 | Dimensi | Skor 1-4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
 |---|---|---|---|
-| Tujuan dan konteks | BT | U001, U007 | Menunggu moderasi dan penilaian resmi dosen |
-| Persepsi dan validasi profil/status | BT | U002, U006 | Menunggu moderasi dan penilaian resmi dosen |
-| Pemilihan dan urutan repertoar | BT | U003, U005 | Menunggu moderasi dan penilaian resmi dosen |
-| Eksekusi jelas, peduli dan konsisten | BT | U003, U007 | Menunggu moderasi dan penilaian resmi dosen |
-| Evaluasi dan adaptasi | BT | U005, U006 | Menunggu moderasi dan penilaian resmi dosen |
-| Refleksi dan lesson learned | BT | U006, U007 | Menunggu moderasi dan penilaian resmi dosen |
+| Tujuan dan konteks | BT | U004 | Lihat U004, menimbang keadilan ke anggota lain vs relasi ke Fajar, lalu memilih solusi yang berlaku sama untuk semua anggota. Menunggu moderasi dan penilaian resmi dosen. |
+| Persepsi dan validasi profil/status | BT | U005 | Lihat U005, menimbang tiga kemungkinan penyebab (beban mata kuliah lain, kurang paham materi, frustrasi standar) sebelum yakin pada satu penyebab. Menunggu moderasi dan penilaian resmi dosen. |
+| Pemilihan dan urutan repertoar | BT | U003, U007 | Lihat U003 (ganti ke tegas-namun-peduli saat disalahkan) dan U007 (ganti total pendekatan setelah pemulihan file gagal). Menunggu moderasi dan penilaian resmi dosen. |
+| Eksekusi jelas, peduli dan konsisten | BT | AI003, U003 | Lihat AI003-U003, tetap tegas menolak disalahkan sepihak oleh Fajar sambil tetap mengakui bagian yang benar dari keluhannya. Menunggu moderasi dan penilaian resmi dosen. |
+| Evaluasi dan adaptasi | BT | U006, U007 | Lihat U006-U007, ronde 2 memakai pendekatan yang benar-benar berbeda dari ronde 1 setelah pemulihan file dinyatakan gagal total. Menunggu moderasi dan penilaian resmi dosen. |
+| Refleksi dan lesson learned | BT | U005, U008 | Lihat bagian Transfer ke domain lain dan Batas penerapan, pola diterapkan ke konteks magang dan keluarga dengan pengakuan batas pada relasi yang timpang otoritas. Menunggu moderasi dan penilaian resmi dosen. |
 
 **Nilai sesi:** Belum Ditetapkan (BT) — Memerlukan moderasi dan penilaian resmi dosen.
 
 ## Refleksi dan lesson learned mahasiswa
 
-- **Dugaan yang dikoreksi:** Menyadari bahwa penundaan tugas oleh teman tidak selalu disebabkan oleh rasa malas, melainkan bisa pemicunya adalah frustrasi atas pembagian tugas yang tidak jelas atau dianggap tidak adil.
-- **Stimulus efektif/tidak efektif:** Validasi emosi di awal dan pemberian checklist terukur sangat efektif menurunkan defensivitas tokoh pragmatis seperti Fajar.
-- **Pertumbuhan PASK/ASK diri:** Memperkuat Keterampilan (*Skill*) kepemimpinan kelompok, khususnya dalam komunikasi asertif berempati dan penanganan krisis (*crisis management*).
-- **Relasi:** Menunjukkan kepedulian yang tulus saat krisis justru mempererat persahabatan dan membangun kepercayaan profesional dalam tim.
+- **Dugaan yang dikoreksi:** Awalnya sempat menduga penundaan Fajar bisa jadi karena ia kewalahan oleh mata kuliah lain, atau karena kurang paham materi teorinya. Namun dari pola responsnya yang konsisten soal ketidakjelasan standar dan responsnya yang cepat begitu diberi checklist, saya lebih yakin penyebab utamanya adalah frustrasi atas standar "selesai" yang tidak jelas dan rasa tidak didengar, bukan rasa malas, beban mata kuliah lain, atau kurang paham materi.
+- **Konflik tujuan yang dihadapi:** Saya sempat harus menimbang dua kepentingan yang bersinggungan: menjaga keadilan ke anggota kelompok lain (yang bisa merasa dicurangi kalau Fajar diberi keringanan khusus) sekaligus menjaga relasi dan perasaan Fajar sebagai teman dekat. Solusinya adalah membuat aturan format yang berlaku sama untuk semua anggota, bukan perlakuan khusus hanya untuk Fajar.
+- **Stimulus efektif/tidak efektif:** Validasi emosi di awal efektif membuka percakapan, tetapi ternyata belum cukup meredakan semua frustrasi Fajar—ia sempat tetap melempar kesalahan ke kelompok. Respons tegas-namun-peduli (bukan defensif atau mengalah penuh) justru yang akhirnya meredakan situasi dan membuatnya bersedia lanjut ke solusi konkret.
+- **Pertumbuhan PASK/ASK diri:** Memperkuat Keterampilan (*Skill*) kepemimpinan kelompok, khususnya dalam komunikasi asertif berempati, menjaga batas saat disalahkan secara personal, mempertimbangkan beberapa opsi sebelum bertindak, dan merevisi rencana saat opsi pertama gagal total (*crisis management* bertingkat).
+- **Relasi:** Menunjukkan kepedulian yang tulus saat krisis, termasuk saat disalahkan secara langsung, justru mempererat persahabatan dan membangun kepercayaan profesional dalam tim.
 - **Preferensi, peran, budaya:** Menyesuaikan gaya komunikasi dengan karakter komunikan yang pragmatis (ESTP) menghasilkan kesepakatan yang jauh lebih cepat.
-- **Pelajaran untuk situasi berikutnya:** Selalu tetapkan kriteria "selesai" yang jelas di awal pembagian tugas kelompok untuk mencegah konflik di akhir.
+- **Pelajaran untuk situasi berikutnya:** Selalu tetapkan kriteria "selesai" yang jelas di awal pembagian tugas kelompok untuk mencegah konflik di akhir, dan siap menimbang kepentingan pihak lain secara eksplisit saat memberi keringanan ke satu orang.
+- **Transfer ke domain lain:** Pola tegas-namun-peduli ini juga saya coba bayangkan penerapannya di luar konteks kuliah, misalnya saat negosiasi dengan atasan tempat magang yang tiba-tiba menambah beban kerja di luar jobdesk tanpa penjelasan jelas, atau saat orang tua di rumah menyalahkan saya karena dianggap tidak membantu pekerjaan rumah tangga padahal pembagian tugasnya sendiri tidak pernah dijelaskan secara adil sejak awal. Saya tetap bisa memakai pola yang sama: mengakui bagian yang benar dari keluhan mereka, tetap tegas soal batas kemampuan saya, dan mengarahkan ke solusi konkret.
+- **Batas penerapan:** Pola ini terasa lebih mudah diterapkan pada relasi yang relatif setara (teman, rekan kerja magang), tetapi perlu disesuaikan nadanya saat berhadapan dengan pihak yang punya otoritas atau kekuasaan lebih besar (atasan, orang tua), karena menyampaikan ketegasan yang sama persis bisa dianggap kurang sopan atau berisiko secara profesional/personal; saya masih perlu belajar cara menegosiasikan batas yang sama tanpa terdengar menantang otoritas mereka.
 
 ## Tindak lanjut dan batas bukti
 
 | Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
 |---|---|---|---|---|---|
 | Membantu evaluasi pemulihan draf Fajar | Sarah Christine R. Tambunan | 1 Jam ke depan | Aplikasi autosave / Cloud | Kejelasan status file Fajar | Rencana |
+| Menyusun ulang kerangka checklist bersama Fajar setelah pemulihan gagal | Sarah Christine R. Tambunan & Fajar | 12 Jam pertama ronde 2 | Dokumen bersama / Google Docs | Kerangka + poin pertama selesai | Rencana |
 | Melakukan kompilasi akhir dokumen tugas kelompok | Sarah Christine R. Tambunan | H-6 Jam Deadline | Google Docs / Word | Terkumpulnya seluruh bab secara utuh | Rencana |
 | Menyerahkan tugas ke portal akademik | Tim Kelompok | H-2 Jam Deadline | Portal Kuliah | Bukti submit tugas kelompok | Rencana |
 
-**Konfirmasi akhir:** Terkonfirmasi oleh mahasiswa pada giliran U006 bahwa seluruh transkrip dan analisis laporan telah sesuai dengan interaksi aktual Sesi 2a.
+**Konfirmasi akhir:** Terkonfirmasi oleh mahasiswa pada giliran U008 bahwa seluruh transkrip dan analisis laporan telah sesuai dengan interaksi aktual Sesi 2a.
 
 {{< include "../../includes/uts-penilaian.md" >}}

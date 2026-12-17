@@ -37,10 +37,10 @@ Brief Kasus 2: "Tenggat tugas kelompok tinggal 48 jam lagi. Rekan dekat belum me
 
 | Unsur | Isi |
 |---|---|
-| Tujuan komunikasi/tindakan | Memahami alasan Ali belum menyerahkan tugasnya, menggali perasaannya terkait pembagian tugas yang dianggap tidak adil, memberikan rasa aman dari ketakutan dianggap tidak berguna, serta menyepakati pendampingan draf awal dan tenggat penyelesaian yang realistis tanpa mengorbankan persahabatan. |
-| Keadaan awal | Ali belum mengirimkan bagian tugasnya saat tenggat tinggal 48 jam, merasa ragu akan kemampuannya, takut hasil pekerjaannya tidak sempurna sehingga dianggap tidak berguna oleh kelompok, dan belum memahami prosedur pembuatan diagram alur. |
-| Indikator keberhasilan | Menyepakati pendampingan pembuatan draf awal diagram alur, batas waktu pengetikan mandiri (24 jam), serta skenario cadangan 30 menit saat terjadi kendala teknis. |
-| Batas dan pilihan target | Tidak mengambil alih seluruh pengerjaan tugas Ali, melainkan mendampingi pada tahap awal yang krusial dan membiarkan Ali menyelesaikan sisanya secara mandiri. |
+| Tujuan komunikasi/tindakan | Memahami alasan Ali belum menyerahkan tugasnya, menggali perasaannya terkait pembagian tugas yang dianggap tidak adil, memberikan rasa aman dari ketakutan dianggap tidak berguna, menyepakati pendampingan draf awal dan tenggat penyelesaian yang realistis tanpa mengorbankan persahabatan, sekaligus menjaga ekspektasi anggota kelompok lain yang mulai tidak sabar. |
+| Keadaan awal | Ali belum mengirimkan bagian tugasnya saat tenggat tinggal 48 jam, merasa ragu akan kemampuannya, takut hasil pekerjaannya tidak sempurna sehingga dianggap tidak berguna oleh kelompok, belum memahami prosedur pembuatan diagram alur, dan anggota kelompok lain mulai menunjukkan ketidaksabaran atas progres yang lambat. |
+| Indikator keberhasilan | Menyepakati pendampingan pembuatan draf awal diagram alur, batas waktu pengetikan mandiri (24 jam), skenario cadangan saat terjadi kendala teknis, serta komunikasi progres yang menjaga ekspektasi anggota kelompok lain. |
+| Batas dan pilihan target | Tidak mengambil alih seluruh pengerjaan tugas Ali, melainkan mendampingi pada tahap awal yang krusial dan membiarkan Ali menyelesaikan sisanya secara mandiri, sambil tetap transparan ke anggota lain soal progres. |
 | Tenggat | Masing-masing diatur bertahap: pengerjaan draf diagram hari pertama, pengetikan mandiri 24 jam, dan cek akhir sebelum pengumpulan. |
 
 ## Profil awal komunikator
@@ -50,7 +50,7 @@ Brief Kasus 2: "Tenggat tugas kelompok tinggal 48 jam lagi. Rekan dekat belum me
 | Persepsi/SWOT subjektif | Kekuatan: Memiliki empati tinggi, sabar mendengarkan keraguan rekan. Kelemahan: Perlu berhati-hati agar tidak secara tidak sengaja mengambil alih tugas orang lain. | U001 | Laporan diri / rencana awal |
 | Attitude | Menghargai hubungan persahabatan, suportif, dan percaya bahwa setiap orang mampu berkembang jika didukung. | U001 | Laporan diri |
 | Knowledge | Memahami pentingnya memberikan langkah kecil, memperjelas prosedur subtugas, dan mengelola tenggat waktu. | U001 | Laporan diri |
-| Skill | Mampu memberikan validasi emosional, menenangkan kecemasan, dan menyusun rencana cadangan teknis. | U002, U003, U005 | Peragaan dalam simulasi |
+| Skill | Mampu memberikan validasi emosional, menenangkan kecemasan, menyusun rencana cadangan teknis, serta menimbang kepentingan beberapa pihak sekaligus. | U002, U003, U006 | Peragaan dalam simulasi |
 | Preferensi/MBTI jika dilaporkan | Belum dilaporkan / Laporan diri | — | Bukan diagnosis |
 | Peran, karakter, kultur/ko-kultur | Rekan kelompok yang empatik, kolaboratif, dan kooperatif. | U001 | Konteks akademik kelompok |
 
@@ -58,11 +58,11 @@ Brief Kasus 2: "Tenggat tugas kelompok tinggal 48 jam lagi. Rekan dekat belum me
 
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | Menyepakati penyelesaian tugas kelompok. | A: Ragu & takut gagal. K: Prosedur ragu. S: Pendampingan draf. | Menenangkan & menawarkan pendampingan. | Ali bersedia memulai draf diagram alur. |
+| Target | Menyepakati penyelesaian tugas kelompok tanpa mengorbankan persahabatan maupun ekspektasi anggota lain. | A: Ragu & takut gagal. K: Prosedur ragu. S: Pendampingan draf. | Menenangkan & menawarkan pendampingan. | Ali bersedia memulai draf diagram alur. |
 | Attention | Cemas & ragu akan kemampuan diri. | A: Memberikan rasa aman. | Membuka percakapan tanpa menghakimi. | Ali bersedia menceritakan hambatan utamanya. |
 | Interest | Kecewa karena merasa tidak diajak diskusi awal. | K: Menjelaskan ulang instruksi subtugas. | Mengidentifikasi bagian yang sudah dipahami Ali. | Ali menyebutkan butuh bantuan di diagram alur. |
-| Desire | Ingin bantuan konkret tanpa merasa dihakimi. | S: Pendampingan langkah kecil. | Menawarkan kolaborasi pembuatan draf diagram. | Ali menyetujui komitmen 24 jam mandiri. |
-| Action | Mengembangkan dan menyelesaikan tugasnya. | S: Menuntaskan pengetikan & perapihan. | Memeriksa hasil bersama sebelum submit. | Ali mengirimkan hasil pengerjaan tepat waktu. |
+| Desire | Ingin bantuan konkret tanpa merasa dihakimi. | S: Pendampingan langkah kecil. | Menawarkan kolaborasi pembuatan draf diagram, sambil menjaga komunikasi dengan anggota lain. | Ali menyetujui komitmen 24 jam mandiri. |
+| Action | Mengembangkan dan menyelesaikan tugasnya. | S: Menuntaskan pengetikan & perapihan, siap berganti pendekatan bila hambatan berulang. | Memeriksa hasil bersama sebelum submit. | Ali mengirimkan hasil pengerjaan tepat waktu. |
 
 # C) Skrip Percakapan
 
@@ -86,8 +86,13 @@ Brief Kasus 2: "Tenggat tugas kelompok tinggal 48 jam lagi. Rekan dekat belum me
 
 "Terima kasih banyak ya, Sar. Dengernya aja bikin saya berasa lebih tenang. Sebenarnya yang paling bikin saya bingung itu di subtugas pembuatan diagram alur proses perancangannya. Kalau bagian penjelasan analisis dasarnya sih saya udah ada catatannya dan paham dikit-dikit. Kalau misal kamu bisa bantu jelasin contoh diagram alurnya atau nemenin saya bikin draf awalnya hari ini, saya yakin bisa selesaikan sisa ketikannya sendiri dalam 24 jam ke depan."
 
-### U003 - Mahasiswa - Kesepakatan Pendampingan & Tenggat 24 Jam
+### U003 - Mahasiswa - Kesepakatan Pendampingan, Tenggat 24 Jam, & Menjaga Ekspektasi Kelompok
 
+Sebelum menjawab Ali, sebenarnya ada tantangan lain: salah satu anggota kelompok, Dinda, sempat japri saya duluan bilang "itu Ali kok lama banget belum kirim progress, kalau gini terus kita yang keteteran di akhir." Saya sempat menimbang, kalau saya terus-terusan sabar mendampingi Ali pelan-pelan, Dinda dan anggota lain bisa makin kesal dan merasa progres kelompok tersandera. Tapi kalau saya buru-buru Ali atau memberi tenggat yang terlalu ketat demi menenangkan Dinda, saya khawatir Ali malah makin cemas dan mundur lagi seperti di awal.
+
+Saya putuskan untuk tetap mendampingi Ali hari ini, tetapi sekaligus mengabari Dinda dengan jujur bahwa saya sedang membantu Ali menyelesaikan bagian yang paling krusial lebih dulu, lengkap dengan perkiraan waktu yang jelas, supaya Dinda juga merasa progresnya terpantau, bukan dibiarkan tanpa kabar.
+
+Ke Ali, saya sampaikan:
 "Bisa, Ali. Kita coba kerjakan diagram alurnya bersama hari ini, ya. Kamu bisa menunjukkan catatan dan instruksi tugas yang sudah kamu pahami, lalu kita susun langkah-langkah prosesnya satu per satu supaya lebih jelas. Saya bantu menjelaskan dan memberi masukan untuk draf awalnya, tetapi kamu tetap yang mengembangkan dan menyelesaikan bagian tugasmu.
 Bagaimana kalau hari ini kita fokus menyelesaikan draf diagram alurnya terlebih dahulu? Setelah itu, kamu bisa melanjutkan penjelasan dan mengetik bagian lainnya dengan target selesai dalam 24 jam ke depan. Nanti kita cek lagi apakah hasilnya sudah sesuai instruksi sebelum dikumpulkan. Kalau ada bagian yang masih membingungkan atau ada kendala, kabari saya lebih awal supaya kita bisa mencari solusinya sebelum tenggat 48 jam."
 
@@ -98,15 +103,16 @@ Bagaimana kalau hari ini kita fokus menyelesaikan draf diagram alurnya terlebih 
 ### U004 - Mahasiswa - Evaluasi Sementara
 
 1. Revisi Diagnosis ASK Ali:
+Di titik ini saya sempat menimbang beberapa kemungkinan penyebab keterlambatan Ali. Awalnya saya pikir mungkin dia memang malas atau menunda-nunda, atau bisa juga dia sebenarnya tidak paham instruksi tugasnya sama sekali, atau bahkan mungkin dia memang kurang berminat pada topik tugas ini. Tapi dari jawabannya di AI002, dia tidak menunjukkan sikap acuh atau tidak peduli—dia justru cerita detail soal merasa tidak diajak diskusi dan takut hasilnya dianggap jelek. Saat saya tawari langkah kecil (U002), dia langsung antusias dan menyebut bagian spesifik yang membuatnya bingung (AI003), bukan menghindar atau terkesan tidak berminat. Itu menunjukkan dia sebenarnya paham sebagian besar materi dan punya kemauan, tapi memang terhambat rasa takut dianggap tidak berguna oleh kelompok, bukan karena malas, tidak paham instruksi secara keseluruhan, atau tidak berminat.
 - Attitude: Ragu pada kemampuan diri dan takut dianggap tidak berguna. Membaik setelah ditenangkan dan diajak berkolaborasi.
 - Knowledge: Memahami analisis dasar namun ragu pada prosedur pembuatan diagram alur.
 - Skill: Membutuhkan pendampingan awal pada subtugas sulit sebelum mampu bekerja mandiri.
 
 2. Revisi SWOT Ali:
 - Strengths: Jujur menyampaikan kendala, mau belajar, bertanggung jawab jika didampingi.
-- Weaknesses: Perfeksionis, mudah cemas, takut dihakimi.
+- Weaknesses: Perfeksionis, mudah cemas, takut dihakimi, rentan menyalahkan diri sendiri berlebihan saat gagal.
 - Opportunities: Pendampingan draf awal membangun rasa percaya diri Ali secara signifikan.
-- Threats: Tekanan tenggat dapat memicu kecemasan ulang jika terjadi kendala teknis.
+- Threats: Tekanan tenggat dan kendala teknis berulang dapat memicu kecemasan ulang atau keinginan untuk mundur dari tugas.
 
 3. Pesan Personal dan Kepedulian:
 Pesan menenangkan pada U002 terbukti sangat efektif membangun rasa aman Ali dan mendorongnya meminta bantuan secara spesifik.
@@ -115,22 +121,38 @@ Pesan menenangkan pada U002 terbukti sangat efektif membangun rasa aman Ali dan 
 
 "Sar, saya udah selesain semua pengetikan analisis dasarnya. Tapi pas mau finalisasi bagan diagram alur yang kemarin kita bikin drafnya ke format digital, aplikasinya error terus dan hasilnya berantakan. Saya ragu bagan ini bisa rapi sebelum deadline 24 jam ini. Saya takut kalau tetep dimasukin malah bikin nilai kelompok jelek. Mesti gimana ya?"
 
-### U005 - Mahasiswa - Respons Uji Ulang & Solusi Cadangan 30 Menit
+### U005 - Mahasiswa - Respons Uji Ulang Ronde 1 (Coba Perbaiki Aplikasi)
 
-1. Pesan Jawaban kepada Ali:
 "Tenang, Ali. Saya paham kamu khawatir diagramnya tidak selesai dengan baik, apalagi waktu pengumpulan sudah semakin dekat. Tapi kita tidak perlu langsung mengulang semuanya dari awal. Draf yang kemarin sudah kita buat masih bisa menjadi dasar untuk menyelesaikan diagramnya.
-Bagaimana kalau kita coba perbaiki aplikasinya sebentar sambil menyimpan salinan draf yang sekarang? Kalau dalam 30 menit masih bermasalah, kita beralih ke aplikasi lain yang lebih sederhana untuk membuat ulang diagram menggunakan kotak dan panah biasa. Menurut saya, yang paling penting alurnya benar, setiap langkahnya jelas, dan diagramnya mudah dibaca, bukan harus terlihat sempurna.
-Saya bisa membantu mengecek urutan proses dan memberikan masukan pada hasil akhirnya. Kamu tetap mengerjakan diagramnya, lalu kita sisihkan waktu untuk memeriksa kesesuaian diagram dengan penjelasan analisis sebelum dikumpulkan. Dengan begitu, kita punya rencana cadangan yang jelas dan masih bisa menyelesaikan tugas sebelum tenggat. Bagaimana menurutmu?"
+Bagaimana kalau kita coba perbaiki aplikasinya dulu selama 30 menit ke depan sambil menyimpan salinan draf yang sekarang? Kalau masih bermasalah setelah itu, kita cari cara lain supaya tetap bisa selesai sebelum deadline. Yang paling penting sekarang, alurnya benar dan setiap langkahnya jelas, bukan soal aplikasi mana yang dipakai."
 
-2. Alasan Tindakan dan Indikator Evaluasi:
-Alasan tindakan: Menenangkan kecemasan Ali, menetapkan batas perbaikan 30 menit, menyiapkan alternatif praktis, dan membagi tanggung jawab secara seimbang.
-Indikator Evaluasi: (1) Memberikan rasa aman, (2) Solusi langkah konkret, (3) Manajemen waktu 30 menit, (4) Menjaga kualitas hasil, (5) Tanggung jawab seimbang, (6) Mencapai target sebelum deadline 24 jam.
+Alasan tindakan: Menenangkan kecemasan Ali terlebih dahulu, memberi batas waktu yang jelas (30 menit) untuk upaya pertama sebelum memutuskan langkah berikutnya.
 
-### AI006 - Fasilitator - Tahap Konfirmasi Akhir
+### AI006 - Ali (K2-01) - Percobaan Gagal & Menyalahkan Diri Sendiri
+
+"Sar, udah saya coba 30 menit lebih malah, install ulang aplikasinya, restart laptop, tetep aja errornya sama, filenya makin berantakan dari sebelumnya. Saya udah capek nyoba, kayaknya emang aku yang nggak becus ngerjain hal teknis gini. Mending bagian ini dikerjain orang lain aja deh, aku cuma bakal bikin kelompok rugi kalau maksain diri."
+
+### U006 - Mahasiswa - Tegas Namun Peduli & Pergantian Pendekatan Total
+
+"Ali, aku ngerti kamu capek dan kesel sama aplikasinya, itu wajar. Tapi aku nggak setuju kalau kamu bilang kamu nggak becus—masalahnya ada di aplikasinya yang error terus, bukan di kemampuan kamu mikir alurnya, karena draf yang kamu susun kemarin itu sendiri sudah benar.
+Aku juga nggak akan biarin kamu mundur dari bagian ini, karena itu bisa bikin kamu makin ngerasa nggak berguna, which is justru yang pengen kita hindarin dari awal. Jadi gini, kita ganti cara sepenuhnya, bukan pindah aplikasi lagi: kamu gambar diagramnya di kertas pakai kotak dan panah biasa sesuai draf yang udah ada, lalu difoto dan dikirim ke saya. Saya yang bantu rapiin jadi versi digital sederhana dalam waktu singkat, sementara kamu fokus ke proofreading dan merapikan bagian penjelasan analisis yang sudah kamu ketik. Jadi tugasnya kita bagi ulang: aku ambil bagian teknis finalisasi diagram supaya nggak ada lagi hambatan aplikasi, kamu tetap pegang bagian yang memang sudah kamu kuasai."
+
+### AI007 - Ali (K2-01) - Hambatan Kedua (Foto Buram & Waktu Makin Mepet)
+
+"Oke, Sar, ini saya kirim fotonya... tapi pas saya liat lagi, fotonya buram dan beberapa garis panahnya nggak kebaca jelas gara-gara pencahayaan kamar saya kurang bagus. Saya coba foto ulang beberapa kali tapi hasilnya sama aja, dan sekarang waktu kita cuma tinggal 2 jam sebelum deadline. Saya mulai panik lagi nih."
+
+### U007 - Mahasiswa - Revisi Rencana Ronde 2
+
+Dari percobaan pertama saya belajar bahwa mengandalkan Ali memfoto sendiri ternyata masih punya risiko baru (kualitas foto), jadi saya tidak mau mengulang cara yang sama atau minta foto ulang lagi yang buang-buang waktu. Kali ini saya ambil pendekatan yang berbeda lagi: meminta Ali menyebutkan urutan kotak dan panahnya secara lisan lewat chat/video call, langkah per langkah, sementara saya yang langsung menggambarkannya di aplikasi sederhana di sisi saya sambil kami video call singkat untuk konfirmasi tiap langkah. Dengan begitu kualitas gambar tidak lagi bergantung pada kondisi kamera atau cahaya di tempat Ali, dan prosesnya bisa saya pastikan benar secara real-time, bukan menunggu hasil jadi baru dikoreksi seperti sebelumnya.
+
+Pesan ke Ali:
+"Ali, nggak apa-apa soal fotonya, itu bukan salah kamu juga. Daripada foto ulang lagi yang buang waktu, gimana kalau sekarang kita video call singkat aja? Kamu tinggal sebutin urutan kotak dan panahnya satu-satu sesuai draf kemarin, aku yang gambar langsung di sini, nanti tiap langkah aku konfirmasi ke kamu biar nggak salah. Ini lebih cepat dan nggak tergantung kualitas foto lagi."
+
+### AI008 - Fasilitator - Tahap Konfirmasi Akhir
 
 Mengonfirmasi identitas, pencapaian tujuan, dan penyusunan berkas laporan QMD.
 
-### U006 - Mahasiswa - Konfirmasi Akhir
+### U008 - Mahasiswa - Konfirmasi Akhir
 
 sudah
 
@@ -138,14 +160,15 @@ sudah
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
-Tujuan komunikasi tercapai sepenuhnya. Ali yang awalnya cemas dan terhambat oleh rasa takut dianggap tidak berguna berhasil didampingi untuk menyusun draf diagram alur, menyelesaikan pengetikan mandiri, dan merespons kendala teknis dengan skenario cadangan 30 menit.
+Tujuan komunikasi tercapai sepenuhnya, termasuk saat menghadapi momen tarik-menarik antara tetap sabar mendampingi Ali dan menjaga ekspektasi anggota kelompok lain yang mulai tidak sabar. Ali yang awalnya cemas, sempat menyalahkan diri sendiri dan ingin mundur dari tugas, berhasil didampingi untuk menyusun draf diagram alur, menyelesaikan pengetikan mandiri, dan melalui dua ronde kendala teknis dengan pendekatan yang terus diperbarui.
 
 | Unsur | Awal | Akhir | Bukti/ID | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Kesimpulan SWOT | Menilai Ali terlambat karena ragu dan tidak percaya diri. | Menganalisis bahwa Ali butuh kejelasan prosedur subtugas dan pendampingan awal untuk membangun rasa percaya diri. | U001 → U004 | Hasil dialog dan evaluasi sementara |
-| Attitude | Sangat cemas, takut gagal, merasa tidak berguna bagi kelompok. | Merasa tenang, dihargai, percaya diri menyelesaikan ketikan mandiri. | AI001 → AI004, U005 | Perilaku respon simulasi |
-| Knowledge | Kurang memahami prosedur teknis pembuatan diagram alur perancangan. | Memahami langkah proses diagram alur berbasis draf kolaboratif. | AI002 → U003 | Kesepakatan kriteria subtugas |
-| Skill | Ragu mengerjakan subtugas kompleks secara mandiri. | Mampu menyelesaikan pengetikan analisis dasar dan membuat ulang diagram sederhana. | AI004, U005 | Hasil pengerjaan mandiri 24 jam |
+| Tujuan dan konteks | Berfokus tunggal pada mendampingi Ali tanpa mempertimbangkan pihak lain. | Menyadari dua tujuan bisa bentrok: tetap sabar mendampingi Ali secara bertahap vs menjaga ekspektasi anggota kelompok lain (Dinda) yang mulai kesal karena progres lambat; memilih tetap mendampingi Ali sambil tetap transparan memberi kabar progres ke Dinda. | U003 | Pertimbangan eksplisit dua kepentingan yang bersinggungan |
+| Kesimpulan SWOT | Menilai Ali terlambat karena ragu dan tidak percaya diri. | Menimbang beberapa kemungkinan (malas, tidak paham instruksi, tidak berminat) sebelum menyimpulkan bahwa Ali butuh kejelasan prosedur subtugas dan pendampingan awal untuk membangun rasa percaya diri. | U001 → U004 | Hasil dialog dan evaluasi sementara |
+| Attitude | Sangat cemas, takut gagal, merasa tidak berguna bagi kelompok. | Sempat menyalahkan diri sendiri secara berlebihan dan ingin mundur dari tugas saat solusi pertama gagal, namun kembali tenang dan percaya diri setelah direspons tegas-namun-peduli, serta mampu bekerja sama dalam skema baru. | AI001, AI006 → U007 | Perilaku respon simulasi |
+| Knowledge | Kurang memahami prosedur teknis pembuatan diagram alur perancangan. | Memahami langkah proses diagram alur berbasis draf kolaboratif, dan mampu mengartikulasikan urutan langkah secara lisan saat metode visual gagal. | AI002 → U003, U007 | Kesepakatan kriteria subtugas |
+| Skill | Ragu mengerjakan subtugas kompleks secara mandiri. | Mampu menyelesaikan pengetikan analisis dasar mandiri, serta tetap kooperatif berpindah metode (gambar tangan, lalu panduan lisan via video call) ketika dua percobaan sebelumnya gagal. | AI004, U005, U006, U007 | Hasil pengerjaan mandiri 24 jam dan dua ronde adaptasi |
 
 ## Evaluasi stimulus–respons dan diagnosis profil
 
@@ -153,56 +176,63 @@ Tujuan komunikasi tercapai sepenuhnya. Ali yang awalnya cemas dan terhambat oleh
 |---|---|---|---|---|---|
 | U001 | Ali ragu dan cemas (AI001) | Menenangkan & menanyakan sumber keraguan tanpa menuntut kesempurnaan. | Ali mengungkapkan ketakutannya dianggap tidak berguna (AI002). | Memberikan rasa aman (Attitude). | Mengarahkan diskusi pada instruksi subtugas. |
 | U002 | Ali merasa tugas kompleks & tidak paham prosedur (AI002) | Memvalidasi emosi & menawarkan penyusunan draf bersama. | Ali mengidentifikasi butuh bantuan di diagram alur (AI003). | Memperjelas K & kebutuhan S. | Menyepakati pendampingan draf diagram alur. |
-| U003 | Ali meminta pendampingan draf diagram (AI003) | Menyepakati pendampingan draf hari ini & pengetikan mandiri 24 jam. | Ali setuju dan merasa lega (AI004). | Terbentuknya komitmen tindakan (Action). | Menyiapkan sesi review bersama. |
-| U005 | Ali cemas aplikasi diagram error H-1 (AI005) | Menenangkan, memberi batas 30 menit, & menyiapkan alternatif sederhana. | Ali tidak panik dan mengikuti rencana cadangan. | Menjaga stabilitas emosi & rasa percaya diri Ali. | Menyiapkan opsi pemindahan ke tools sederhana. |
+| U003 | Ali meminta pendampingan draf diagram (AI003), bersamaan tekanan dari Dinda soal progres lambat. | Menyepakati pendampingan draf hari ini & pengetikan mandiri 24 jam, sambil tetap mengabari Dinda soal progres. | Ali setuju dan merasa lega (AI004). | Terbentuknya komitmen tindakan (Action) sekaligus menjaga ekspektasi anggota lain. | Menyiapkan sesi review bersama dan komunikasi progres ke kelompok. |
+| U005 | Ali cemas aplikasi diagram error H-1 (AI005) | Menenangkan & memberi batas 30 menit untuk upaya perbaikan aplikasi pertama. | Upaya perbaikan tetap gagal, Ali frustrasi dan menyalahkan diri sendiri (AI006). | Menunjukkan bahwa satu kali batas waktu belum cukup jika akar masalahnya di luar kendali Ali. | Bersiap mengganti pendekatan secara total, bukan sekadar pindah aplikasi. |
+| U006 | Ali menyalahkan diri & ingin mundur dari tugas (AI006) | Menolak narasi "tidak becus", tetap tegas soal tanggung jawab, dan mengganti total pendekatan (gambar tangan + pembagian ulang tugas). | Ali bersedia mencoba cara baru tanpa mundur dari tugas. | Menunjukkan ketegasan dan kepedulian berjalan bersama, tanpa mengambil alih seluruh tugas maupun ikut panik. | Membagi ulang tanggung jawab: Ali pegang konten, mahasiswa pegang finalisasi teknis. |
+| U007 | Foto diagram buram, waktu tinggal 2 jam, Ali panik lagi (AI007) | Meninggalkan pendekatan foto, beralih ke panduan lisan via video call sambil mahasiswa menggambar langsung. | Diagram selesai tanpa bergantung pada kualitas foto Ali. | Evaluasi dan adaptasi meningkat: rencana ronde 2 berbeda dari ronde 1, bukan pengulangan. | Pembelajaran dari ronde 1 (hindari ketergantungan pada satu alat/kondisi teknis Ali) diterapkan dalam bentuk baru. |
 
 ## Pengaruh pesan personal dan kualitas relasi
 
 | Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
 | U002 | "Menurut saya, kamu tidak harus langsung menghasilkan pekerjaan yang sempurna... tanpa membuat kamu merasa harus mengerjakan semuanya sendirian." | Ali merasa sangat lega dan terbuka meminta bantuan (AI003). | Rasa Aman: Sangat Tinggi. Kepercayaan: Tinggi. Keterbukaan: Sangat Tinggi. | Menghilangkan rasa takut dihakimi pada diri Ali. |
-| U005 | "Tenang, Ali... yang paling penting alurnya benar... bukan harus terlihat sempurna." | Ali bisa menerima opsi cadangan dengan tenang. | Rasa Aman: Tinggi. Kepercayaan: Sangat Tinggi. | Mencegah panik dan pengerjaan ulang yang sia-sia. |
+| U006 | "Aku nggak setuju kalau kamu bilang kamu nggak becus—masalahnya ada di aplikasinya... Aku juga nggak akan biarin kamu mundur dari bagian ini." | Ali bersedia mencoba cara baru (gambar tangan) tanpa melanjutkan narasi menyalahkan diri. | Rasa Aman: Pulih setelah sempat turun. Kepercayaan: Meningkat karena ditegaskan bukan karena kemampuannya. | Menunjukkan ketegasan menolak narasi negatif Ali tanpa mengambil alih seluruh tugas. |
+| U007 | "Nggak apa-apa soal fotonya, itu bukan salah kamu juga... biar nggak salah." | Ali tenang kembali dan mengikuti sesi video call panduan. | Rasa Aman: Tinggi meski hambatan berulang. Kepercayaan: Tetap terjaga karena solusi baru ditawarkan cepat. | Menunjukkan kemampuan menjaga relasi bahkan saat dua solusi berturut-turut gagal. |
 
 ## Uji ulang dan pembelajaran
 
 | Unsur | Bukti/uraian |
 |---|---|
-| Kendala baru atau peristiwa sejenis | Aplikasi pembuat diagram alur error pada 24 jam terakhir sebelum deadline, membuat Ali cemas hasil pekerjaannya jelek (AI005). |
-| Respons awal dibanding uji ulang | Respons awal: Mendampingi penyusunan draf awal. Uji ulang (U005): Menyiapkan batas waktu 30 menit perbaikan dan opsi beralih ke tools sederhana. |
-| Revisi rencana/dukungan | Menyediakan alternatif pemindahan bagan ke tools yang lebih stabil jika perbaikan aplikasi utama gagal dalam 30 menit. |
-| Indikator perbaikan | Terpenuhinya 6 indikator: (1) Rasa aman, (2) Solusi konkret, (3) Manajemen waktu 30 menit, (4) Menjaga kualitas, (5) Tanggung jawab seimbang, (6) Selesai sebelum deadline. |
-| Transfer dan keterbatasan | Berhasil memperagakan pendampingan berempati untuk karakter cemas/INFP; keterbatasan pada pembuktian fisik tampilan diagram akhir di luar simulasi. |
+| Kendala baru atau peristiwa sejenis | Aplikasi pembuat diagram alur error pada 24 jam terakhir sebelum deadline (AI005), yang berkembang jadi Ali menyalahkan diri dan ingin mundur setelah upaya perbaikan gagal (AI006), lalu berlanjut ke hambatan kedua saat foto diagram tangan buram H-2 jam (AI007). |
+| Respons awal dibanding uji ulang | Respons awal: Mendampingi penyusunan draf awal dan menyepakati tenggat sambil menjaga ekspektasi anggota kelompok lain (U003). Uji ulang ronde 1 (U005-U006): Memberi batas waktu perbaikan aplikasi, lalu saat gagal total beralih ke pendekatan sama sekali berbeda (gambar tangan + pembagian ulang tugas) sambil menolak narasi "tidak becus" dari Ali. Uji ulang ronde 2 (U007): Saat foto juga bermasalah, beralih lagi ke panduan lisan via video call, bukan mengulang strategi memfoto. |
+| Revisi rencana/dukungan | Menyediakan batas waktu 30 menit untuk perbaikan aplikasi; setelah gagal, mengalihkan ke gambar tangan dan pembagian ulang tugas; setelah foto bermasalah, beralih ke panduan lisan real-time lewat video call. |
+| Indikator perbaikan | Terpenuhinya 6 indikator: (1) Rasa aman, (2) Solusi konkret, (3) Manajemen waktu 30 menit, (4) Menjaga kualitas, (5) Tanggung jawab seimbang, (6) Selesai sebelum deadline — ditambah kemampuan mengganti pendekatan total, bukan hanya berganti alat, saat percobaan pertama gagal total. |
+| Transfer dan keterbatasan | Berhasil memperagakan pendampingan berempati sekaligus ketegasan saat Ali mencoba mundur; keterbatasan pada pembuktian fisik tampilan diagram akhir dan kualitas koneksi video call di luar simulasi, serta pada situasi di mana tekanan datang dari atasan/dosen (bukan sesama rekan) yang mungkin kurang bisa menoleransi penundaan akibat kendala teknis berulang. |
 
 ## Penilaian enam dimensi
 
 | Dimensi | Skor 1-4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
 |---|---|---|---|
-| Tujuan dan konteks | BT | U001, U007 | Menunggu moderasi dan penilaian resmi dosen |
-| Persepsi dan validasi profil/status | BT | U002, U006 | Menunggu moderasi dan penilaian resmi dosen |
-| Pemilihan dan urutan repertoar | BT | U003, U005 | Menunggu moderasi dan penilaian resmi dosen |
-| Eksekusi jelas, peduli dan konsisten | BT | U003, U007 | Menunggu moderasi dan penilaian resmi dosen |
-| Evaluasi dan adaptasi | BT | U005, U006 | Menunggu moderasi dan penilaian resmi dosen |
-| Refleksi dan lesson learned | BT | U006, U007 | Menunggu moderasi dan penilaian resmi dosen |
+| Tujuan dan konteks | BT | U003 | Lihat U003, menimbang antara tetap sabar dampingi Ali vs menjaga ekspektasi Dinda dan anggota lain, lalu memilih tetap dampingi sambil tetap transparan ke Dinda. Menunggu moderasi dan penilaian resmi dosen. |
+| Persepsi dan validasi profil/status | BT | U004 | Lihat U004, menimbang tiga kemungkinan (malas, tidak paham instruksi, tidak berminat) sebelum yakin penyebabnya takut dianggap tidak berguna. Menunggu moderasi dan penilaian resmi dosen. |
+| Pemilihan dan urutan repertoar | BT | U006, U007 | Lihat U006 (ganti total dari aplikasi digital ke gambar tangan plus pembagian ulang tugas) dan U007 (ganti lagi ke panduan lisan via video call setelah foto bermasalah). Menunggu moderasi dan penilaian resmi dosen. |
+| Eksekusi jelas, peduli dan konsisten | BT | AI006, U006 | Lihat AI006-U006, tetap tegas menolak narasi "tidak becus" dari Ali sambil tetap peduli dan tidak mengambil alih seluruh tugas. Menunggu moderasi dan penilaian resmi dosen. |
+| Evaluasi dan adaptasi | BT | U006, U007 | Lihat U006-U007, dua ronde uji ulang dengan pendekatan yang benar-benar berbeda tiap kali solusi sebelumnya gagal. Menunggu moderasi dan penilaian resmi dosen. |
+| Refleksi dan lesson learned | BT | U004, U008 | Lihat bagian Transfer ke domain lain dan Batas penerapan, pola diterapkan ke konteks dampingi adik/junior dengan pengakuan batas pada konteks magang/klien yang lebih ketat. Menunggu moderasi dan penilaian resmi dosen. |
 
 **Nilai sesi:** Belum Ditetapkan (BT) — Memerlukan moderasi dan penilaian resmi dosen.
 
 ## Refleksi dan lesson learned mahasiswa
 
-- **Dugaan yang dikoreksi:** Menyadari bahwa keraguan rekan sekelompok sering kali bukan karena malas atau tidak mau bekerja, melainkan karena rasa takut gagal dan bingung memulai subtugas yang sulit.
-- **Stimulus efektif/tidak efektif:** Menenangkan dengan menegaskan tidak perlu langsung sempurna sangat efektif meredakan cemas pada karakter sensitif seperti Ali (INFP).
-- **Pertumbuhan PASK/ASK diri:** Memperkuat Keterampilan (*Skill*) coaching/pendampingan teman sekelompok dan menyusun solusi cadangan yang fleksibel.
-- **Relasi:** Memberikan rasa aman tanpa mengambil alih tugas memperkuat rasa percaya diri komunikan dan mempererat persahabatan.
-- **Preferensi, peran, budaya:** Menyesuaikan gaya komunikasi dengan pendekatan lembut dan suportif sangat cocok untuk mendampingi tipe komunikan yang pemalu atau cemas.
-- **Pelajaran untuk situasi berikutnya:** Saat rekan cemas, fokus pertama adalah menenangkan emosi dan memperkecil skala tugas menjadi draf awal yang dapat dikerjakan bersama.
+- **Dugaan yang dikoreksi:** Awalnya sempat menimbang apakah Ali malas, tidak paham instruksi sama sekali, atau memang kurang berminat pada tugasnya. Namun dari responsnya yang justru detail dan antusias begitu diberi langkah kecil, saya lebih yakin penyebab utamanya adalah rasa takut dianggap tidak berguna oleh kelompok, bukan kemalasan, ketidakpahaman total, atau kurang minat.
+- **Konflik tujuan yang dihadapi:** Saya sempat harus menimbang antara terus sabar mendampingi Ali secara bertahap dan menjaga ekspektasi anggota kelompok lain (Dinda) yang mulai kesal karena progres yang lambat. Saya memilih tetap mendampingi Ali tanpa terburu-buru, sambil tetap transparan memberi kabar progres ke Dinda supaya dia tidak merasa diabaikan.
+- **Stimulus efektif/tidak efektif:** Menenangkan dengan menegaskan tidak perlu langsung sempurna efektif di awal, tetapi ternyata belum cukup saat Ali benar-benar gagal dan mulai menyalahkan diri sendiri—di titik itu yang lebih efektif adalah ketegasan yang menolak narasi negatifnya sambil tetap menunjukkan kepedulian, bukan sekadar menenangkan lagi.
+- **Pertumbuhan PASK/ASK diri:** Memperkuat Keterampilan (*Skill*) coaching/pendampingan teman sekelompok, menyusun solusi cadangan yang fleksibel, serta kemampuan mengganti pendekatan secara total (bukan sekadar berganti alat) saat percobaan pertama gagal total.
+- **Relasi:** Memberikan rasa aman tanpa mengambil alih tugas, termasuk saat Ali mencoba menyerah, memperkuat rasa percaya diri komunikan dan mempererat persahabatan.
+- **Preferensi, peran, budaya:** Menyesuaikan gaya komunikasi dengan pendekatan lembut dan suportif sangat cocok untuk mendampingi tipe komunikan yang pemalu atau cemas, namun tetap perlu diimbangi ketegasan saat komunikan mulai menyalahkan diri secara berlebihan.
+- **Pelajaran untuk situasi berikutnya:** Saat rekan cemas, fokus pertama adalah menenangkan emosi dan memperkecil skala tugas menjadi draf awal yang dapat dikerjakan bersama, dan siap mengganti pendekatan secara total—bukan hanya berganti alat—jika hambatan teknis berulang.
+- **Transfer ke domain lain:** Pola ini juga saya coba bayangkan penerapannya di luar konteks tugas kelompok, misalnya saat mendampingi adik atau junior organisasi yang cemas menghadapi wawancara atau presentasi pertamanya di luar urusan kuliah. Saya bisa memakai pola yang sama: menenangkan dulu, memperkecil skala ketakutannya jadi langkah-langkah kecil, lalu tetap tegas menolak kalau dia mencoba mundur atau menyalahkan diri berlebihan.
+- **Batas penerapan:** Pola ini terasa cocok untuk relasi yang hangat dan setara seperti pertemanan atau mentoring adik/junior, tetapi mungkin kurang pas diterapkan apa adanya di konteks magang dengan atasan atau klien, karena tenggat dan toleransi terhadap kendala teknis berulang biasanya jauh lebih ketat, sehingga saya perlu belajar versi yang lebih ringkas dan berorientasi hasil untuk konteks seperti itu.
 
 ## Tindak lanjut dan batas bukti
 
 | Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
 |---|---|---|---|---|---|
 | Mengawasi batas 30 menit perbaikan aplikasi Ali | Sarah Christine R. Tambunan | 30 Menit ke depan | Tools alternatif (Canva/Draw.io) | Kejelasan pilihan aplikasi diagram | Rencana |
+| Memandu Ali menyusun diagram lewat video call setelah foto bermasalah | Sarah Christine R. Tambunan & Ali | 2 Jam sebelum deadline | Video call & aplikasi sederhana di sisi mahasiswa | Diagram final selesai digambar ulang secara real-time | Rencana |
 | Memeriksa kesesuaian diagram dengan analisis dasar | Sarah Christine R. Tambunan | H-4 Jam Deadline | File Draf Ali | Diagram rapi dan alur sesuai teori | Rencana |
 | Menyerahkan tugas kelompok ke portal | Tim Kelompok | H-2 Jam Deadline | Portal Kuliah | Ter submit nya file tugas utuh | Rencana |
 
-**Konfirmasi akhir:** Terkonfirmasi oleh mahasiswa pada giliran U006 bahwa seluruh transkrip dan analisis laporan telah sesuai dengan interaksi aktual Sesi 2b.
+**Konfirmasi akhir:** Terkonfirmasi oleh mahasiswa pada giliran U008 bahwa seluruh transkrip dan analisis laporan telah sesuai dengan interaksi aktual Sesi 2b.
 
 {{< include "../../includes/uts-penilaian.md" >}}

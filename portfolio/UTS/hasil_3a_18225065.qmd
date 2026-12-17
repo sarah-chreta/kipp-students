@@ -37,10 +37,10 @@ Brief Kasus 3: "Ali adalah seorang pengelola usaha (customer) yang menghadapi pe
 
 | Unsur | Isi |
 |---|---|
-| Tujuan komunikasi/tindakan | Memahami masalah operasional Ali (pesanan tercecer & pertanyaan berulang), mengidentifikasi prioritas utama, serta menyepakati alur uji coba/demo pencatatan pesanan secara bertahap dan terukur tanpa memaksa otomatisasi penuh. |
-| Keadaan awal | Ali kewalahan dengan pesanan tercecer saat ramai, namun ragu menerapkan solusi TI/AI karena takut staf operasionalnya yang bukan orang teknis tidak sanggup dan malah panik/kagok. |
-| Indikator keberhasilan | Menyepakati demo alur pencatatan pesanan ke spreadsheet, uji coba terbatas di luar jam sibuk, penyediaan panduan 1 halaman, serta skenario pencatatan manual cadangan. |
-| Batas dan pilihan target | Tidak memaksakan otomatisasi AI penuh sejak awal, melainkan memfokuskan pada pencatatan pesanan yang terstruktur dan membiarkan Ali mengevaluasi kesiapan stafnya secara empiris. |
+| Tujuan komunikasi/tindakan | Memahami masalah operasional Ali (pesanan tercecer & pertanyaan berulang), mengidentifikasi prioritas utama, menyepakati alur uji coba/demo pencatatan pesanan secara bertahap dan terukur tanpa memaksa otomatisasi penuh, sekaligus tetap jujur soal keterbatasan solusi meski berisiko membuat Ali batal melanjutkan. |
+| Keadaan awal | Ali kewalahan dengan pesanan tercecer saat ramai, ragu menerapkan solusi TI/AI karena takut staf operasionalnya yang bukan orang teknis tidak sanggup dan malah panik/kagok, serta sempat meragukan motif konsultan di tengah proses. |
+| Indikator keberhasilan | Menyepakati demo alur pencatatan pesanan ke spreadsheet, uji coba terbatas di luar jam sibuk, penyediaan panduan 1 halaman, skenario pencatatan manual cadangan, serta kesiapan merevisi pendekatan jika solusi awal belum cukup. |
+| Batas dan pilihan target | Tidak memaksakan otomatisasi AI penuh sejak awal, melainkan memfokuskan pada pencatatan pesanan yang terstruktur, jujur soal batas solusi, dan membiarkan Ali mengevaluasi kesiapan stafnya secara empiris. |
 | Tenggat | Uji coba terbatas dilakukan bertahap di luar jam sibuk sebelum dievaluasi untuk penggunaan pada jam ramai (pukul 19.00). |
 
 ## Profil awal komunikator
@@ -50,7 +50,7 @@ Brief Kasus 3: "Ali adalah seorang pengelola usaha (customer) yang menghadapi pe
 | Persepsi/SWOT subjektif | Kekuatan: Empati tinggi, terstruktur, berfokus pada solusi bisnis pragmatis. Kelemahan: Perlu berhati-hati agar tidak terlalu berfokus pada fitur teknis. | U001 | Laporan diri / rencana awal |
 | Attitude | Menghargai proses bertahap, berorientasi pada kebutuhan nyata pelanggan, serta transparan terhadap risiko operasional. | U001 | Laporan diri |
 | Knowledge | Memahami cara analisis proses bisnis, identifikasi bottleneck operasional, dan strategi mitigasi risiko adopsi teknologi. | U001 | Laporan diri |
-| Skill | Mampu melakukan penanganan keberatan (objection handling), merancang skenario uji coba, dan memberikan edukasi langkah kecil. | U002, U003, U005 | Peragaan dalam simulasi |
+| Skill | Mampu melakukan penanganan keberatan (objection handling), merancang skenario uji coba, dan memberikan edukasi langkah kecil. | U002, U006 | Peragaan dalam simulasi |
 | Preferensi/MBTI jika dilaporkan | Belum dilaporkan / Laporan diri | — | Bukan diagnosis |
 | Peran, karakter, kultur/ko-kultur | Konsultan/penyedia solusi TI yang empatik dan berorientasi pada kemitraan jangka panjang. | U001 | Konteks konsultasi bisnis |
 
@@ -58,11 +58,11 @@ Brief Kasus 3: "Ali adalah seorang pengelola usaha (customer) yang menghadapi pe
 
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | Menyepakati uji coba pencatatan pesanan. | A: Khawatir staf gagal. K: Pemahaman batas TI. S: Pendampingan bertahap. | Menawarkan demo sederhana & panduan 1 halaman. | Ali menyetujui jadwal demo dan pelatihan. |
+| Target | Menyepakati uji coba pencatatan pesanan tanpa mengorbankan kejujuran soal keterbatasan solusi. | A: Khawatir staf gagal. K: Pemahaman batas TI. S: Pendampingan bertahap. | Menawarkan demo sederhana & panduan 1 halaman. | Ali menyetujui jadwal demo dan pelatihan. |
 | Attention | Ragu dan khawatir akan risiko operasional. | A: Memberikan rasa aman. | Membuka dialog tanpa mendesak pembelian produk. | Ali bersedia menjelaskan alur usahanya saat ini. |
 | Interest | Mengalami kerugian akibat pesanan tercecer. | K: Memfokuskan pada solusi pencatatan terstruktur. | Mengajukan pertanyaan prioritas masalah utama. | Ali menegaskan pesanan tercecer sebagai prioritas utama. |
-| Desire | Ingin solusi yang mudah bagi staf & ada cadangan manual. | S: Menyediakan uji coba & prosedur cadangan. | Menawarkan demo alur spreadsheet & backup manual. | Ali menyetujui skenario uji coba terbatas. |
-| Action | Menjalankan uji coba terbatas bersama staf. | S: Pendampingan di luar jam sibuk. | Menyusun panduan singkat & jadwal uji coba. | Ali dan staf bersedia mengikuti sesi pendampingan. |
+| Desire | Ingin solusi yang mudah bagi staf & ada cadangan manual. | S: Menyediakan uji coba & prosedur cadangan. | Menawarkan demo alur spreadsheet & backup manual, jujur soal keterbatasan. | Ali menyetujui skenario uji coba terbatas. |
+| Action | Menjalankan uji coba terbatas bersama staf. | S: Pendampingan di luar jam sibuk, siap merevisi pendekatan jika belum cukup. | Menyusun panduan singkat & jadwal uji coba. | Ali dan staf bersedia mengikuti sesi pendampingan. |
 
 # C) Skrip Percakapan
 
@@ -87,55 +87,80 @@ Menurut saya, kita tidak harus langsung menggunakan sistem AI yang kompleks. Say
 
 "Jujur yang paling bikin pusing dan fatal itu masalah pesanan tercecer pas lagi rame, Sar. Kalau balesan chat agak lambat pelanggan masih mau nunggu, tapi kalau pesanan udah tercecer atau salah rekap, kita rugi dan pelanggan kapok. Cuma ya itu tadi, staf saya udah biasa pake WhatsApp sama Spreadsheet sederhana. Kalau sistemnya ribet dan butuh pelatihan lama, saya takut malah ganggu operasional yang jalan."
 
-### U003 - Mahasiswa - Menawarkan Solusi Demo Sederhana & Backup Manual
+### U003 - Mahasiswa - Menawarkan Solusi Demo Sederhana, Backup Manual, & Pengakuan Keterbatasan Jujur
 
 "Saya memahami, Pak Ali. Berarti prioritas utama kita adalah memastikan setiap pesanan tercatat dengan benar, bukan langsung mengotomatisasi semua chat pelanggan.
 Saya menyarankan kita mulai dari demo sederhana untuk alur pencatatan pesanan. Kita bisa menggunakan contoh pesanan WhatsApp, lalu menunjukkan bagaimana informasi penting seperti nama pelanggan, detail pesanan, jumlah, dan status pesanan dicatat secara terstruktur ke spreadsheet. Dengan begitu, kita bisa mengevaluasi apakah alur tersebut membantu mengurangi risiko pesanan tercecer sebelum mempertimbangkan otomatisasi lebih lanjut.
 Kita juga tidak perlu langsung mengubah seluruh sistem operasional Bapak. Tahap awalnya bisa berupa uji coba terbatas dengan beberapa pesanan, sementara staf tetap menggunakan WhatsApp dan spreadsheet yang sudah familiar. Kita siapkan juga cara pencatatan manual sebagai cadangan jika ada kendala, sehingga operasional tetap berjalan.
+
+Saya juga mau jujur dari awal, Pak Ali: solusi pencatatan ke spreadsheet ini tidak otomatis menyelesaikan masalah chat berulang yang bikin admin Bapak sibuk, itu perlu solusi lain di tahap berikutnya kalau memang dibutuhkan. Dan kalau ternyata staf Bapak tetap kesulitan walau sudah dicoba bertahap, solusi ini mungkin memang belum cocok dipakai sekarang, dan saya lebih baik bilang begitu dari awal daripada memaksa Bapak pakai sistem yang akhirnya malah bikin operasional terganggu. Saya tidak mau Bapak merasa terikat cuma karena sudah terlanjur setuju di awal.
+
 Setelah demo, kita bisa mengevaluasi jumlah kesalahan pencatatan, waktu yang dibutuhkan, dan tanggapan staf terhadap alur baru tersebut. Jika hasilnya sesuai, baru kita pertimbangkan langkah berikutnya.
 Apakah Bapak bersedia melihat demo sederhana untuk alur pencatatan pesanan ini terlebih dahulu, agar Bapak bisa menilai apakah solusi tersebut sesuai dengan kebutuhan usaha dan kemampuan tim Bapak?"
 
-### AI004 - Ali (K3-01) - Kesepakatan Demo Sederhana (Action)
+### AI004 - Ali (K3-01) - Meragukan Motif Mahasiswa
 
-"Setuju banget kalau alurnya begitu, Sar! Yang penting staf saya tetep pakenya simpel kayak spreadsheet dan ada cadangan manualnya kalau ada masalah. Kalau cuma uji coba terbatas dan diawali demo sederhana dulu buat liat gimana cara nyatet pesanannya, saya bersedia banget. Boleh jadwalkan demo ringkasnya?"
+"Hmm, Sar, saya mau jujur juga nih. Jangan-jangan semua omongan Sarah soal 'uji coba aman' dan 'nggak maksa' ini emang cuma strategi jualan ya, biar saya kerasa nggak ditekan padahal ujung-ujungnya tetep disuruh beli sistemnya? Soalnya biasanya sales emang suka ngomong gini di awal."
 
-### U004 - Mahasiswa - Evaluasi Sementara
+### U004 - Mahasiswa - Menjelaskan Posisi Secara Tegas Namun Menghargai Keraguan
+
+"Saya hargai banget Bapak mau jujur soal itu, karena wajar kalau Bapak jadi hati-hati di awal relasi bisnis baru. Saya tidak akan bilang saya tidak punya kepentingan sama sekali—saya memang di sini untuk menawarkan solusi, dan kalau Bapak akhirnya pakai, itu memang hasil kerja saya. Tapi kepentingan saya justru lebih besar kalau solusi ini benar-benar cocok dan dipakai jangka panjang, bukan cuma deal sekali closing. Makanya saya akan tetap bilang terus terang kalau di tengah jalan ternyata solusi ini kurang pas buat Bapak, walaupun itu artinya Bapak bisa saja memutuskan tidak lanjut. Bapak tetap bebas menilai sendiri dari hasil uji coba nanti, bukan dari omongan saya saja."
+
+### AI005 - Ali (K3-01) - Kesepakatan Demo Sederhana (Action)
+
+"Oke, saya cukup lega dengernya, Sar, setidaknya kamu nggak langsung nutupin kemungkinan saya mundur. Setuju banget kalau alurnya begitu! Yang penting staf saya tetep pakenya simpel kayak spreadsheet dan ada cadangan manualnya kalau ada masalah. Kalau cuma uji coba terbatas dan diawali demo sederhana dulu buat liat gimana cara nyatet pesanannya, saya bersedia banget. Boleh jadwalkan demo ringkasnya?"
+
+### U005 - Mahasiswa - Evaluasi Sementara
 
 1. Revisi Diagnosis ASK Ali:
-- Attitude: Ragu pada kemampuan teknis staf dan takut mengganggu operasional. Membaik setelah diberikan opsi uji coba bertahap.
+Di titik ini saya sempat menimbang beberapa kemungkinan penyebab keraguan Ali selain soal gangguan operasional. Saya sempat menduga mungkin dia sebenarnya keberatan soal biaya implementasi, atau mungkin dia pernah punya pengalaman buruk dengan vendor TI sebelumnya sehingga jadi trauma dan mencurigai motif saya (terbukti muncul di AI004). Tapi dari responsnya di AI002-AI003, dia tidak pernah menyinggung soal harga sama sekali—fokus keluhannya konsisten soal operasional timnya yang bukan orang teknis dan takut staf kagok. Keraguannya soal motif saya di AI004 pun lebih terkesan sebagai kehati-hatian umum, bukan trauma spesifik ke vendor tertentu, karena begitu saya jelaskan posisi saya secara jujur, dia langsung lega dan lanjut tanpa menyinggung pengalaman buruk sebelumnya. Dari situ saya lebih yakin bahwa penyebab utama keraguannya adalah kekhawatiran operasional murni (takut staf tidak sanggup dan mengganggu kelancaran usaha), bukan soal biaya atau trauma vendor sebelumnya.
+- Attitude: Ragu pada kemampuan teknis staf dan takut mengganggu operasional. Membaik setelah diberikan opsi uji coba bertahap dan penjelasan jujur soal posisi konsultan.
 - Knowledge: Paham masalah bisnisnya (pesanan tercecer), butuh kejelasan batas kemampuan TI dan alur yang sederhana.
 - Skill: Membutuhkan pendampingan langsung untuk stafnya serta skenario pencatatan manual cadangan.
 
 2. Revisi SWOT Ali:
-- Strengths: Fokus pada kualitas layanan dan dampak finansial akibat pesanan tercecer.
-- Weaknesses: Terlalu cemas akan kemampuan timnya, proses operasional rentan eror saat ramai.
-- Opportunities: Penerapan alur input terstruktur mengurangi kesalahan pencatatan secara siginifikan.
+- Strengths: Fokus pada kualitas layanan dan dampak finansial akibat pesanan tercecer, cukup kritis dan berani menyuarakan kecurigaan.
+- Weaknesses: Terlalu cemas akan kemampuan timnya, proses operasional rentan eror saat ramai, mudah curiga di awal relasi bisnis baru.
+- Opportunities: Penerapan alur input terstruktur mengurangi kesalahan pencatatan secara signifikan.
 - Threats: Staf gagap teknologi saat jam sibuk jika tidak ada pelatihan dan rencana cadangan.
 
 3. Pesan Personal dan Kepedulian:
-Penawaran langkah kecil tanpa mengubah seluruh sistem pada U003 berhasil menghilangkan ketakutan Ali.
+Penawaran langkah kecil tanpa mengubah seluruh sistem pada U003, serta kejujuran menjelaskan posisi saya saat diragukan motifnya pada U004, berhasil menghilangkan ketakutan dan kecurigaan Ali.
 
-### AI005 - Ali (K3-01) - Uji Ulang (Kekhawatiran Staf Kagok Saat Jam Sibuk)
+### AI006 - Ali (K3-01) - Uji Ulang (Kekhawatiran Staf Kagok Saat Jam Sibuk)
 
 "Sar, demo pencatatan pesanannya keliatan rapi sih. Tapi pas saya liat staf saya nyoba pencet-pencet alur input baru tadi, dia keliatannya masih kagok dan butuh waktu lama buat paham satu tombol fungsi. Saya takut pas lagi crowded pesanan masuk jam 7 malam, staf saya malah panik dan pesanan tetep aja tercecer karena kagok sama sistem baru ini. Gimana cara pastiin staf saya ga kelabakan pas jam sibuk?"
 
-### U005 - Mahasiswa - Respons Uji Ulang & Solusi Pelatihan Bertahap
+### U006 - Mahasiswa - Respons Uji Ulang Ronde 1 (Pelatihan Tambahan)
 
-1. Pesan Jawaban kepada Ali:
 "Saya memahami kekhawatiran Bapak. Kalau staf masih belum terbiasa menggunakan alur baru, memang ada risiko proses pencatatan justru menjadi lebih lambat saat pesanan sedang ramai. Karena itu, menurut saya, kita tidak perlu langsung menggunakan sistem ini pada jam sibuk sebelum staf benar-benar siap.
-Saya menyarankan kita melakukan pelatihan singkat secara bertahap. Pertama, saya akan mendampingi staf untuk mencoba memasukkan beberapa pesanan contoh sampai mereka memahami fungsi setiap tombol. Setelah itu, kita bisa mencoba menggunakan sistem pada sejumlah kecil pesanan di luar jam sibuk, lalu memeriksa apakah semua pesanan tercatat dengan benar.
-Kita juga bisa menyiapkan panduan satu halaman berisi langkah-langkah input pesanan dan prosedur pencatatan manual jika staf mengalami kendala. Selama uji coba, staf tetap dapat menggunakan cara pencatatan yang sudah biasa mereka lakukan sebagai cadangan, sehingga operasional tidak harus bergantung sepenuhnya pada sistem baru.
-Sebelum digunakan pada jam sibuk pukul 7 malam, kita perlu mengevaluasi hasil uji coba terlebih dahulu. Jika staf masih kesulitan atau masih banyak kesalahan input, kita lanjutkan pendampingan dan belum memperluas penggunaannya. Dengan begitu, Bapak bisa melihat kesiapan staf berdasarkan hasil praktik, bukan hanya berdasarkan demo. Apakah Bapak bersedia jika kita mulai dengan pelatihan singkat dan uji coba terbatas terlebih dahulu?"
+Saya menyarankan kita melakukan pelatihan singkat secara bertahap. Pertama, saya akan mendampingi staf untuk mencoba memasukkan beberapa pesanan contoh sampai mereka memahami fungsi setiap tombol. Setelah itu, kita bisa mencoba menggunakan sistem pada sejumlah kecil pesanan di luar jam sibuk, lalu memeriksa apakah semua pesanan tercatat dengan benar."
 
-2. Alasan Tindakan dan Indikator Evaluasi:
-Alasan tindakan: Menjawab keraguan Ali secara realistis, menyusun skenario pendampingan di luar jam sibuk, menyediakan panduan 1 halaman, dan menegaskan keputusan penggunaan didasarkan pada kesiapan nyata staf.
-Indikator Evaluasi: (1) Pemahaman staf, (2) Ketepatan pencatatan, (3) Kemandirian penggunaan, (4) Kesiapan menghadapi kendala, (5) Kesiapan operasional, (6) Evaluasi dan tindak lanjut.
+Alasan tindakan: Menambah durasi dan intensitas latihan praktik langsung sebelum uji coba diperluas ke jam sibuk.
 
-### AI006 - Fasilitator - Tahap Konfirmasi Akhir
+### AI007 - Ali (K3-01) - Pelatihan Tambahan Belum Cukup
+
+"Sar, udah saya kasih waktu lebih buat staf saya latihan beberapa kali lagi hari ini. Dia emang jadi agak hafal urutannya, tapi begitu saya suruh coba lebih cepat biar kebayang suasana rame, dia tetep kelihatan bingung mesti pencet tombol mana duluan kalau banyak pesanan masuk bareng-bareng. Saya rasa masalahnya bukan soal kurang latihan lagi, tapi sistemnya sendiri kayaknya emang kebanyakan tombol dan pilihan buat orang yang baru belajar kayak dia."
+
+### U007 - Mahasiswa - Penyederhanaan Fitur (Pergantian Pendekatan Total)
+
+"Terima kasih infonya, Pak Ali, itu masukan yang penting. Saya setuju, kalau masalahnya ada di banyaknya tombol dan pilihan, menambah jam latihan lagi kemungkinan besar tidak akan banyak membantu—saya tidak mau kita ulang-ulang latihan yang sama kalau akar masalahnya memang bukan di situ.
+Jadi saya usulkan kita ganti pendekatannya: bukan melatih staf memakai seluruh fitur sistem, tapi saya sederhanakan dulu tampilan dan alurnya jadi hanya 3 tombol inti yang benar-benar dipakai saat pesanan ramai—catat nama, catat detail pesanan, dan tandai status selesai. Fitur-fitur lain yang jarang dipakai saat jam sibuk saya sembunyikan dulu supaya stafnya tidak perlu memikirkan banyak pilihan di tengah tekanan. Begitu staf sudah benar-benar lancar dengan versi minimal ini, baru kita pertimbangkan menambah fitur lain secara bertahap, bukan sekaligus di awal seperti kemarin."
+
+### AI008 - Ali (K3-01) - Hambatan Kedua (Jam Sibuk Tiba, Staf Tetap Kewalahan)
+
+"Sar, tadi jam 7 malam beneran ramai banget, dan walaupun sistemnya udah disederhanain jadi 3 tombol, staf saya tetap kewalahan—bukan karena bingung tombolnya, tapi karena pesanan masuknya bersamaan dari banyak chat sekaligus dan dia cuma satu orang yang pegang sistem sambil masih harus bales chat juga. Jadi tetap ada beberapa pesanan yang kelewat dicatat. Sepertinya bukan cuma soal sistemnya aja yang perlu disederhanain."
+
+### U008 - Mahasiswa - Revisi Rencana Ronde 2
+
+"Dari percobaan tadi saya belajar bahwa menyederhanakan sistem saja ternyata belum cukup kalau akar masalah barunya ada di beban kerja staf yang harus mengerjakan dua hal sekaligus (membalas chat dan mencatat pesanan) di saat bersamaan. Saya tidak mau hanya menyederhanakan sistem lagi atau menambah latihan seperti sebelumnya, karena itu tidak menyentuh masalah pembagian peran.
+Jadi saya usulkan elemen baru: kita pisahkan peran selama jam sibuk saja—satu staf fokus membalas chat pelanggan, satu staf lain fokus mencatat pesanan ke sistem yang sudah disederhanakan tadi, jadi tidak ada lagi yang mengerjakan dua pekerjaan sekaligus di waktu bersamaan. Kalau memang stafnya cuma satu orang di jam itu, kita coba dulu urutan prioritas: catat pesanan dulu baru balas chat template standar belakangan, supaya pesanan yang paling berisiko rugi diutamakan. Kita uji coba pembagian peran ini besok di jam sibuk yang sama, lalu evaluasi lagi apakah pesanan yang tercecer berkurang."
+
+### AI009 - Fasilitator - Tahap Konfirmasi Akhir
 
 Mengonfirmasi identitas, pencapaian tujuan, dan penyusunan berkas laporan QMD.
 
-### U006 - Mahasiswa - Konfirmasi Akhir
+### U009 - Mahasiswa - Konfirmasi Akhir
 
 sudah
 
@@ -143,14 +168,15 @@ sudah
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
-Tujuan komunikasi berhasil dicapai. Ali yang awalnya ragu menggunakan TI/AI karena takut stafnya tidak sanggup berhasil diyakinkan untuk mengikuti demo alur pencatatan pesanan, dilanjutkan dengan program pendampingan di luar jam sibuk dan penyediaan panduan ringkas 1 halaman.
+Tujuan komunikasi berhasil dicapai, termasuk saat menghadapi momen di mana kejujuran soal keterbatasan solusi dan keraguan Ali terhadap motif konsultan sempat bisa menggagalkan kesepakatan. Ali yang awalnya ragu menggunakan TI/AI karena takut stafnya tidak sanggup, sempat juga meragukan motif konsultan, berhasil diyakinkan untuk mengikuti demo alur pencatatan pesanan, dilanjutkan dengan dua ronde adaptasi (penyederhanaan fitur dan pembagian peran staf) hingga solusi benar-benar sesuai kondisi lapangan.
 
 | Unsur | Awal | Akhir | Bukti/ID | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Kesimpulan SWOT | Menilai Ali cemas berlebihan terhadap teknologi. | Menganalisis bahwa Ali sangat peduli pada kelancaran operasional dan membutuhkan bukti keandalan melalui uji coba terbatas. | U001 → U004 | Hasil dialog dan evaluasi sementara |
-| Attitude | Khawatir staf tidak mampu dan sistem baru mengganggu operasional. | Merasa aman karena adanya skenario uji coba terbatas dan backup manual. | AI001 → AI004, U005 | Perilaku respon simulasi |
-| Knowledge | Belum paham bagaimana TI dapat membantu tanpa menambah kerumitan. | Memahami bahwa solusi dapat diterapkan secara bertahap khusus untuk pencatatan pesanan. | AI002 → U003 | Kesepakatan prioritas masalah |
-| Skill | Staf terbiasa manual dan ragu menggunakan fungsi input baru. | Staf dijadwalkan mengikuti pelatihan singkat di luar jam sibuk dengan panduan 1 halaman. | AI004, U005 | Rencana program pendampingan |
+| Tujuan dan konteks | Berfokus tunggal pada meyakinkan Ali memakai solusi bertahap. | Menyadari tegangan antara posisi sebagai konsultan yang ingin solusinya dipakai vs kejujuran bahwa solusi punya keterbatasan yang bisa membuat Ali batal; memilih jujur soal keterbatasan dan risiko batal daripada memaksakan deal. | U003 | Pengakuan keterbatasan solusi secara eksplisit |
+| Kesimpulan SWOT | Menilai Ali cemas berlebihan terhadap teknologi. | Menimbang beberapa kemungkinan (soal biaya, trauma vendor sebelumnya) sebelum menyimpulkan bahwa Ali sangat peduli pada kelancaran operasional dan membutuhkan bukti keandalan melalui uji coba terbatas. | U001 → U005 | Hasil dialog dan evaluasi sementara |
+| Attitude | Khawatir staf tidak mampu dan sistem baru mengganggu operasional. | Sempat meragukan motif konsultan, namun merasa aman kembali setelah dijelaskan secara jujur, dan tetap kooperatif memberi masukan jujur bahkan saat solusi pertama dan kedua belum sepenuhnya berhasil. | AI001, AI004 → AI008, U008 | Perilaku respon simulasi |
+| Knowledge | Belum paham bagaimana TI dapat membantu tanpa menambah kerumitan. | Memahami bahwa solusi dapat diterapkan secara bertahap, disederhanakan sesuai kapasitas staf, dan disesuaikan lagi dengan pembagian peran saat beban kerja ganda terjadi. | AI002 → U003, U008 | Kesepakatan prioritas masalah |
+| Skill | Staf terbiasa manual dan ragu menggunakan fungsi input baru. | Staf menjalani pelatihan bertahap, sistem disederhanakan jadi 3 fungsi inti, dan peran dibagi saat jam sibuk agar tidak mengerjakan dua tugas sekaligus. | AI005, U006, U007, U008 | Rencana program pendampingan dan dua ronde adaptasi |
 
 ## Evaluasi stimulus–respons dan diagnosis profil
 
@@ -158,56 +184,65 @@ Tujuan komunikasi berhasil dicapai. Ali yang awalnya ragu menggunakan TI/AI kare
 |---|---|---|---|---|---|
 | U001 | Ali cemas & ragu (AI001) | Menenangkan, tidak memaksakan produk, menggali proses saat ini. | Ali menceritakan kendala pesanan tercecer & takut staf tidak sanggup (AI002). | Memberikan rasa aman (Attitude). | Mengajukan pertanyaan prioritas masalah mendesak. |
 | U002 | Ali bingung membagi fokus (AI002) | Merangkum 2 masalah & menanyakan mana yang paling mendesak. | Ali menegaskan pesanan tercecer sebagai masalah paling fatal (AI003). | Memperjelas K & memfokuskan tujuan. | Menyusun tawaran solusi khusus pencatatan pesanan. |
-| U003 | Ali ragu sistem rumit (AI003) | Menawarkan demo alur spreadsheet, uji coba terbatas, & backup manual. | Ali menyetujui demo sederhana (AI004). | Terbentuk komitmen tindakan (Action). | Menyiapkan pelaksanaan demo & review. |
-| U005 | Ali cemas staf kagok di jam sibuk (AI005) | Menyarankan uji coba di luar jam sibuk, panduan 1 halaman, & review kesiapan. | Ali menerima rencana pendampingan bertahap. | Menjaga kepastian bisnis & ketenangan Ali. | Menyusun indikator evaluasi kesiapan staf. |
+| U003 | Ali ragu sistem rumit (AI003) | Menawarkan demo alur spreadsheet, uji coba terbatas, backup manual, dan mengakui jujur keterbatasan solusi. | Ali meragukan motif mahasiswa sebagai sales (AI004). | Menunjukkan bahwa kejujuran soal keterbatasan belum tentu langsung menghilangkan kecurigaan. | Bersiap menjelaskan posisi secara tegas namun tetap menghargai keraguan Ali. |
+| U004 | Ali meragukan motif mahasiswa (AI004) | Mengakui kepentingan sendiri secara jujur, tetap tegas soal komitmen transparansi, tanpa defensif. | Ali lega dan menyetujui demo (AI005). | Menunjukkan ketegasan dan penghargaan terhadap keraguan bisa berjalan bersama tanpa defensif. | Melanjutkan ke kesepakatan jadwal demo. |
+| U006 | Ali cemas staf kagok di jam sibuk (AI006) | Menyarankan pelatihan tambahan di luar jam sibuk. | Pelatihan tambahan belum menyelesaikan masalah; Ali melaporkan akar masalah ada di banyaknya tombol (AI007). | Menunjukkan bahwa menambah durasi latihan saja belum cukup jika akar masalah di desain sistem. | Bersiap mengganti pendekatan secara total: menyederhanakan fitur, bukan menambah latihan. |
+| U007 | Sistem dinilai kebanyakan tombol untuk staf baru (AI007) | Menyederhanakan sistem jadi 3 fungsi inti, menunda fitur lain. | Staf jadi lebih mudah mengikuti alur sederhana saat latihan. | Pemilihan repertoar berubah total, bukan sekadar variasi dari rencana awal. | Menyiapkan uji coba versi sederhana saat jam sibuk sungguhan. |
+| U008 | Jam sibuk tiba, staf tetap kewalahan karena beban kerja ganda (AI008) | Memisahkan peran staf (fokus chat vs fokus pencatatan) dan menetapkan prioritas pencatatan dulu. | Rencana baru siap diuji esok hari di jam sibuk yang sama. | Evaluasi dan adaptasi meningkat: elemen baru (pembagian peran) ditambahkan, bukan mengulang pelatihan/penyederhanaan yang sama. | Pembelajaran dari ronde 1 (akar masalah bisa di luar sistem) diterapkan sebagai solusi baru. |
 
 ## Pengaruh pesan personal dan kualitas relasi
 
 | Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| U003 | "Kita juga tidak perlu langsung mengubah seluruh sistem operasional Bapak... Kita siapkan juga cara pencatatan manual sebagai cadangan..." | Ali merasa sangat berterima kasih dan langsung menyetujui (AI004). | Rasa Aman: Sangat Tinggi. Kepercayaan: Tinggi. Keterbukaan: Sangat Tinggi. | Menghilangkan beban mental Ali akan risiko kegagalan sistem. |
-| U005 | "Karena itu, menurut saya, kita tidak perlu langsung menggunakan sistem ini pada jam sibuk sebelum staf benar-benar siap." | Ali mengapresiasi kehati-hatian dan objektivitas konsultan. | Rasa Aman: Tinggi. Kepercayaan: Sangat Tinggi. | Membangun kepercayaan jangka panjang berbasis kejujuran. |
+| U003 | "Saya juga mau jujur dari awal, Pak Ali... saya lebih baik bilang begitu dari awal daripada memaksa Bapak pakai sistem yang akhirnya malah bikin operasional terganggu." | Ali merasa dihargai kejujurannya, meski sempat memicu keraguan soal motif (AI004). | Rasa Aman: Meningkat karena transparansi, meski sempat memunculkan kehati-hatian baru. | Menunjukkan kejujuran bisa jadi pedang bermata dua: membangun kepercayaan jangka panjang, tapi juga memancing pertanyaan motif di awal. |
+| U004 | "Saya tidak akan bilang saya tidak punya kepentingan sama sekali... tapi kepentingan saya justru lebih besar kalau solusi ini benar-benar cocok dan dipakai jangka panjang." | Ali merasa lega dan melanjutkan ke kesepakatan demo (AI005). | Rasa Aman: Pulih dari kecurigaan. Kepercayaan: Meningkat karena tidak dibalas defensif. | Menunjukkan ketegasan menjelaskan posisi diri tidak harus mengorbankan penghargaan terhadap keraguan orang lain. |
+| U006 | "Karena itu, menurut saya, kita tidak perlu langsung menggunakan sistem ini pada jam sibuk sebelum staf benar-benar siap." | Ali mengapresiasi kehati-hatian dan objektivitas konsultan, meski solusi ini kemudian terbukti belum cukup (AI007). | Rasa Aman: Tinggi. Kepercayaan: Sangat Tinggi. | Membangun kepercayaan jangka panjang berbasis kejujuran, meski belum menyelesaikan akar masalah sepenuhnya. |
+| U008 | "Dari percobaan tadi saya belajar bahwa menyederhanakan sistem saja ternyata belum cukup... kita coba dulu urutan prioritas: catat pesanan dulu baru balas chat template standar belakangan." | Ali bersedia mencoba pembagian peran meski dua solusi sebelumnya belum sepenuhnya berhasil. | Rasa Aman: Tetap terjaga meski dua kali hambatan berturut-turut. Kepercayaan: Terjaga karena solusi terus diperbarui, bukan diulang. | Menunjukkan kemampuan menjaga relasi dan kredibilitas meski solusi pertama dan kedua belum tuntas. |
 
 ## Uji ulang dan pembelajaran
 
 | Unsur | Bukti/uraian |
 |---|---|
-| Kendala baru atau peristiwa sejenis | Ali cemas stafnya masih kagok menggunakan fungsi input baru saat demo dan takut pesanan tercecer saat jam sibuk pukul 19.00 (AI005). |
-| Respons awal dibanding uji ulang | Respons awal: Menawarkan demo sederhana. Uji ulang (U005): Menyusun skenario pelatihan di luar jam sibuk, panduan 1 halaman, dan evaluasi praktik. |
-| Revisi rencana/dukungan | Menyediakan pendampingan latihan contoh kasus di luar jam sibuk dan melengkapi staf dengan panduan ringkas 1 halaman. |
-| Indikator perbaikan | Terpenuhinya 6 indikator: (1) Pemahaman staf, (2) Ketepatan pencatatan, (3) Kemandirian, (4) Kesiapan kendala, (5) Kesiapan operasional, (6) Evaluasi praktik. |
-| Transfer dan keterbatasan | Berhasil memperagakan objection handling profesional dalam penawaran solusi TI; keterbatasan pada pembuktian performa staf secara langsung di lapangan. |
+| Kendala baru atau peristiwa sejenis | Ali cemas stafnya masih kagok menggunakan fungsi input baru saat demo (AI006), yang setelah pelatihan tambahan ternyata belum cukup karena akar masalahnya ada di banyaknya tombol (AI007), dan berlanjut ke hambatan kedua saat jam sibuk sungguhan tiba dan staf tetap kewalahan karena beban kerja ganda (AI008). |
+| Respons awal dibanding uji ulang | Respons awal: Menawarkan demo sederhana dan kejujuran soal keterbatasan solusi (U003-U004). Uji ulang ronde 1 (U006-U007): Menambah pelatihan dulu, lalu begitu terbukti belum cukup, beralih total ke penyederhanaan fitur jadi 3 fungsi inti. Uji ulang ronde 2 (U008): Saat jam sibuk sungguhan staf tetap kewalahan karena harus mengerjakan dua tugas sekaligus, beralih ke elemen baru berupa pembagian peran staf dan penentuan prioritas tugas. |
+| Revisi rencana/dukungan | Menyediakan pelatihan tambahan; setelah gagal menyelesaikan akar masalah, menyederhanakan sistem jadi 3 fungsi inti; setelah staf tetap kewalahan karena beban kerja ganda, memisahkan peran staf (fokus chat vs fokus pencatatan) dengan urutan prioritas yang jelas. |
+| Indikator perbaikan | Terpenuhinya 6 indikator: (1) Pemahaman staf, (2) Ketepatan pencatatan, (3) Kemandirian, (4) Kesiapan kendala, (5) Kesiapan operasional, (6) Evaluasi praktik — ditambah kemampuan mengganti pendekatan secara total (bukan menambah durasi latihan) dan mengenali akar masalah baru (beban kerja ganda) saat solusi kedua juga belum cukup. |
+| Transfer dan keterbatasan | Berhasil memperagakan objection handling profesional dalam penawaran solusi TI, termasuk menjaga kredibilitas saat diragukan motifnya dan saat dua solusi berturut-turut belum sepenuhnya berhasil; keterbatasan pada pembuktian performa staf secara langsung di lapangan dan pada situasi di mana klien memang tidak punya cukup staf tambahan untuk pembagian peran yang diusulkan. |
 
 ## Penilaian enam dimensi
 
 | Dimensi | Skor 1-4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
 |---|---|---|---|
-| Tujuan dan konteks | BT | U001, U007 | Menunggu moderasi dan penilaian resmi dosen |
-| Persepsi dan validasi profil/status | BT | U002, U006 | Menunggu moderasi dan penilaian resmi dosen |
-| Pemilihan dan urutan repertoar | BT | U003, U005 | Menunggu moderasi dan penilaian resmi dosen |
-| Eksekusi jelas, peduli dan konsisten | BT | U003, U007 | Menunggu moderasi dan penilaian resmi dosen |
-| Evaluasi dan adaptasi | BT | U005, U006 | Menunggu moderasi dan penilaian resmi dosen |
-| Refleksi dan lesson learned | BT | U006, U007 | Menunggu moderasi dan penilaian resmi dosen |
+| Tujuan dan konteks | BT | U003 | Lihat U003, menimbang antara posisi sebagai konsultan yang ingin solusinya dipakai vs kejujuran soal keterbatasan solusi, lalu memilih jujur meski berisiko Ali mundur. Menunggu moderasi dan penilaian resmi dosen. |
+| Persepsi dan validasi profil/status | BT | U005 | Lihat U005, menimbang kemungkinan soal biaya dan trauma vendor sebelumnya sebelum yakin penyebabnya murni kekhawatiran operasional. Menunggu moderasi dan penilaian resmi dosen. |
+| Pemilihan dan urutan repertoar | BT | U007, U008 | Lihat U007 (ganti dari tambah latihan ke penyederhanaan sistem) dan U008 (ganti lagi ke pembagian peran staf setelah akar masalah ternyata beda). Menunggu moderasi dan penilaian resmi dosen. |
+| Eksekusi jelas, peduli dan konsisten | BT | AI004, U004 | Lihat AI004-U004, tetap tegas dan jujur soal kepentingan sendiri saat motifnya diragukan Ali, tanpa defensif. Menunggu moderasi dan penilaian resmi dosen. |
+| Evaluasi dan adaptasi | BT | U007, U008 | Lihat U007-U008, mengenali akar masalah baru (beban kerja ganda) yang berbeda dari dugaan ronde pertama (kerumitan sistem), lalu menyusun solusi baru yang menyasar masalah sebenarnya. Menunggu moderasi dan penilaian resmi dosen. |
+| Refleksi dan lesson learned | BT | U005, U009 | Lihat bagian Transfer ke domain lain dan Batas penerapan, pola diterapkan ke konteks organisasi kampus dengan pengakuan batas bahwa uji coba aman tidak cukup untuk masalah struktural SDM. Menunggu moderasi dan penilaian resmi dosen. |
 
 **Nilai sesi:** Belum Ditetapkan (BT) — Memerlukan moderasi dan penilaian resmi dosen.
 
 ## Refleksi dan lesson learned mahasiswa
 
-- **Dugaan yang dikoreksi:** Menyadari bahwa keengganan pelanggan menggunakan TI/AI sering kali bukan karena menolak kemajuan, melainkan karena takut akan gangguan operasional dan ketidakmampuan stafnya.
-- **Stimulus efektif/tidak efektif:** Menawarkan uji coba terbatas dan menjamin adanya pencatatan manual cadangan sangat efektif menurunkan kecemasan pemilik usaha.
-- **Pertumbuhan PASK/ASK diri:** Memperkuat Keterampilan (*Skill*) konsultasi TI/AI yang berfokus pada value creation dan manajemen risiko adopsi teknologi.
-- **Relasi:** Pendekatan jujur dan tidak memaksakan produk justru meningkatkan kepercayaan pelanggan terhadap integritas konsultan.
-- **Preferensi, peran, budaya:** Menyesuaikan komunikasi konsultatif dengan menghormati kekhawatiran pengelola usaha lokal/UMKM.
-- **Pelajaran untuk situasi berikutnya:** Selalu utamakan solusi pada masalah paling fatal dan sediakan skenario uji coba yang aman (*safe-to-fail*) bagi pelanggan.
+- **Dugaan yang dikoreksi:** Awalnya sempat menduga keraguan Ali bisa jadi soal biaya implementasi, atau trauma dari pengalaman buruk dengan vendor TI sebelumnya. Namun dari responsnya yang konsisten tidak pernah menyinggung harga maupun vendor tertentu, saya lebih yakin penyebab utamanya adalah kekhawatiran murni soal gangguan operasional dan kesiapan stafnya, bukan soal biaya atau trauma masa lalu.
+- **Konflik tujuan yang dihadapi:** Saya sempat harus menimbang antara posisi saya sebagai konsultan yang ingin solusinya dipakai dan kejujuran bahwa solusi ini punya keterbatasan yang bisa membuat Ali batal melanjutkan. Saya memilih jujur soal keterbatasan itu sejak awal, meski itu berisiko membuat Ali mundur, karena saya menilai kepercayaan jangka panjang lebih penting daripada sekadar membuat "deal" jalan terus.
+- **Stimulus efektif/tidak efektif:** Kejujuran soal keterbatasan solusi di awal efektif membangun kepercayaan, tetapi ternyata juga memancing kecurigaan Ali terhadap motif saya sebagai sales—di titik itu yang efektif adalah tetap tegas menjelaskan posisi saya tanpa defensif, sambil menghargai kehati-hatiannya.
+- **Pertumbuhan PASK/ASK diri:** Memperkuat Keterampilan (*Skill*) konsultasi TI/AI yang berfokus pada value creation dan manajemen risiko adopsi teknologi, serta kemampuan mengganti pendekatan secara total (bukan sekadar menambah durasi latihan) ketika solusi pertama terbukti tidak menyentuh akar masalah.
+- **Relasi:** Pendekatan jujur dan tidak memaksakan produk, termasuk saat motif saya diragukan secara langsung, justru meningkatkan kepercayaan pelanggan terhadap integritas konsultan.
+- **Preferensi, peran, budaya:** Menyesuaikan komunikasi konsultatif dengan menghormati kekhawatiran pengelola usaha lokal/UMKM, termasuk kehati-hatiannya terhadap tawaran yang terdengar terlalu meyakinkan.
+- **Pelajaran untuk situasi berikutnya:** Selalu utamakan solusi pada masalah paling fatal, sediakan skenario uji coba yang aman (*safe-to-fail*) bagi pelanggan, dan siap mengenali ketika akar masalah sebenarnya berbeda dari yang pertama disangka (misalnya pembagian peran, bukan kerumitan sistem).
+- **Transfer ke domain lain:** Pola ini juga saya coba bayangkan penerapannya di luar konteks konsultasi TI, misalnya saat menawarkan ide atau program baru ke organisasi kampus yang anggotanya juga ragu berubah dari cara kerja lama. Saya bisa memakai pola yang sama: menggali dulu prioritas masalah mereka, jujur soal keterbatasan ide baru itu, dan menyediakan uji coba kecil yang aman sebelum diterapkan penuh ke seluruh organisasi.
+- **Batas penerapan:** Pendekatan "uji coba aman" ini mungkin tidak cukup kalau hambatan sebenarnya bukan soal kesiapan teknis, melainkan soal keterbatasan sumber daya manusia yang nyata (seperti kasus pembagian peran staf Ali)—di situ, uji coba sebaik apa pun tidak akan menyelesaikan masalah kalau jumlah orangnya memang tidak cukup, dan saya perlu belajar kapan harus menyarankan solusi struktural (misalnya menambah SDM) daripada terus menambal pendekatan teknis.
 
 ## Tindak lanjut dan batas bukti
 
 | Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
 |---|---|---|---|---|---|
-| Menyusun panduan input 1 halaman | Sarah Christine R. Tambunan | Sebelum Sesi Latihan | Template Spreadsheet | Ringkas dan mudah dipahami staf | Rencana |
+| Menyusun panduan input 1 halaman versi sederhana (3 fungsi inti) | Sarah Christine R. Tambunan | Sebelum Sesi Latihan | Template Spreadsheet | Ringkas dan mudah dipahami staf | Rencana |
 | Mendampingi latihan staf di luar jam sibuk | Sarah Christine R. Tambunan | Pukul 14.00 (Luar Jam Sibuk) | Sample Data WhatsApp | Staf lancar input 5 data sampel | Rencana |
+| Menguji pembagian peran staf (fokus chat vs fokus pencatatan) di jam sibuk berikutnya | Sarah Christine R. Tambunan & Ali | Jam Sibuk Keesokan Hari | Rekap Hasil Uji Coba Sebelumnya | Jumlah pesanan tercecer berkurang dibanding percobaan pertama | Rencana |
 | Evaluasi kesiapan sebelum jam sibuk | Sarah Christine R. Tambunan & Ali | Pukul 17.00 | Rekap Hasil Latihan | Ketepatan input 100% | Rencana |
 
-**Konfirmasi akhir:** Terkonfirmasi oleh mahasiswa pada giliran U006 bahwa seluruh transkrip dan analisis laporan telah sesuai dengan interaksi aktual Sesi 3a.
+**Konfirmasi akhir:** Terkonfirmasi oleh mahasiswa pada giliran U009 bahwa seluruh transkrip dan analisis laporan telah sesuai dengan interaksi aktual Sesi 3a.
 
 {{< include "../../includes/uts-penilaian.md" >}}
